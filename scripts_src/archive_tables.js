@@ -1,17 +1,40 @@
+// constitutional table data
+var c = [{
+  link: "law/constitutional/constitution/", name: "Constitution", date: "2024-11-26", authors: "Lysaris and [nation]Lumeris[/nation] (aka [nation]Oseao[/nation])",
+  _children: [
+      { link: "law/constitutional/judicial/", name: "Judicial Review Constitutional Amendment", date: "2025-06-25", authors: "[nation]Cessarea[/nation]" }
+    ]
+}];
+
+// statutory table data
+var s = [{
+  link: "law/statutory/nomination/", name: "Nomination and Election of Officials Act", date: "2024-12-04", authors: "[nation]Orbital Tonnerre[/nation], [nation]Hjem System[/nation], and [nation]Zerph[/nation]",
+  _children: [
+    { link: "law/statutory/expedience/", name: "Electoral Expedience Act", date: "2025-06-04", authors: "[nation]Cessarea[/nation]" },
+    { link: "law/statutory/nomination_amend/", name: "Nomination and Election of Officials Act Amendment", date: "2026-05-24", authors: "[nation]Alainian Federation[/nation]" },
+    { link: "law/statutory/horizon/", name: "Horizon Representation Act", date: "2026-10-01", authors: "[nation]Idinist[/nation]"}
+    ]
+  }];
+
+// repeal table data
+var r = [{
+  link: "law/statutory/repeal/holiday/", name: "Regional Holidays Act", date: "2025-01-06", authors: "[nation]Spaceship Earth[/nation]",
+  _children: [
+    { link: "law/statutory/repeal/holiday_repeal/", name: "Repeal: \"Regional Holidays Act\"", date: "2026-04-09", authors: "[nation]Alainian Federation[/nation] and [nation]Imantica[/nation]" },
+  ]}];
+
+// render tables when pages load
 document$.subscribe(function () {
+  // define the formatter for [nation] links
   function nationFormatter(cell, formatterParams, onRendered) {
     return cell.getValue().replaceAll(/\[nation\](?<nation>.*?)\[\/nation\]/g, '<a href="https://nationstates.net/nation=$<nation>">$<nation></a>');
   };
+
   if (document.getElementById("constitutional-table") !== null) {
-    var tableDataNested = [{
-        link: "law/constitutional/constitution/", name: "Constitution", date: "2024-11-26", authors: "Lysaris and [nation]Lumeris[/nation] (aka [nation]Oseao[/nation])", _children: [
-          { link: "law/constitutional/judicial/", name: "Judicial Review Constitutional Amendment", date: "2025-06-25", authors: "[nation]Cessarea[/nation]" }
-        ]
-      }];
     new Tabulator("#constitutional-table", {
         responsiveLayout: "hide",
         layout:"fitDataStretch",
-        data:tableDataNested,
+        data:c,
         dataTree:true,
         dataTreeStartExpanded:false,
         columns: [
@@ -22,18 +45,12 @@ document$.subscribe(function () {
         ],
     });
   };
+
   if (document.getElementById("statutory-table") !== null) {
-    var tableDataNested = [{
-      link: "law/statutory/nomination/", name: "Nomination and Election of Officials Act", date: "2024-12-04", authors: "[nation]Orbital Tonnerre[/nation], [nation]Hjem System[/nation], and [nation]Zerph[/nation]", _children: [
-        { link: "law/statutory/expedience/", name: "Electoral Expedience Act", date: "2025-06-04", authors: "[nation]Cessarea[/nation]" },
-        { link: "law/statutory/nomination_amend/", name: "Nomination and Election of Officials Act Amendment", date: "2026-05-24", authors: "[nation]Alainian Federation[/nation]" },
-        { link: "law/statutory/horizon/", name: "Horizon Representation Act", date: "2026-10-01", authors: "[nation]Idinist[/nation]"}
-        ]
-      }];
     new Tabulator("#statutory-table", {
         responsiveLayout: "hide",
         layout:"fitDataStretch",
-        data:tableDataNested,
+        data:s,
         dataTree:true,
         dataTreeStartExpanded:false,
         columns: [
@@ -44,12 +61,8 @@ document$.subscribe(function () {
         ],
     });
   };
+
   if (document.getElementById("repeal-table") !== null) {
-    var tableDataNested = [{
-      link: "law/statutory/repeal/holiday/", name: "Regional Holidays Act", date: "2025-01-06", authors: "[nation]Spaceship Earth[/nation]", _children: [
-        { link: "law/statutory/repeal/holiday_repeal/", name: "Repeal: \"Regional Holidays Act\"", date: "2026-04-09", authors: "[nation]Alainian Federation[/nation] and [nation]Imantica[/nation]" },
-        ]
-      }];
     new Tabulator("#repeal-table", {
         rowFormatter: function (row) {
           if (Object.hasOwn(row.getData(), "_children")) { // if the object has children it must be a repealed bill
@@ -58,7 +71,7 @@ document$.subscribe(function () {
         },
         responsiveLayout: "hide",
         layout:"fitDataStretch",
-        data:tableDataNested,
+        data:r,
         dataTree:true,
         dataTreeStartExpanded:true,
         columns: [
