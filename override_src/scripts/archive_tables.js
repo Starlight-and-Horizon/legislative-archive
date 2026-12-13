@@ -30,7 +30,11 @@ var r = [{
   link: "law/statutory/repeal/holiday/", name: "Regional Holidays Act", date: "2025-01-06", authors: "[nation]Spaceship Earth[/nation]",
   _children: [
     { link: "law/statutory/repeal/holiday_repeal/", name: "Repeal: \"Regional Holidays Act\"", date: "2026-04-09", authors: "[nation]Alainian Federation[/nation] and [nation]Imantica[/nation]" },
-  ]}];
+  ]
+}];
+
+const expandElement = '<svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#ffc105" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-square-plus preview-icon"><rect width="18" height="18" x="3" y="3" rx="2"/><path d="M8 12h8"/><path d="M12 8v8"/></svg>';
+const collapseElement = '<svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#ffc105" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-square-minus preview-icon"><rect width="18" height="18" x="3" y="3" rx="2"/><path d="M8 12h8"/></svg>';
 
 // render tables when pages load
 document$.subscribe(function () {
@@ -41,54 +45,60 @@ document$.subscribe(function () {
 
   if (document.getElementById("constitutional-table") !== null) {
     new Tabulator("#constitutional-table", {
-        responsiveLayout: "hide",
-        layout:"fitDataStretch",
-        data:c,
-        dataTree:true,
-        dataTreeStartExpanded:false,
-        columns: [
-          { title: "Name", field: "name", visible: false, variableHeight: true, headerWordWrap: true },
-          { title: "Law", field: "link", sorter: "string", width: 350, responsive: 0, formatter: "link", formatterParams: { labelField: "name", urlPrefix: "../" }, variableHeight: true, headerWordWrap: true },
-          { title: "Date Passed", field: "date", sorter: "date", width: 130, responsive: 1, variableHeight: true, headerWordWrap: true },
-          { title: "Author(s)", field: "authors", sorter: "string", width: 225, responsive: 2, formatter:nationFormatter, variableHeight: true, headerWordWrap: true }
-        ],
+      responsiveLayout: "hide",
+      layout:"fitDataStretch",
+      data:c,
+      dataTree:true,
+      dataTreeStartExpanded: false,
+      dataTreeExpandElement: expandElement,
+      dataTreeCollapseElement: collapseElement,
+      columns: [
+        { title: "Name", field: "name", visible: false, variableHeight: true, headerWordWrap: true },
+        { title: "Law", field: "link", sorter: "string", width: 350, responsive: 0, formatter: "link", formatterParams: { labelField: "name", urlPrefix: "../" }, variableHeight: true, headerWordWrap: true },
+        { title: "Date Passed", field: "date", sorter: "date", width: 130, responsive: 1, variableHeight: true, headerWordWrap: true },
+        { title: "Author(s)", field: "authors", sorter: "string", width: 225, responsive: 2, formatter:nationFormatter, variableHeight: true, headerWordWrap: true }
+      ],
     });
   };
 
   if (document.getElementById("statutory-table") !== null) {
     new Tabulator("#statutory-table", {
-        responsiveLayout: "hide",
-        layout:"fitDataStretch",
-        data:s,
-        dataTree:true,
-        dataTreeStartExpanded:false,
-        columns: [
-          { title: "Name", field: "name", visible: false, variableHeight: true, headerWordWrap: true },
-          { title: "Law", field: "link", sorter: "string", width: 325, responsive: 0, formatter: "link", formatterParams: { labelField: "name", urlPrefix: "../" }, variableHeight: true, headerWordWrap: true },
-          { title: "Date Passed", field: "date", sorter: "date", width: 130, responsive: 1, variableHeight: true, headerWordWrap: true },
-          { title: "Author(s)", field: "authors", sorter: "string", width: 225, responsive: 2, formatter:nationFormatter, variableHeight: true, headerWordWrap: true }
-        ],
+      responsiveLayout: "hide",
+      layout:"fitDataStretch",
+      data:s,
+      dataTree:true,
+      dataTreeStartExpanded: false,
+      dataTreeExpandElement: expandElement,
+      dataTreeCollapseElement: collapseElement,
+      columns: [
+        { title: "Name", field: "name", visible: false, variableHeight: true, headerWordWrap: true },
+        { title: "Law", field: "link", sorter: "string", width: 325, responsive: 0, formatter: "link", formatterParams: { labelField: "name", urlPrefix: "../" }, variableHeight: true, headerWordWrap: true },
+        { title: "Date Passed", field: "date", sorter: "date", width: 130, responsive: 1, variableHeight: true, headerWordWrap: true },
+        { title: "Author(s)", field: "authors", sorter: "string", width: 225, responsive: 2, formatter:nationFormatter, variableHeight: true, headerWordWrap: true }
+      ],
     });
   };
 
   if (document.getElementById("repeal-table") !== null) {
     new Tabulator("#repeal-table", {
-        rowFormatter: function (row) {
-          if (Object.hasOwn(row.getData(), "_children")) { // if the object has children it must be a repealed bill
-          row.getElement().classList.add("error");
-          }
-        },
-        responsiveLayout: "hide",
-        layout:"fitDataStretch",
-        data:r,
-        dataTree:true,
-        dataTreeStartExpanded:true,
-        columns: [
-          { title: "Name", field: "name", visible: false, variableHeight: true, headerWordWrap: true },
-          { title: "Law", field: "link", sorter: "string", width: 325, responsive: 0, formatter: "link", formatterParams: { labelField: "name", urlPrefix: "../" }, variableHeight: true, headerWordWrap: true },
-          { title: "Date Passed", field: "date", sorter: "date", width: 130, responsive: 1, variableHeight: true, headerWordWrap: true },
-          { title: "Author(s)", field: "authors", sorter: "string", width: 225, responsive: 2, formatter:nationFormatter, variableHeight: true, headerWordWrap: true }
-        ],
+      rowFormatter: function (row) {
+        if (Object.hasOwn(row.getData(), "_children")) { // if the object has children it must be a repealed bill
+        row.getElement().classList.add("error");
+        }
+      },
+      responsiveLayout: "hide",
+      layout:"fitDataStretch",
+      data:r,
+      dataTree:true,
+      dataTreeStartExpanded: true,
+      dataTreeExpandElement: expandElement,
+      dataTreeCollapseElement: collapseElement,
+      columns: [
+        { title: "Name", field: "name", visible: false, variableHeight: true, headerWordWrap: true },
+        { title: "Law", field: "link", sorter: "string", width: 325, responsive: 0, formatter: "link", formatterParams: { labelField: "name", urlPrefix: "../" }, variableHeight: true, headerWordWrap: true },
+        { title: "Date Passed", field: "date", sorter: "date", width: 130, responsive: 1, variableHeight: true, headerWordWrap: true },
+        { title: "Author(s)", field: "authors", sorter: "string", width: 225, responsive: 2, formatter:nationFormatter, variableHeight: true, headerWordWrap: true }
+      ],
     });
   }
 })
