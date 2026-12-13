@@ -1,0 +1,63 @@
+[data-md-color-scheme="slate"] {
+    --colour-dark: hsla(var(--md-hue), 15%, 18%, 1);
+    --colour: hsla(var(--md-hue), 15%, 21%, 1);
+    --colour-light: hsla(var(--md-hue), 15%, 10%, 0.54);
+    --colour-vlight: hsla(var(--md-hue), 15%, 10%, 0.26);
+    --colour-red: #bd5e5e;
+    --colour-darkred: #ab4747;
+}
+
+[data-md-color-scheme="slate"] .tabulator {
+    background: var(--colour-dark) !important;
+    background-color: var(--colour-dark) !important;
+    color: #e0e0e0 !important;
+    border-color: var(--colour-vlight) !important;
+}
+
+[data-md-color-scheme="slate"] .tabulator .tabulator-header {
+    background-color: var(--colour) !important;
+    color: #e0e0e0 !important;
+    border-color: var(--colour-vlight) !important;
+}
+
+[data-md-color-scheme="slate"] .tabulator .tabulator-header .tabulator-col {
+    background-color: var(--colour) !important;
+    color: #e0e0e0 !important;
+    border-color: var(--colour-vlight) !important;
+}
+
+[data-md-color-scheme="slate"] .tabulator .tabulator-row {
+    background-color: var(--colour-dark) !important;
+    color: #e0e0e0 !important;
+    border-color: var(--colour-vlight) !important;
+}
+
+[data-md-color-scheme="slate"] .tabulator .tabulator-row:nth-child(even) {
+    background-color: var(--colour) !important;
+}
+
+[data-md-color-scheme="slate"] .tabulator .tabulator-row:hover {
+    background-color: var(--colour-light) !important;
+}
+
+[data-md-color-scheme="slate"] .tabulator .tabulator-cell {
+    border-color: var(--colour-vlight) !important;
+}
+
+[data-md-color-scheme="slate"] .tabulator .tabulator-footer {
+    background-color: var(--colour) !important;
+    color: #e0e0e0 !important;
+    border-color: var(--colour-vlight) !important;
+}
+
+[data-md-color-scheme="slate"] .tabulator .tabulator-tableholder .tabulator-table .tabulator-row.error,
+.tabulator .tabulator-tableholder .tabulator-table .tabulator-row .tabulator-cell.error {
+    box-shadow: 0px 0px 0px var(--colour-red) inset !important;
+    background: var(--colour-red) !important;
+    color: #e0e0e0 !important;
+}
+
+[data-md-color-scheme="slate"] .tabulator .tabulator-tableholder .tabulator-table .tabulator-row.error:hover,
+.tabulator .tabulator-tableholder .tabulator-table .tabulator-row .tabulator-cell.error:hover {
+    background: var(--colour-darkred) !important;
+}

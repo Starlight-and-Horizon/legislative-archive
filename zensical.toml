@@ -46,7 +46,8 @@ extra_javascript = [
     "scripts/archive_tables.js"
 ]
 extra_css = [
-    "stylesheets/tabulator_semanticui.min.css"
+    "stylesheets/tabulator_semanticui.min.css",
+    "stylesheets/zensical_tabulator_slate_link.css"
 ]
 
 [project.theme]
@@ -92,20 +93,26 @@ logo = "lucide/landmark"
 
 [[project.theme.palette]]
 media = "(prefers-color-scheme)"
-toggle.icon = "lucide/sun-moon"
+toggle.icon = "lucide/sun"
 toggle.name = "Switch to light mode"
+primary = "amber"
+accent = "orange"
 
 [[project.theme.palette]]
 media = "(prefers-color-scheme: light)"
 scheme = "default"
-toggle.icon = "lucide/sun"
+toggle.icon = "lucide/moon"
 toggle.name = "Switch to dark mode"
+primary = "amber"
+accent = "orange"
 
 [[project.theme.palette]]
 media = "(prefers-color-scheme: dark)"
 scheme = "slate"
-toggle.icon = "lucide/moon"
+toggle.icon = "lucide/sun-moon"
 toggle.name = "Switch to system preference"
+primary = "amber"
+accent = "orange"
 
 # [[project.extra.social]]
 # icon = "fontawesome/brands/github"
