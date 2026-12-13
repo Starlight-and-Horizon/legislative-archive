@@ -7,113 +7,132 @@ tags:
 # The Procedures of the Halls of Solaris Act
 !!! abstract
     A law that creates procedures for the running of the Halls of Solaris.
-!!! info inline end "Law Info"
+!!! note
+    This bill's original text was completely replaced by the [Flexible Solari Framework Act](./flexible_framework.md), which the text given here reflects.
+!!! info inline end "Original Law Info"
     | Field | Value |
     | :---: | :---: |
     | Author | [Kaidan](https://nationstates.net/nation=kaidan) |
     | Date passed | 5th April 2025 |
     | Voting thread | [:lucide-external-link: Link](https://discord.com/channels/1299450621044330616/1355982457463242882/1357009336500486174) |
     | Status | :lucide-badge-check: In Effect |
+!!! info inline end "Amended Law Info"
+    | Field | Value |
+    | :---: | :---: |
+    | Authors | [Idinist](https://nationstates.net/nation=idinist), [Cessarea](https://nationstates.net/nation=cessarea), and [Kaidan](https://nationstates.net/nation=kaidan) |
+    | Date passed | 1st Dec 2026 |
+    | Voting thread | [:lucide-external-link: Link](https://discord.com/channels/1299450621044330616/1548774177337516073) |
+    | Status | :lucide-badge-check: In Effect |
 
 ## Preamble
-The Halls of Solaris serves as the legislative body of Starlight and Horizon, where Starborn can engage in legislative processes through proposals, debate, and voting. These rules are crafted to ensure compliance with the Constitution of Starlight and Horizon, guaranteeing fairness, transparency, and equitable governance.
+The Halls of Solaris have expanded greatly since their conception, with legislation repeatedly granting it more powers and available subtypes of legislation. As these responsibilities grow, it is important that the Halls of Solaris maintain procedures that continually ensure consistency and constitutional compliance.
 
-## Article I - Powers and Duties of the Flamewarden
-1. The Flamewarden is the Arbiter of the Halls of Solaris, upholding their rules and the integrity of legislative proceedings.
-2. The Flamewarden may exercise discretion in procedural matters, including determining the validity of motions and resolving disputes in legislative matters whenever no clear rules exist.
-3. The Flamewarden is responsible for:
-    1. Moderating legislative discussions.
-    2. Scheduling and overseeing votes.
-    3. Ensuring compliance with the rules and standards of the Halls of Solaris.
-    4. Maintaining order within the Halls of Solaris.
-    5. Announcing ongoing debates and the results of votes.
-    6. Maintaining, together with the Triune Circle, the public list of all passed regional legislature.
-4. The Flamewarden may make minor grammatical or formatting corrections to existing laws without a full vote, provided that:
-    1. The correction does not alter the meaning or intent of the law.
-    2. The proposed correction is posted in the designated legislative discussion channel.
-    3. Starborn are given 48 hours to contest the change.
-    4. If a valid objection is raised, the correction must be formally voted on following standard legislative procedures.
+## Article I - Halls Proposals
+1. All matters that fall under the legislative powers of the Halls of Solaris shall be "proposals", which shall be categorised into "types".
+2. Types of proposals shall:
+    1. Be named and defined by regional law, and
+    2. Inherit all standard requirements regarding textual structure, presentation, debate and voting in the Halls of Solaris, and the possibility of future amendments or repeals, as defined by this act.
+        1. Type-specific (hereafter "specific") requirements may also be defined by a type definition, and will override standard requirements if in conflict.
+3. Proposals shall have a type and must adhere to that type's requirements.
+    1. Proposals with more than one proposal type, which shall be known as "omnibus" proposals, shall be subject to additional requirements as specified constitutionally.
+    2. Omnibus proposals must meet the standard and specific requirements of all of their proposal types. If any requirements conflict, the Flamewarden may choose to waive a conflicting requirement at their discretion.
+    3. The Flamewarden shall ensure that proposals have the most appropriate type(s) upon presentation.
 
-## Article II - Vice Flamewardens
-1. The Vice Flamewardens are appointed by the Flamewarden to assist in legislative duties and to assume responsibility in the absence of the Flamewarden.
-2. The Flamewarden may delegate any of their powers to the Vice Flamewardens.
-3. The Flamewarden may designate one Vice Flamewarden as the first successor to the Flamewarden, who shall become the Acting Flamewarden in the event of the Flamewarden’s absence or loss of office.
-4. In the event that the Flamewarden has not designated a first successor, the Vice Flamewardens will assume the role of presiding over the Halls of Solaris based on the following succession order:
-    1. The Vice Flamewarden with the earliest appointment date shall become the Acting Flamewarden.
-    2. If both Vice Flamewardens are absent, the Triune Circle will appoint the Acting Flamewarden until a new election is scheduled.
-5. The Acting Flamewarden will assume all the responsibilities of the Flamewarden, including moderating legislative discussions, scheduling votes, and ensuring compliance with the rules and standards of the Halls of Solaris.
+## Article II - Standard Requirements
+1. All business in the Halls of Solaris must take place in a dedicated space designated by the Flamewarden and accessible to all Starborn.
+2. Proposals shall be presented to the Halls of Solaris under the following standard requirements:
+    1. All Starborn may present proposals to the Halls of Solaris.
+    2. Proposals must only be presented to the Halls of Solaris by means of making a post accessible to all Starborn, in the space designated by the Flamewarden.
+    3. All documents pertaining to specific proposals (such as the text of proposed laws) must be published in a publicly-accessible form (e.g. NationStates dispatches) prior to being presented to the Halls and presented alongside the proposal.
+        1. The Flamewarden may restrict the forms under which documents may be published.
+    4. Starborn may request the creation of a private discussion space including themselves and either the Flamewarden, the Triune Circle, or both, in order to discuss a proposal they plan to present, for any reason prior to presenting the proposal.
+3. Proposals shall be debated by the Halls of Solaris under the following standard requirements:
+    1. All Starborn may participate in debate in the Halls of Solaris.
+    2. Debate on a proposal must last for a minimum period of 48 hours.
+    3. Debate on a proposal shall not begin until the proposal has been presented, and a motion to debate is submitted by an author of the proposal and acknowledged by the Flamewarden.
+4. Proposals shall be voted on by the Halls of Solaris under the following standard requirements:
+    1. All Starborn may participate in voting in the Halls of Solaris.
+    2. Voting must last for a minimum period of 48 hours.
+    3. Voting on a proposal shall not begin until debate has concluded, and a motion to vote is submitted by an author of the proposal, which must then be seconded by two distinct Starborn and acknowledged by the Flamewarden.
+    4. Votes shall be subject to a quorum of at least 10% of Starborn or 7 Starborn, whichever is greater.
+        1. If quorum is not met, the vote shall be considered to have never taken place and the proposal shall return to debate.
+    5. Voting must have three options:
+        1. Aye
+        2. Nay
+        3. Abstain
+    6. The requirements for a proposal to succeed or fail will be defined by regional law.
+    7. Proposals that succeed at vote shall be recorded in a relevant archive and assigned a unique identification number, as determined by the Flamewarden.
+    8. Proposals that fail at vote may be recorded in a relevant archive and assigned a unique identification number, as determined by the Flamewarden.
+    9. Proposals that fail at vote shall return to debate.
+5. Proposals shall be withdrawn from the Halls of Solaris under the following standard requirements:
+    1. Proposals that are withdrawn shall be considered to have never been presented for the purposes of standard and/or specific requirements.
+    2. Proposals that are withdrawn shall be eligible for resubmission.
+    3. Proposals may be withdrawn by an author at any time, excluding during voting.
+    4. Proposals may be forcibly withdrawn as laid down by regional law.
+6. Proposals shall be blocked from entering the stages defined above under the following circumstances:
+    1. The Flamewarden may block any proposal from being presented, debated on or voted on if it does not meet standard and/or specific requirements as laid down by regional law, including if a proposal does not fall within the bounds of what is possible to implement.
+    2. The Flamewarden and Triune Circle, together may block any proposal from being presented if the author is not deemed to be in good standing.
+    3. The Flamewarden and Triune Circle, together, may block any proposal from being presented, debated on or voted on if it is unanimously deemed to be a threat to the stability, security, or governance of Starlight and Horizon.
+7. Proposals may amend or repeal other proposals of their type that have succeeded at vote under the following standard requirements:
+    1. All amendments or repeals of a proposal must meet the standard and specific requirements of the original proposal's type.
+    2. All amendments should contain copies of all amended sections of targeted proposals.
+8. The Flamewarden may temporarily block any Starborn from participating in any debate(s), or temporarily block any debate from continuing, if they determine either to be in breach of debate rules, as laid down by regional law and policy.
 
 ## Article III - Legislative Proposals
-1. Any Starborn may submit a legislative proposal for consideration in the Halls of Solaris.
-2. All legislative proposals must be submitted as a NationStates dispatch before they can be formally considered. The dispatch must remain publicly accessible for the duration of the legislative process.
-3. The author of the proposal must create a post in the designated channel on the regional Discord server, including a link to the dispatch.
-4. For constitutional amendments to be submitted for discussion in the Halls of Solaris:
-    1. All proposed constitutional amendments must first be submitted directly to the Flamewarden for initial review.
-    2. The Flamewarden will promptly create a private discussion thread or channel that includes the Flamewarden, the Triune Circle, and the author(s) of the amendment proposal.
-    3. In this private discussion space, the author(s) will present the reasoning behind the amendment, explaining its necessity and implications. The Triune Circle will engage in a thorough discussion with the author(s) to assess the potential impact and feasibility of the proposal.
-    4. After this discussion period, the Triune Circle will vote on whether the amendment should be allowed to be presented to the public. If the vote passes, the amendment may be submitted to the Halls of Solaris. If the vote does not pass, the amendment will not be submitted for broader consideration.
-5. The Triune Circle may deem a constitutional amendment unsuitable to be submitted to the Halls of Solaris if:
-    1. It contains excessive grammatical, formatting, or ambiguity issues.
-    2. It violates the fundamental rights and freedoms of the Starborn as outlined in the Constitution.
-    3. It threatens the stability, security, or governance of Starlight or Horizon.
-    4. It is otherwise unconstitutional or illegal in its current form.
-6. Proposals must follow a standardized format to ensure clarity and consistency. Each proposal must include:
-    1. Title – A clear and concise title reflecting the proposal’s purpose.
-    2. Author(s) – The name(s) of the Starborn submitting the proposal.
-    3. Preamble – A brief introduction explaining the purpose and intent of the proposal.
-    4. Text of the Proposal – The full legal text detailing the changes, actions, or policies being proposed. If amending existing laws, the proposal must specify the affected sections and provide the new wording.
-7. The Flamewarden (or presiding Vice Flamewarden) may return proposals that do not meet formatting requirements to the original author for revision before they proceed to discussion.
-8. Failure to follow submission procedures may result in the proposal being declared invalid until properly formatted and resubmitted.
-9. The Flamewarden (or presiding Vice Flamewarden) is responsible for moderating discussions and ensuring that all eligible Starborn have an opportunity to debate the proposal before the proposal is put to a vote.
-10. To put a legislative proposal to a vote:
-    1. The author of the proposal must motion for a vote after a discussion period has concluded.
-    2. The Flamewarden must ensure that the proposal is properly formatted, clearly worded, and actionable.
-    3. The motion must be seconded by at least two additional unique Starborn before a vote can be scheduled.
-11. After the proposal meets the requirements, the Flamewarden or presiding Vice Flamewarden will schedule the vote.
+1. "Legislative proposals" shall be defined as a type of proposal that affects regional law, with the following additional requirements:
+    1. Legislative proposals must contain:
+        1. A title,
+        2. A preamble explaining the proposal's purpose, and
+        3. Text detailing the proposed changes.
+    2. Legislative proposals must have at least three-fifths of total votes, excluding “Abstain” votes, be “Aye” in order to succeed.
+    3. Legislative proposals that amend this bill may have their voting period shortened to 24 hours by the Flamewarden if they are deemed to be in line with their desired operation of the Halls.
+        1. The Triune Circle may override this shortening and force a bill to be voted on for the standard minimum period.
+    4. Legislative proposals that amend this bill may be blocked from proceeding to debate by the Flamewarden if they are deemed to be detrimental to their desired operation of the Halls.
+        1. The Triune Circle may override this block and allow a bill to proceed to debate.
 
-## Article IV - Non-Legislative Proposals
-1. Non-legislative proposals include motions and other matters that do not create or amend binding laws.
-2. Any Starborn may submit a non-legislative proposal for discussion within the Halls of Solaris by creating a post in the designated channel on the regional Discord server.
-3. The Flamewarden (or presiding Vice Flamewarden) has discretion to determine whether a proposal qualifies as non-legislative.
-4. Non-legislative proposals require a motion to vote after discussion by the Starborn who submitted the proposal. The motion must be seconded by at least two unique Starborn before proceeding to a vote.
-5. Voting on non-legislative proposals follows the same procedures as legislative proposals, unless otherwise specified by the Flamewarden.
+## Article IV - Constitutional Amendments
+1. "Constitutional amendments" shall be defined as a type of proposal that amends the Constitution, with the following additional requirements:
+    1. Constitutional amendments must contain:
+        1. A title,
+        2. A preamble explaining the proposal's purpose, and
+        3. Text detailing the proposed changes.
+    2. Constitutional amendments must not:
+        1. Be written in a way that closely mirrors a previously-vetoed constitutional amendment, as determined by the Flamewarden,
+        2. Contain excessive grammatical, formatting, or ambiguity issues,
+        3. Threaten the stability, security, or governance of Starlight, or
+        4. Be unconstitutional or illegal.
+    3. Constitutional amendments must be submitted to the Flamewarden before presentation to the Halls of Solaris. The Flamewarden shall review the proposed constitutional amendment to ensure it meets all requirements. The Flamewarden shall then create a discussion space accessible to the Triune Circle, themselves, and the author(s) of any proposed constitutional amendments. The Triune Circle shall review the proposed constitutional amendment to ensure it meets all requirements.
+    4. Constitutional amendments must have at least two-thirds of total votes, excluding “Abstain” votes, be “Aye” in order to succeed.
+    5. Constitutional amendments that succeed do not take effect for a waiting period of 72 hours, during which they may be approved or vetoed by the Triune Circle.
+        1. If no action is taken by the Triune Circle during the waiting period, the constitutional amendment is considered to have been approved.
+    6. If a constitutional amendment is approved, the waiting period immediately ends and the proposal takes effect.
+    7. If a constitutional amendment is vetoed, it will not take effect unless an override petition is presented to the Halls of Solaris within 72 hours of the veto being announced.
+        1. Override petitions shall be defined as a type of proposal which must gather three-quarters support to succeed.
+        2. Successful override petitions cause the targeted constitutional amendment to immediately take effect.
+        3. Only one override petition may target any one constitutional amendment.
 
 ## Article V - Treaties
-1. A treaty is a formal agreement between Starlight and Horizon and another region or entity that requires approval by the Halls of Solaris.
-2. The Flamewarden is responsible for moving a treaty to a vote after it has been negotiated and drafted.
-3. A treaty may not be moved to a vote until the Flamewarden has the approval of the Triune Circle to proceed with the vote.
-4. Once the Flamewarden has determined the treaty is in order, they will move for a vote on the treaty within the Halls of Solaris.
-5. The motion must be seconded by at least two additional unique Starborn before the treaty can proceed to a vote.
-6. After the requirements for the treaty to go to a vote are met, the Flamewarden or presiding Vice Flamewarden will schedule the vote.
+1. "Treaties" shall be defined as a type of proposal that serves as a formal agreement between Starlight and Horizon and another region or entity, subject to the following additional requirements:
+    1. Starborn may not present treaties to the Halls of Solaris unless authorised to do so by the Triune Circle. The Triune Circle or Flamewarden may present treaties to the Halls of Solaris.
+    2. The Triune Circle or Flamewarden may motion to put a treaty to vote.
+    3. Treaties must have at least three-fifths of total votes, excluding “Abstain” votes, be “Aye” in order to succeed.
 
-## Article VI - Voting Procedures
-1. Votes within the Halls of Solaris are conducted on the regional Discord server.
-2. Starborn may vote as follows:
-    1. **Aye** if in favor of the proposal.
-    2. **Nay** if opposed to the proposal.
-    3. **Abstain** if they want their vote to be recorded but not counted.
-3. Voting periods shall last no less than 48 hours but may be extended, at the Flamewarden’s discretion, up to 7 days.
+## Article VI - Minor Amendments
+1. "Minor amendments" shall be defined as a type of proposal that makes minor grammatical or formatting corrections to existing proposals, subject to the following additional requirements:
+    1. Only the Flamewarden may present minor amendments to the Halls of Solaris.
+    2. Minor amendments may amend any proposal type.
+    3. Minor amendments may not alter the meaning or intent of a proposal.
+    4. Minor amendments do not require voting and succeed on the completion of the debate period, unless three or more unique Starborn motion the amendments to a full vote, in which case the proposal must follow the specific requirements of legislative proposals.
 
-## Article VII - Quorum for Legislative Votes
-1. A legislative vote requires a minimum number of Starborn to participate for it to be valid. This minimum shall be either 10% of all Starborn or a fixed amount of 7, whichever is greater.
-2. If quorum is not met, the Flamewarden or presiding Vice Flamewarden may extend the voting period or reopen debate.
-
-# Article VIII - Veto and Override Procedures
-1. Constitutional amendments passed by the Halls of Solaris must be formally submitted by the Flamewarden to the Triune Circle within 24 hours of the vote’s conclusion.
-2. The Triune Circle has 72 hours from the time of submission to review the amendment and either approve or veto it. If no action is taken within this period, the amendment is considered approved by default.
-3. If the Triune Circle exercises its veto power, they must issue a formal veto statement explaining their reasoning. The Flamewarden must then announce the veto to the Halls of Solaris.
-4. Upon announcement of a veto, an override petition may be submitted within 72 hours. The petition must be posted in the designated channel on the regional Discord server and must be supported by at least 5 Starborn, including the original proposer.
-5. If no override petition is submitted within the 72-hour period, the veto stands, and the amendment is considered rejected.
-6. If a valid override petition is submitted, the Flamewarden must open an override debate within 48 hours, allowing Starborn to present arguments for and against the vetoed amendment.
-7. The override vote shall begin no earlier than 48 hours after the debate starts and must remain open for a minimum of 72 hours. The vote must be conducted in the Halls of Solaris through the official voting process.
-8. To successfully override the veto, the amendment must receive a three-quarters (75%) majority of participating Starborn in favor of its enactment.
-9. If the override vote succeeds, the amendment is enacted despite the Triune Circle’s objections.
-10. If the override vote fails, the veto stands, and the amendment is considered permanently rejected in its current form.
-11. A vetoed amendment that fails to be overridden may not be reintroduced unless it has been substantially revised. 
-
-## Article IX - Conduct and Debate Moderation
-1. Debates must remain civil. The Flamewarden (or presiding Vice Flamewarden) has the authority to:
-    1. Issue warnings for misconduct and temporarily suspend members from posting in the legislative channels.
-    2. Pause debates if they become unproductive.
-    3. Table proposals that are frivolous, spam, jokes, or intended solely to disrupt the legislative process at their discretion. A tabled proposal will not proceed to debate or vote unless the Triune Circle overturns the decision.
-    4. Refer major disruptions to the Triune Circle for further action.
+## Article VII - Oversight and Governance
+1. Within the Halls of Solaris, the Flamewarden shall:
+    1. moderate debates,
+    2. schedule and count votes,
+    3. announce relevant news, such as vote results or vetoes,
+    4. ensure compliance with standard and specific requirements, and
+    5. keep relevant archives up-to-date.
+2. The Flamewarden may appoint and dismiss Starborn as needed to assist in the discharge of their duties in the Halls of Solaris.
+3. The Flamewarden and any appointed Starborn shall be referred to collectively as the Office of the Flamewarden.
+4. The Flamewarden should appoint any member of the Office of the Flamewarden, excluding themselves, as the designated successor of the Flamewarden, who may then be appointed as Acting Flamewarden under the relevant circumstances defined by regional law.
+5. If appointed, the Acting Flamewarden shall assume the same responsibilities and hold the same authority as the Flamewarden.
+6. In extraordinary circumstances, the Triune Circle may exercise any of the powers of the Flamewarden.
