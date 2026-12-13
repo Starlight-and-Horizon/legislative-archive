@@ -9,20 +9,21 @@ tags:
     A law that creates procedures for the running of the Halls of Solaris.
 !!! note
     This bill's original text was completely replaced by the [Flexible Solari Framework Act](./flexible_framework.md), which the text given here reflects.
-!!! info inline end "Original Law Info"
-    | Field | Value |
-    | :---: | :---: |
-    | Author | [Kaidan](https://nationstates.net/nation=kaidan) |
-    | Date passed | 5th April 2025 |
-    | Voting thread | [:lucide-external-link: Link](https://discord.com/channels/1299450621044330616/1355982457463242882/1357009336500486174) |
-    | Status | :lucide-badge-check: In Effect |
-!!! info inline end "Amended Law Info"
-    | Field | Value |
-    | :---: | :---: |
-    | Authors | [Idinist](https://nationstates.net/nation=idinist), [Cessarea](https://nationstates.net/nation=cessarea), and [Kaidan](https://nationstates.net/nation=kaidan) |
-    | Date passed | 1st Dec 2026 |
-    | Voting thread | [:lucide-external-link: Link](https://discord.com/channels/1299450621044330616/1548774177337516073) |
-    | Status | :lucide-badge-check: In Effect |
+!!! info inline end "Law Info"
+    === "Original (PHSA)"
+        | Field | Value |
+        | :---: | :---: |
+        | Author | [Kaidan](https://nationstates.net/nation=kaidan) |
+        | Date passed | 5th April 2025 |
+        | Voting thread | [:lucide-external-link: Link](https://discord.com/channels/1299450621044330616/1355982457463242882/1357009336500486174) |
+        | Status | :lucide-badge-exclamation-point: Superseded |
+    === "Current (FSFA)"
+        | Field | Value |
+        | :---: | :---: |
+        | Authors | [Idinist](https://nationstates.net/nation=idinist), [Cessarea](https://nationstates.net/nation=cessarea), and [Kaidan](https://nationstates.net/nation=kaidan) |
+        | Date passed | 1st Dec 2026 |
+        | Voting thread | [:lucide-external-link: Link](https://discord.com/channels/1299450621044330616/1548774177337516073) |
+        | Status | :lucide-badge-check: In Effect |
 
 ## Preamble
 The Halls of Solaris have expanded greatly since their conception, with legislation repeatedly granting it more powers and available subtypes of legislation. As these responsibilities grow, it is important that the Halls of Solaris maintain procedures that continually ensure consistency and constitutional compliance.
@@ -136,3 +137,6 @@ The Halls of Solaris have expanded greatly since their conception, with legislat
 4. The Flamewarden should appoint any member of the Office of the Flamewarden, excluding themselves, as the designated successor of the Flamewarden, who may then be appointed as Acting Flamewarden under the relevant circumstances defined by regional law.
 5. If appointed, the Acting Flamewarden shall assume the same responsibilities and hold the same authority as the Flamewarden.
 6. In extraordinary circumstances, the Triune Circle may exercise any of the powers of the Flamewarden.
+
+*[PHSA]: The Procedures of the Halls of Solaris Act
+*[FSFA]: Flexible Solari Framework Act
