@@ -17,6 +17,15 @@ nav = [
       { "Constitution" = "archive/law/constitutional/constitution.md" },
       { "Constitutional Amendments" = [
           { "Judicial Review Constitutional Amendment" = "archive/law/constitutional/judicial.md" },
+          { "Territories and Possessions Constitutional Amendment" = "archive/law/constitutional/territories.md" },
+          { "Horizon and Command Constitutional Amendment" = "archive/law/constitutional/horizon.md" },
+          { "Citizenship Reform Constitutional Amendment" = "archive/law/constitutional/citizenship.md" },
+          { "Flamin' Hot Constitutional Amendment" = "archive/law/constitutional/flamin.md" },
+          { "Flamewarden Powers Delegation Constitutional Amendment" = "archive/law/constitutional/delegation.md" },
+          { "Voting Period Constitutional Amendment" = "archive/law/constitutional/voting.md" },
+          { "Legal Clarification Constitutional Amendment" = "archive/law/constitutional/clarification.md" },
+          { "The Skyweaver Amendment" = "archive/law/constitutional/skyweaver.md" },
+          { "Solari Procedure Constitutional Amendment" = "archive/law/constitutional/procedure.md" },
       ]},
       { "Statutory Law" = [
           { "Nomination and Election of Officials Act" = "archive/law/statutory/nomination.md" },

@@ -2,7 +2,16 @@
 var c = [{
   link: "law/constitutional/constitution/", name: "Constitution", date: "2024-11-26", authors: "Lysaris and [nation]Lumeris[/nation] (aka [nation]Oseao[/nation])",
   _children: [
-      { link: "law/constitutional/judicial/", name: "Judicial Review Constitutional Amendment", date: "2025-06-25", authors: "[nation]Cessarea[/nation]" }
+    { link: "law/constitutional/judicial/", name: "Judicial Review Constitutional Amendment", date: "2025-06-25", authors: "[nation]Cessarea[/nation]" },
+    { link: "law/constitutional/territories/", name: "Territories and Possessions Constitutional Amendment", date: "2025-09-17", authors: "[nation]Cessarea[/nation]" },
+    { link: "law/constitutional/horizon/", name: "Horizon and Command Constitutional Amendment", date: "2026-03-27", authors: "[nation]Untecna[/nation]" },
+    { link: "law/constitutional/citizenship/", name: "Citizenship Reform Constitutional Amendment", date: "2026-03-30", authors: "[nation]Merethin[/nation]" },
+    { link: "law/constitutional/flamin/", name: "Flamin' Hot Constitutional Amendment", date: "2026-04-21", authors: "[nation]Untecna[/nation]" },
+    { link: "law/constitutional/delegation/", name: "Flamewarden Powers Delegation Constitutional Amendment", date: "2026-06-17", authors: "[nation]Idinist[/nation]" },
+    { link: "law/constitutional/voting/", name: "Voting Period Constitutional Amendment", date: "2026-07-03", authors: "[nation]Idinist[/nation]" },
+    { link: "law/constitutional/clarification/", name: "Legal Clarification Constitutional Amendment", date: "2026-07-18", authors: "[nation]Idinist[/nation]" },
+    { link: "law/constitutional/skyweaver/", name: "The Skyweaver Amendment", date: "2026-08-20", authors: "[nation]Alainian Federation[/nation] and [nation]Oseao[/nation]" },
+    { link: "law/constitutional/procedure/", name: "Solari Procedure Constitutional Amendment", date: "2026-12-01", authors: "[nation]Idinist[/nation], [nation]Cessarea[/nation], and [nation]Kaidan[/nation]" },
     ]
 }];
 
@@ -39,9 +48,9 @@ document$.subscribe(function () {
         dataTreeStartExpanded:false,
         columns: [
           { title: "Name", field: "name", visible: false, variableHeight: true, headerWordWrap: true },
-          { title: "Law", field: "link", sorter: "string", width: 300, responsive: 0, formatter: "link", formatterParams: { labelField: "name", urlPrefix: "../" }, variableHeight: true, headerWordWrap: true },
+          { title: "Law", field: "link", sorter: "string", width: 375, responsive: 0, formatter: "link", formatterParams: { labelField: "name", urlPrefix: "../" }, variableHeight: true, headerWordWrap: true },
           { title: "Date Passed", field: "date", sorter: "date", width: 150, responsive: 1, variableHeight: true, headerWordWrap: true },
-          { title: "Author(s)", field: "authors", sorter: "string", width: 200, responsive: 2, formatter:nationFormatter, variableHeight: true, headerWordWrap: true }
+          { title: "Author(s)", field: "authors", sorter: "string", width: 175, responsive: 2, formatter:nationFormatter, variableHeight: true, headerWordWrap: true }
         ],
     });
   };

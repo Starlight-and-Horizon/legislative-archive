@@ -13,7 +13,7 @@ tags:
     | Author | [Cessarea](https://nationstates.net/nation=cessarea) |
     | Date passed | 25th June 2025 |
     | Voting thread | [:lucide-external-link: Link](https://discord.com/channels/1299450621044330616/1379536460725882930) |
-    | Status | :lucide-badge-check: In Effect |
+    | Applies to | [:lucide-link: Constitution](./constitution.md) |
 
 ## Preamble
 Amends the Constitution to give Aetherions the same legal authority as Luminarchs on matters of Constitutionality and grants the Flamewarden the power to arbitrate judicial reviews alongside the Triune Circle.
