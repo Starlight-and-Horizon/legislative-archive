@@ -48,9 +48,9 @@ document$.subscribe(function () {
         dataTreeStartExpanded:false,
         columns: [
           { title: "Name", field: "name", visible: false, variableHeight: true, headerWordWrap: true },
-          { title: "Law", field: "link", sorter: "string", width: 375, responsive: 0, formatter: "link", formatterParams: { labelField: "name", urlPrefix: "../" }, variableHeight: true, headerWordWrap: true },
-          { title: "Date Passed", field: "date", sorter: "date", width: 150, responsive: 1, variableHeight: true, headerWordWrap: true },
-          { title: "Author(s)", field: "authors", sorter: "string", width: 175, responsive: 2, formatter:nationFormatter, variableHeight: true, headerWordWrap: true }
+          { title: "Law", field: "link", sorter: "string", width: 350, responsive: 0, formatter: "link", formatterParams: { labelField: "name", urlPrefix: "../" }, variableHeight: true, headerWordWrap: true },
+          { title: "Date Passed", field: "date", sorter: "date", width: 130, responsive: 1, variableHeight: true, headerWordWrap: true },
+          { title: "Author(s)", field: "authors", sorter: "string", width: 225, responsive: 2, formatter:nationFormatter, variableHeight: true, headerWordWrap: true }
         ],
     });
   };
@@ -64,9 +64,9 @@ document$.subscribe(function () {
         dataTreeStartExpanded:false,
         columns: [
           { title: "Name", field: "name", visible: false, variableHeight: true, headerWordWrap: true },
-          { title: "Law", field: "link", sorter: "string", width: 300, responsive: 0, formatter: "link", formatterParams: { labelField: "name", urlPrefix: "../" }, variableHeight: true, headerWordWrap: true },
-          { title: "Date Passed", field: "date", sorter: "date", width: 150, responsive: 1, variableHeight: true, headerWordWrap: true },
-          { title: "Author(s)", field: "authors", sorter: "string", width: 200, responsive: 2, formatter:nationFormatter, variableHeight: true, headerWordWrap: true }
+          { title: "Law", field: "link", sorter: "string", width: 325, responsive: 0, formatter: "link", formatterParams: { labelField: "name", urlPrefix: "../" }, variableHeight: true, headerWordWrap: true },
+          { title: "Date Passed", field: "date", sorter: "date", width: 130, responsive: 1, variableHeight: true, headerWordWrap: true },
+          { title: "Author(s)", field: "authors", sorter: "string", width: 225, responsive: 2, formatter:nationFormatter, variableHeight: true, headerWordWrap: true }
         ],
     });
   };
@@ -85,9 +85,9 @@ document$.subscribe(function () {
         dataTreeStartExpanded:true,
         columns: [
           { title: "Name", field: "name", visible: false, variableHeight: true, headerWordWrap: true },
-          { title: "Law", field: "link", sorter: "string", width: 300, responsive: 0, formatter: "link", formatterParams: { labelField: "name", urlPrefix: "../" }, variableHeight: true, headerWordWrap: true },
-          { title: "Date Passed", field: "date", sorter: "date", width: 150, responsive: 1, variableHeight: true, headerWordWrap: true },
-          { title: "Author(s)", field: "authors", sorter: "string", width: 200, responsive: 2, formatter:nationFormatter, variableHeight: true, headerWordWrap: true }
+          { title: "Law", field: "link", sorter: "string", width: 325, responsive: 0, formatter: "link", formatterParams: { labelField: "name", urlPrefix: "../" }, variableHeight: true, headerWordWrap: true },
+          { title: "Date Passed", field: "date", sorter: "date", width: 130, responsive: 1, variableHeight: true, headerWordWrap: true },
+          { title: "Author(s)", field: "authors", sorter: "string", width: 225, responsive: 2, formatter:nationFormatter, variableHeight: true, headerWordWrap: true }
         ],
     });
   }
