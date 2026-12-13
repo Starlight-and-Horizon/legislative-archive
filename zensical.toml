@@ -11,6 +11,7 @@ repo_name = "idinist/archiver"
 
 nav = [
   { "Home" = "index.md" },
+  { "About" = "about.md" },
   { "Archives" = [
       { "Overview" = "archive/overview.md" },
       { "Constitution" = "archive/law/constitutional/constitution.md" },
@@ -19,6 +20,13 @@ nav = [
       ]},
       { "Statutory Law" = [
           { "Nomination and Election of Officials Act" = "archive/law/statutory/nomination.md" },
+          { "Electoral Expedience Act" = "archive/law/statutory/expedience.md" },
+          { "Nomination and Election of Officials Act Amendment" = "archive/law/statutory/nomination_amend.md" },
+          { "Horizon Representation Act" = "archive/law/statutory/horizon.md" }
+      ]},
+      { "Repeals and Repealed Law" = [
+          { "Regional Holidays Act" = "archive/law/statutory/repeal/holiday.md" },
+          { "Repeal: Regional Holidays Act" = "archive/law/statutory/repeal/holiday_repeal.md" }
       ]}
   ]}
 ]
@@ -56,7 +64,7 @@ features = [
   "navigation.instant.progress",
   "navigation.path",
   # "navigation.prune",
-  "navigation.sections",
+  # "navigation.sections",
   "navigation.tabs",
   # "navigation.tabs.sticky",
   "navigation.top",
