@@ -1,4 +1,5 @@
 [project]
+strict = true
 site_url = "https://hippoprogrammer.github.io/archiver/"
 site_name = "Halls of Solaris"
 site_author = "Idinist"
