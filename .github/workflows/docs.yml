@@ -20,8 +20,12 @@ jobs:
       - uses: actions/setup-python@v6
         with:
           python-version: 3.x
-      - run: npm install terser -g
-      - run: terser scripts_src/archive_tables.js --compress --mangle --output docs/scripts/archive_tables.js
+      - run: wget --output-document docs/stylesheets/tabulator_semanticui.min.css https://unpkg.com/tabulator-tables@6.6.1/dist/css/tabulator_semanticui.min.css
+      - run: wget --output-document docs/scripts/tabulator.min.js https://unpkg.com/tabulator-tables@6.6.1/dist/js/tabulator.min.js
+      - run: wget --output-document docs/scripts/luxon.min.js https://cdn.jsdelivr.net/npm/luxon@3.7.2/build/global/luxon.min.js
+      - run: npm install terser uglifycss -g
+      - run: terser override_src/scripts/archive_tables.js --compress --mangle --output docs/scripts/archive_tables.js
+      - run: uglifycss override_src/stylesheets/zensical_tabulator_slate_link.css > docs/stylesheets/zensical_tabulator_slate_link.css
       - run: pip install zensical
       - run: zensical build --clean
       - uses: actions/upload-pages-artifact@v5
