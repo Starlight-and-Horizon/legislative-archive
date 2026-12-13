@@ -7,7 +7,7 @@ tags:
 # Nomination and Election of Officials Act
 !!! abstract
     A law that regulates the procedures for Starlight and Horizon elections.
-!!! info inline end "Amendment info"
+!!! info inline end "Law Info"
     | Field | Value |
     | :---: | :---: |
     | Authors | [Orbital Tonnerre](https://nationstates.net/nation=orbital_tonnerre), [Hjem System](https://nationstates.net/nation=hjem_system), and [Zerph](https://nationstates.net/nation=zerph) |

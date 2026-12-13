@@ -7,7 +7,7 @@ tags:
 # Judicial Review Constitutional Amendment
 !!! abstract
     A constitutional amendment that adds the concept of judicial reviews (i.e. law compliance checks) to the Constitution.
-!!! info inline end "Amendment info"
+!!! info inline end "Amendment Info"
     | Field | Value |
     | :---: | :---: |
     | Author | [Cessarea](https://nationstates.net/nation=cessarea) |
@@ -20,6 +20,6 @@ Amends the Constitution to give Aetherions the same legal authority as Luminarch
 
 ## Article I - Of The Amendments to the Constitution
 1. The following shall replace Clause 3 of Section 3, Article IV:
-    1. The Triune Circle and the Flamewarden may independently call for a judicial review of any actions taken by the Triune Circle, Executive Government, Halls of Solaris or any other Starlight governmental institution to ensure compliance with the Constitution. The Triune Circle and the Flamewarden, convening together, have the ultimate authority on matters of constitutionality.
+> The Triune Circle and the Flamewarden may independently call for a judicial review of any actions taken by the Triune Circle, Executive Government, Halls of Solaris or any other Starlight governmental institution to ensure compliance with the Constitution. The Triune Circle and the Flamewarden, convening together, have the ultimate authority on matters of constitutionality.
 2. The following shall replace Clause 6 of Section 3, Article IV:
-    1. The Triune Circle and the Flamewarden, together, have the right to overturn laws or actions found unconstitutional via a judicial review and may provide rulings to clarify the interpretation of the Constitution and extant laws.
+> The Triune Circle and the Flamewarden, together, have the right to overturn laws or actions found unconstitutional via a judicial review and may provide rulings to clarify the interpretation of the Constitution and extant laws.
