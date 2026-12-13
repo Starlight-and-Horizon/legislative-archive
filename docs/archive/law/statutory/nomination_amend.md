@@ -5,7 +5,7 @@ tags:
   - statutory
   - amendment
 ---
-# Nomination and Election of Officials Act Act
+# Nomination and Election of Officials Act Amendment
 !!! abstract
     An amendment that reduces the length of the election nomination, campaigning and voting periods, and clarifies some unclear language.
 !!! info inline end "Amendment Info"
