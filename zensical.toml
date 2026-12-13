@@ -28,14 +28,27 @@ nav = [
           { "Solari Procedure Constitutional Amendment" = "archive/law/constitutional/procedure.md" },
       ]},
       { "Statutory Law" = [
-          { "Nomination and Election of Officials Act" = "archive/law/statutory/nomination.md" },
-          { "Electoral Expedience Act" = "archive/law/statutory/expedience.md" },
-          { "Nomination and Election of Officials Act Amendment" = "archive/law/statutory/nomination_amend.md" },
-          { "Horizon Representation Act" = "archive/law/statutory/horizon.md" }
-      ]},
-      { "Repeals and Repealed Law" = [
-          { "Regional Holidays Act" = "archive/law/statutory/repeal/holiday.md" },
-          { "Repeal: Regional Holidays Act" = "archive/law/statutory/repeal/holiday_repeal.md" }
+          { "New Law" = [
+              { "Nomination and Election of Officials Act" = "archive/law/statutory/nomination.md" },
+              { "The Honorary Titles Act" = "archive/law/statutory/honorary.md" },
+              { "The Procedures of the Halls of Solaris Act" = "archive/law/statutory/procedures.md" },
+              { "Judicial Review Act" = "archive/law/statutory/judicial.md" },
+              { "Starlight Sanctions Standards Act" = "archive/law/statutory/sanctions.md" }
+          ]},
+          { "Amendments" = [
+              { "Electoral Expedience Act" = "archive/law/statutory/expedience.md" },
+              { "Nomination and Election of Officials Act Amendment" = "archive/law/statutory/nomination_amend.md" },
+              { "Horizon Representation Act" = "archive/law/statutory/horizon.md" },
+              { "Orders of Merit Act" = "archive/law/statutory/merit.md" },
+              { "The Honorary Titles Act Amendment" = "archive/law/statutory/honorary_amend.md" },
+              { "Flexible Solari Framework Act" = "archive/law/statutory/flexible_framework.md" },
+          ]},
+          { "Repeals" = [
+              { "Repeal: Regional Holidays Act" = "archive/law/statutory/repeal/holiday_repeal.md" }
+          ]},
+          { "Repealed Law" = [
+              { "Regional Holidays Act" = "archive/law/statutory/repeal/holiday.md" },
+          ]}
       ]}
   ]}
 ]
