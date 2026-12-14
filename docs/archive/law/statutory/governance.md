@@ -26,6 +26,7 @@ Believing this will serve as an adequate replacement for the recently repealed D
 
 ## Article I - Terms and Definitions
 For the purposes of this Act and Starlight and Horizon’s broader legal system, the following terms are defined to clarify usage and resolve ambiguity. These definitions shall not be construed as requiring any specific executive governance structure.
+
   1. **Executive Government**: The Triune Circle, Skyweaver, Aethereal Councilors, Ministers, Deputy Ministers, and any Starborn appointed to an Equivalent Role for the preceding two positions.
   2. **Aethereal Councilor**: A Starborn appointed by the Triune Circle to perform a variety of duties, including but not limited to advising the Triune Circle on their duties and having leadership over a wider area of responsibility than a Minister.
   3. **Minister**: A Starborn appointed by the Triune Circle and entrusted with leadership over a defined area of responsibility, project, or function within the Executive Government.
@@ -35,6 +36,7 @@ For the purposes of this Act and Starlight and Horizon’s broader legal system,
 
 ## Article II - Appointment and Dismissal
 The appointment and removal of Starborn to the Executive Government shall be governed in accordance with the Constitution of Starlight and Horizon and the authority vested therein in the Triune Circle.
+
   1. The Triune Circle retains the authority, as specified in the Constitution, to confirm, revoke, or dismiss any executive appointment, including Ministers, Deputy Ministers, and any Equivalent Roles, at will, and for any reason.
   2. Any delegation of said executive authority shall be limited in scope to the responsibilities assigned, for the duration specified, and shall remain subject to review, modification, or revocation by the Triune Circle as necessary.
 
