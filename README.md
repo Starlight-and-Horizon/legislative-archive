@@ -8,5 +8,11 @@ The site is hosted with GitHub Pages publicly: view at https://idinist.github.io
 Clone the repo:
 ```git clone https://github.com/idinist/archiver.git```
 
+Minify / copy the relevant scripts and stylesheets:
+```
+cp override_src/scripts/*
+cp override_src/stylesheets/*
+```
+
 Use [Zensical](https://github.com/zensical/zensical) with `uv` to serve the local build on port 8000:
 ```uvx zensical serve```

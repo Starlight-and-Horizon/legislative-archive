@@ -22,6 +22,8 @@ jobs:
       - uses: actions/setup-python@v6
         with:
           python-version: 3.x
+      - run: rm docs/scripts/*
+      - run: rm docs/stylesheets/*
       - run: wget --output-document docs/stylesheets/tabulator_semanticui.min.css https://unpkg.com/tabulator-tables@6.6.1/dist/css/tabulator_semanticui.min.css
       - run: wget --output-document docs/scripts/tabulator.min.js https://unpkg.com/tabulator-tables@6.6.1/dist/js/tabulator.min.js
       - run: wget --output-document docs/scripts/luxon.min.js https://cdn.jsdelivr.net/npm/luxon@3.7.2/build/global/luxon.min.js
