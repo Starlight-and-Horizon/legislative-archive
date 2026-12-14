@@ -14,7 +14,7 @@ tags:
     | Author | [Cessarea](https://nationstates.net/nation=cessarea) |
     | Date passed | 23rd February 2025 |
     | Voting thread | [:lucide-external-link: Link](https://discord.com/channels/1299450621044330616/1342614242981052486) |
-    | Applies to | [:lucide-link: The Honorary Titles Act](./honorary.md) |
+    | Applies to | [:lucide-link: The Honorary Titles Act](../honorary.md) |
 
 ## Preamble
 Amends the Honorary Titles Act to create Orders of Merit for Starlight, which serve as further means of recognising contributions to the Region.

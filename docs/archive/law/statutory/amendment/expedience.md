@@ -16,7 +16,7 @@ tags:
     | Author | [Cessarea](https://nationstates.net/nation=cessarea) |
     | Date passed | 4th June 2025 |
     | Voting thread | [:lucide-external-link: Link](https://discord.com/channels/1299450621044330616/1376807794576982138) |
-    | Applies to | [:lucide-link: Nomination and Election of Officials Act](./nomination.md) |
+    | Applies to | [:lucide-link: Nomination and Election of Officials Act](../nomination.md) |
 
 ## Article I - Amendments
 1. Clause 6 of *Article I - Nominations of the Nomination and Election of Officials Act* shall be replaced with the following:

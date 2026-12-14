@@ -8,7 +8,7 @@ tags:
 !!! abstract
     A law that creates procedures for the running of the Halls of Solaris.
 !!! note
-    This bill's original text was completely replaced by the [Flexible Solari Framework Act](./flexible_framework.md), which the text given here reflects.
+    This bill's original text was completely replaced by the [Flexible Solari Framework Act](./amendment/flexible_framework.md), which the text given here reflects.
 !!! info inline end "Law Info"
     === "Original (PHSA)"
         | Field | Value |

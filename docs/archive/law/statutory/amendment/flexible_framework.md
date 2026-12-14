@@ -8,7 +8,7 @@ tags:
 !!! abstract
     A law that completely reforms procedures for the running of the Halls of Solaris.
 !!! note
-    This law completely replaces the text of [the Procedures of the Halls of Solaris Act](./procedures.md), as specified in its Implementation Clause, and is therefore not a standalone bill but an amendment.
+    This law completely replaces the text of [the Procedures of the Halls of Solaris Act](../procedures.md), as specified in its Implementation Clause, and is therefore not a standalone bill but an amendment.
 !!! info inline end "Law Info"
     | Field | Value |
     | :---: | :---: |

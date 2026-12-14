@@ -20,39 +20,56 @@ var s = [
   {
     link: "law/statutory/nomination/", name: "Nomination and Election of Officials Act", date: "2024-12-04", authors: "[nation]Orbital Tonnerre[/nation], [nation]Hjem System[/nation], and [nation]Zerph[/nation]",
     _children: [
-      { link: "law/statutory/expedience/", name: "Electoral Expedience Act", date: "2025-06-04", authors: "[nation]Cessarea[/nation]" },
-      { link: "law/statutory/nomination_amend/", name: "Nomination and Election of Officials Act Amendment", date: "2026-05-24", authors: "[nation]Alainian Federation[/nation]" },
-      { link: "law/statutory/horizon/", name: "Horizon Representation Act", date: "2026-10-01", authors: "[nation]Idinist[/nation]"},
-      ]
+      { link: "law/statutory/amendment/expedience/", name: "Electoral Expedience Act", date: "2025-06-04", authors: "[nation]Cessarea[/nation]" },
+      { link: "law/statutory/amendment/nomination_amend/", name: "Nomination and Election of Officials Act Amendment", date: "2026-05-24", authors: "[nation]Alainian Federation[/nation]" },
+      { link: "law/statutory/amendment/horizon/", name: "Horizon Representation Act", date: "2026-10-01", authors: "[nation]Idinist[/nation]" },
+    ]
   },
   {
     link: "law/statutory/honorary/", name: "The Honorary Titles Act", date: "2025-02-11", authors: "[nation]Spaceship Earth[/nation] and [nation]Irenae[/nation]",
     _children: [
-      { link: "law/statutory/merit/", name: "Orders of Merit Act", date: "2025-02-26", authors: "[nation]Cessarea[/nation]" },
-      { link: "law/statutory/honorary_amend/", name: "The Honorary Titles Act Amendment", date: "2026-01-19", authors: "[nation]Oseao[/nation]" },
-      { link: "law/statutory/horizon/", name: "Horizon Representation Act", date: "2026-10-01", authors: "[nation]Idinist[/nation]"},
+      { link: "law/statutory/amendment/merit/", name: "Orders of Merit Act", date: "2025-02-26", authors: "[nation]Cessarea[/nation]" },
+      { link: "law/statutory/amendment/honorary_amend/", name: "The Honorary Titles Act Amendment", date: "2026-01-19", authors: "[nation]Oseao[/nation]" },
+      { link: "law/statutory/amendment/horizon/", name: "Horizon Representation Act", date: "2026-10-01", authors: "[nation]Idinist[/nation]" },
     ]
   },
   {
     link: "law/statutory/procedures/", name: "The Procedures of the Halls of Solaris Act", date: "2025-04-05", authors: "[nation]Kaidan[/nation]",
     _children: [
       { link: "law/constitutional/voting/", name: "Voting Period Constitutional Amendment", date: "2026-07-03", authors: "[nation]Idinist[/nation]" },
-      { link: "law/statutory/horizon/", name: "Horizon Representation Act", date: "2026-10-01", authors: "[nation]Idinist[/nation]" },
-      { link: "law/statutory/flexible_framework/", name: "Flexible Solari Framework Act", date: "2026-11-30", authors: "[nation]Idinist[/nation], [nation]Cessarea[/nation], and [nation]Kaidan[/nation]" },
+      { link: "law/statutory/amendment/horizon/", name: "Horizon Representation Act", date: "2026-10-01", authors: "[nation]Idinist[/nation]" },
+      { link: "law/statutory/amendment/flexible_framework/", name: "Flexible Solari Framework Act", date: "2026-11-30", authors: "[nation]Idinist[/nation], [nation]Cessarea[/nation], and [nation]Kaidan[/nation]" },
     ]
   },
   {
     link: "law/statutory/judicial/", name: "Judicial Review Act", date: "2025-07-01", authors: "[nation]Cessarea[/nation] and [nation]Zerph[/nation]",
     _children: [
-      { link: "law/statutory/horizon/", name: "Horizon Representation Act", date: "2026-10-01", authors: "[nation]Idinist[/nation]"},
+      { link: "law/statutory/amendment/horizon/", name: "Horizon Representation Act", date: "2026-10-01", authors: "[nation]Idinist[/nation]" },
     ]
   },
   {
     link: "law/statutory/sanctions/", name: "Starlight Sanctions Standards Act", date: "2025-08-15", authors: "[nation]Alainian Federation[/nation]",
     _children: [
-      { link: "law/statutory/horizon/", name: "Horizon Representation Act", date: "2026-10-01", authors: "[nation]Idinist[/nation]"},
+      { link: "law/statutory/amendment/horizon/", name: "Horizon Representation Act", date: "2026-10-01", authors: "[nation]Idinist[/nation]" },
     ]
   },
+  {
+    link: "law/statutory/penal/", name: "Penal Code", date: "2025-12-14", authors: "[nation]Cessarea[/nation]",
+    _children: [
+      { link: "law/statutory/amendment/horizon/", name: "Horizon Representation Act", date: "2026-10-01", authors: "[nation]Idinist[/nation]" },
+      { link: "law/statutory/amendment/misrepresentation/", name: "Government Misrepresentation Act", date: "2026-10-12", authors: "[nation]Idinist[/nation]" },
+    ]
+  },
+  {
+    link: "law/statutory/governance/", name: "The Flexible & Standardized Governance Act", date: "2026-01-30", authors: "[nation]Oseao[/nation] and [nation]Alainian Federation[/nation]",
+    _children: [
+      { link: "law/constitutional/skyweaver/", name: "The Skyweaver Amendment", date: "2026-08-20", authors: "[nation]Alainian Federation[/nation] and [nation]Oseao[/nation]" },
+      { link: "law/statutory/amendment/horizon/", name: "Horizon Representation Act", date: "2026-10-01", authors: "[nation]Idinist[/nation]" },
+    ]
+  },
+  {
+    link: "law/statutory/draconian/", name: "The Draconian Act", date: "2026-07-22", authors: "[nation]Cessarea[/nation]"
+  }
 ];
 
 // repeal table data
