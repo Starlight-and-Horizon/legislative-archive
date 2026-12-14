@@ -69,16 +69,49 @@ var s = [
   },
   {
     link: "law/statutory/draconian/", name: "The Draconian Act", date: "2026-07-22", authors: "[nation]Cessarea[/nation]"
-  }
+  },
+  {
+    link: "law/statutory/holiday/", name: "The Holiday Creation Act", date: "2026-07-25", authors: "[nation]Untecna[/nation]",
+    _children: [
+      { link: "law/statutory/amendment/holiday_amend/", name: "The Holiday Improvement Act", date: "2026-11-07", authors: "[nation]Untecna[/nation]" },
+    ]
+  },
+  {
+    link: "law/statutory/human/", name: "The Human Creativity Act", date: "2026-08-31", authors: "[nation]Stevist Guam[/nation], [nation]RKD[/nation], and [nation]Nova Angleterre[/nation]"
+  },
+  {
+    link: "law/statutory/mandate/", name: "The Mandate of the Stars Act", date: "2026-09-19", authors: "[nation]Oseao[/nation], [nation]Imantica[/nation], [nation]Stevist Guam[/nation], and [nation]Idinist[/nation]"
+  },
 ];
 
 // repeal table data
-var r = [{
-  link: "law/statutory/repeal/holiday/", name: "Regional Holidays Act", date: "2025-01-06", authors: "[nation]Spaceship Earth[/nation]",
-  _children: [
-    { link: "law/statutory/repeal/holiday_repeal/", name: "Repeal: \"Regional Holidays Act\"", date: "2026-04-09", authors: "[nation]Alainian Federation[/nation] and [nation]Imantica[/nation]" },
-  ]
-}];
+var r = [
+  {
+    link: "law/statutory/repeal/holiday/", name: "Regional Holidays Act", date: "2025-01-06", authors: "[nation]Spaceship Earth[/nation]",
+    _children: [
+      { link: "law/statutory/repeal/holiday_repeal/", name: "Repeal: \"Regional Holidays Act\"", date: "2026-04-09", authors: "[nation]Alainian Federation[/nation] and [nation]Imantica[/nation]" },
+    ]
+  },
+  {
+    link: "law/statutory/repeal/deputy/", name: "The Deputy Ministerial Act", date: "2025-02-12", authors: "[nation]Eastern Arba Fir[/nation] and [nation]Missouria[/nation]",
+    _children: [
+      { link: "law/statutory/repeal/deputy_repeal/", name: "Repeal: \"The Deputy Ministerial Act\"", date: "2026-01-22", authors: "[nation]Alainian Federation[/nation], [nation]Dogeland[/nation], and [nation]Untecna[/nation]" },
+    ]
+  },
+  {
+    link: "law/statutory/repeal/penal_procedure/", name: "Penal Procedure Code", date: "2025-12-14", authors: "[nation]Cessarea[/nation]",
+    _children: [
+      { link: "law/statutory/repeal/penal_procedure_repeal/", name: "Repeal: \"Penal Procedure Code\"", date: "2026-07-22", authors: "[nation]Oseao[/nation], [nation]Kadaizee[/nation], and [nation]Dogeland[/nation]" },
+    ]
+  },
+  {
+    link: "law/statutory/repeal/wavp/", name: "World Assembly Voting Policy Act", date: "2025-04-09", authors: "[nation]Cessarea[/nation]",
+    _children: [
+      { link: "law/statutory/amendment/horizon/", name: "Horizon Representation Act", date: "2026-10-01", authors: "[nation]Idinist[/nation]" },
+      { link: "law/statutory/repeal/wavp_repeal/", name: "Repeal: \"World Assembly Voting Policy Act\"", date: "2026-10-22", authors: "[nation]Alainian Federation[/nation] and [nation]Centennium[/nation]" },
+    ]
+  },
+];
 
 const expandElement = '<svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#ffc105" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-square-plus preview-icon"><rect width="18" height="18" x="3" y="3" rx="2"/><path d="M8 12h8"/><path d="M12 8v8"/></svg>';
 const collapseElement = '<svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#ffc105" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-square-minus preview-icon"><rect width="18" height="18" x="3" y="3" rx="2"/><path d="M8 12h8"/></svg>';

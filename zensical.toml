@@ -34,21 +34,35 @@ nav = [
               { "The Honorary Titles Act" = "archive/law/statutory/honorary.md" },
               { "The Procedures of the Halls of Solaris Act" = "archive/law/statutory/procedures.md" },
               { "Judicial Review Act" = "archive/law/statutory/judicial.md" },
-              { "Starlight Sanctions Standards Act" = "archive/law/statutory/sanctions.md" }
+              { "Starlight Sanctions Standards Act" = "archive/law/statutory/sanctions.md" },
+              { "Penal Code" = "archive/law/statutory/penal.md" },
+              { "The Flexible & Standardized Governance Act" = "archive/law/statutory/governance.md" },
+              { "The Draconian Act" = "archive/law/statutory/draconian.md" },
+              { "The Holiday Creation Act" = "archive/law/statutory/holiday.md" },
+              { "The Human Creativity Act" = "archive/law/statutory/human.md" },
+              { "The Mandate of the Stars Act" = "archive/law/statutory/mandate.md" },
           ]},
           { "Amendments" = [
-              { "Electoral Expedience Act" = "archive/law/statutory/expedience.md" },
-              { "Nomination and Election of Officials Act Amendment" = "archive/law/statutory/nomination_amend.md" },
-              { "Horizon Representation Act" = "archive/law/statutory/horizon.md" },
-              { "Orders of Merit Act" = "archive/law/statutory/merit.md" },
-              { "The Honorary Titles Act Amendment" = "archive/law/statutory/honorary_amend.md" },
-              { "Flexible Solari Framework Act" = "archive/law/statutory/flexible_framework.md" },
+              { "Electoral Expedience Act" = "archive/law/statutory/amendment/expedience.md" },
+              { "Nomination and Election of Officials Act Amendment" = "archive/law/statutory/amendment/nomination_amend.md" },
+              { "Horizon Representation Act" = "archive/law/statutory/amendment/horizon.md" },
+              { "Orders of Merit Act" = "archive/law/statutory/amendment/merit.md" },
+              { "The Honorary Titles Act Amendment" = "archive/law/statutory/amendment/honorary_amend.md" },
+              { "Flexible Solari Framework Act" = "archive/law/statutory/amendment/flexible_framework.md" },
+              { "Governmental Misrepresentation Act" = "archive/law/statutory/amendment/misrepresentation.md" },
+              { "The Holiday Improvement Act" = "archive/law/statutory/amendment/holiday_amend.md" },
           ]},
           { "Repeals" = [
-              { "Repeal: Regional Holidays Act" = "archive/law/statutory/repeal/holiday_repeal.md" }
+              { "Repeal: Regional Holidays Act" = "archive/law/statutory/repeal/holiday_repeal.md" },
+              { "Repeal: The Deputy Ministerial Act" = "archive/law/statutory/repeal/deputy_repeal.md" },
+              { "Repeal: Penal Procedure Code" = "archive/law/statutory/repeal/penal_procedure_repeal.md" },
+              { "Repeal: World Assembly Voting Policy Act" = "archive/law/statutory/repeal/wavp_repeal.md"},
           ]},
           { "Repealed Law" = [
               { "Regional Holidays Act" = "archive/law/statutory/repeal/holiday.md" },
+              { "The Deputy Ministerial Act" = "archive/law/statutory/repeal/deputy.md" },
+              { "Penal Procedure Code" = "archive/law/statutory/repeal/penal_procedure.md" },
+              { "World Assembly Voting Policy Act" = "archive/law/statutory/repeal/wavp.md"},
           ]}
       ]}
   ]}

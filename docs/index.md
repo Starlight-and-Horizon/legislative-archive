@@ -12,7 +12,7 @@ This is a Markdown-based mirror of the Halls of Solaris Archives, designed with 
 ## Roadmap
 - [x] Basic implementation of all main features
 - [x] All Constitutional amendments copied
-- [ ] All Statutory law copied
+- [x] All Statutory law copied
 - [ ] All Decrees copied
 - [ ] All Honorary Titles copied
 - [ ] All Orders of Merit copied
