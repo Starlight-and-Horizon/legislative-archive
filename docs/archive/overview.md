@@ -17,3 +17,28 @@ tags:
 
 ## Repealed Law
 <div id="repeal-table">
+
+## Decrees (Executive Orders)
+!!! bug "Not added"
+    Decrees are not available in this copy of the Archives at present. Please consult the gameside Archives, [here](https://www.nationstates.net/page=dispatch/id=2629921#decrees).
+<div id="decree-table">
+
+## Treaties
+!!! bug "Not added"
+    Treaties are not available in this copy of the Archives at present. Please consult the gameside Archives, [here](https://www.nationstates.net/page=dispatch/id=2629921#treaties).
+<div id="treaty-table">
+
+## Policies
+!!! bug "Not added"
+    Decrees are not available in this copy of the Archives at present. Please consult the gameside Archives, [here](https://www.nationstates.net/page=dispatch/id=2629921#policies).
+<div id="policy-table">
+
+## Orders of Merit
+!!! bug "Not added"
+    Orders of Merit are not available in this copy of the Archives at present. Please consult the gameside Archives, [here](https://www.nationstates.net/page=dispatch/id=2629921#orders), and the Orders of Merit dispatch, [here](https://www.nationstates.net/page=dispatch/id=2684295).
+<div id="oom-table">
+
+## Honorary Titles
+!!! bug "Not added"
+    Orders of Merit are not available in this copy of the Archives at present. Please consult the gameside Archives, [here](https://www.nationstates.net/page=dispatch/id=2629921#honorary), and the Honorary Titles dispatch, [here](https://www.nationstates.net/page=dispatch/id=2803682).
+<div id="honorary-table">
