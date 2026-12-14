@@ -137,6 +137,3 @@ The Halls of Solaris have expanded greatly since their conception, with legislat
 4. The Flamewarden should appoint any member of the Office of the Flamewarden, excluding themselves, as the designated successor of the Flamewarden, who may then be appointed as Acting Flamewarden under the relevant circumstances defined by regional law.
 5. If appointed, the Acting Flamewarden shall assume the same responsibilities and hold the same authority as the Flamewarden.
 6. In extraordinary circumstances, the Triune Circle may exercise any of the powers of the Flamewarden.
-
-*[PHSA]: The Procedures of the Halls of Solaris Act
-*[FSFA]: Flexible Solari Framework Act
