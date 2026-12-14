@@ -113,6 +113,20 @@ var r = [
   },
 ];
 
+// honorary title table data
+var h = [
+  { link: "law/honorary/lysaris/", title: "Luminarch Emerita", recipient: "Lysaris", date: "2025-02-24", authors: "[nation]Spaceship Earth[/nation]" },
+  { link: "law/honorary/lysaris/", title: "Honorary Founder", recipient: "Lysaris", date: "2025-02-24", authors: "[nation]Spaceship Earth[/nation]" },
+  { link: "law/honorary/kaidan_solari/", title: "Solari Extraordinaire", recipient: "[nation]Kaidan[/nation]", date: "2025-04-29", authors: "[nation]Nova Centaurus[/nation]" },
+  { link: "law/honorary/hjem_roleplayer/", title: "Roleplayer Extraordinaire", recipient: "[nation]Hjem System[/nation]", date: "2025-12-28", authors: "[nation]Oseao[/nation]" },
+  { link: "law/honorary/foixla_roleplayer/", title: "Roleplayer Extraordinaire", recipient: "[nation]Foixla[/nation]", date: "2026-01-16", authors: "[nation]Oseao[/nation] and [nation]Stevist Guam[/nation]" },
+  { link: "law/honorary/irenae_founder/", title: "Honorary Founder", recipient: "[nation]Irenae[/nation]", date: "2026-04-26", authors: "[nation]Alainian Federation[/nation] and [nation]Oseao[/nation]" },
+  { link: "law/honorary/imantica_roleplayer/", title: "Roleplayer Extraordinaire", recipient: "[nation]Imantica[/nation]", date: "2026-07-17", authors: "[nation]Oseao[/nation] and [nation]Alainian Federation[/nation]" },
+  { link: "law/honorary/kitteh_roleplayer/", title: "Roleplayer Extraordinaire", recipient: "[nation]Stevist Guam[/nation]", date: "2026-07-21", authors: "[nation]Oseao[/nation], [nation]Cuchimilco[/nation], and [nation]Tristaea[/nation]" },
+  { link: "law/honorary/celia_roleplayer/", title: "Roleplayer Extraordinaire", recipient: "[nation]Alainian Federation[/nation]", date: "2026-08-17", authors: "[nation]Oseao[/nation], [nation]Centennium[/nation], and [nation]Foixla[/nation]" },
+  { link: "law/honorary/idinist_solari/", title: "Solari Extraordinaire", recipient: "[nation]Idinist[/nation]", date: "2026-11-27", authors: "[nation]Alainian Federation[/nation]" },
+];
+
 const expandElement = '<svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#ffc105" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-square-plus preview-icon"><rect width="18" height="18" x="3" y="3" rx="2"/><path d="M8 12h8"/><path d="M12 8v8"/></svg>';
 const collapseElement = '<svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#ffc105" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-square-minus preview-icon"><rect width="18" height="18" x="3" y="3" rx="2"/><path d="M8 12h8"/></svg>';
 
@@ -180,5 +194,24 @@ document$.subscribe(function () {
         { title: "Author(s)", field: "authors", sorter: "string", width: 225, responsive: 2, formatter:nationFormatter, variableHeight: true, headerWordWrap: true }
       ],
     });
-  }
+  };
+
+  if (document.getElementById("honorary-table") !== null) {
+    new Tabulator("#honorary-table", {
+      responsiveLayout: "hide",
+      layout:"fitDataStretch",
+      data:h,
+      dataTree:true,
+      dataTreeStartExpanded: false,
+      dataTreeExpandElement: expandElement,
+      dataTreeCollapseElement: collapseElement,
+      columns: [
+        { title: "Honorary Title", field: "title", sorter: "string", visible: false, variableHeight: true, headerWordWrap: true },
+        { title: "Honorary Title", field: "link", sorter: "string", width: 250, responsive: 0, formatter: "link", formatterParams: { labelField: "title", urlPrefix: "../" }, variableHeight: true, headerWordWrap: true },
+        { title: "Recipient", field: "recipient", sorter: "string", width: 175, responsive: 1, formatter:nationFormatter, variableHeight: true, headerWordWrap: true },
+        { title: "Date Ratified", field: "date", sorter: "date", width: 140, responsive: 2, variableHeight: true, headerWordWrap: true },
+        { title: "Sponsor(s)", field: "authors", sorter: "string", width: 225, responsive: 2, formatter:nationFormatter, variableHeight: true, headerWordWrap: true },
+      ],
+    });
+  };
 })
