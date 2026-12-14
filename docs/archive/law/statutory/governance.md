@@ -53,3 +53,15 @@ The appointment and removal of Starborn to the Executive Government shall be gov
 ## Article V - Implementation Clause
 1. This Act shall take effect immediately after passage.
 2. The Triune Circle shall oversee implementation, while still recognizing existing appointments and delegations of power, and may issue guidance to ensure clarity as needed.
+
+*[Executive Government]: The Triune Circle, Skyweaver, Aethereal Councilors, Ministers, Deputy Ministers, and any Starborn appointed to an Equivalent Role for the preceding two positions.
+
+*[Aethereal Councilor]: A Starborn appointed by the Triune Circle to perform a variety of duties, including but not limited to advising the Triune Circle on their duties and having leadership over a wider area of responsibility than a Minister.
+
+*[Minister]: A Starborn appointed by the Triune Circle and entrusted with leadership over a defined area of responsibility, project, or function within the Executive Government.
+
+*[Deputy Minister]: A Starborn appointed by a Minister or equivalent executive authority, with the express approval and ongoing oversight of the Triune Circle.
+
+*[Equivalent Role]: Any position established under an alternative executive structure that fulfills a role substantially similar to that of an Aethereal Councilor, Minister, or Deputy Minister, with a clearly defined scope and purpose.
+
+*[Cabinet]: For the purposes of this Act, the Cabinet shall be understood as the collective body composed of the Triune Circle, the Skyweaver, and any Aethereal Councilors, Ministers or Equivalent Roles exercising responsibilities equivalent in scope to that of a Minister.
