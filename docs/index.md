@@ -14,7 +14,7 @@ This is a Markdown-based mirror of the Halls of Solaris Archives, designed with 
 - [x] All Constitutional amendments copied
 - [x] All Statutory law copied
 - [ ] All Decrees copied
-- [ ] All Honorary Titles copied
+- [x] All Honorary Titles copied
 - [ ] All Orders of Merit copied
 - [ ] All Treaties copied
 - [ ] All Policies copied

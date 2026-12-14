@@ -64,7 +64,18 @@ nav = [
               { "Penal Procedure Code" = "archive/law/statutory/repeal/penal_procedure.md" },
               { "World Assembly Voting Policy Act" = "archive/law/statutory/repeal/wavp.md"},
           ]}
-      ]}
+      ]},
+      { "Honorary Titles" = [
+        { "Lysaris for Luminarch Emerita and Honorary Founder" = "archive/law/honorary/lysaris.md" },
+        { "Kaidan for Solari Extraordinaire" = "archive/law/honorary/kaidan_solari.md" },
+        { "Hjem System for Roleplayer Extraordinaire" = "archive/law/honorary/hjem_roleplayer.md" },
+        { "Foixla for Roleplayer Extraordinaire" = "archive/law/honorary/foixla_roleplayer.md" },
+        { "Irenae for Honorary Founder" = "archive/law/honorary/irenae_founder.md" },
+        { "Imantica for Roleplayer Extraordinaire" = "archive/law/honorary/imantica_roleplayer.md" },
+        { "Stevist Guam for Roleplayer Extraordinaire" = "archive/law/honorary/kitteh_roleplayer.md" },
+        { "Alainian Federation for Roleplayer Extraordinaire" = "archive/law/honorary/celia_roleplayer.md" },
+        { "Idinist for Solari Extraordinaire" = "archive/law/honorary/idinist_solari.md" },
+      ]},
   ]}
 ]
 
