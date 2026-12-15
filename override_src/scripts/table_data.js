@@ -122,6 +122,23 @@ var d = [
   { link: "law/decree/opsec/", name: "Operational Security Decree", date: "2026-05-12" },
 ];
 
+// order of merit table data
+var o = [
+  { link: "law/oom/lumeris/", order: "Order of Lysaris", rank: "Grand Luminary", recipient: "[nation]Lumeris[/nation] (aka [nation]Oseao[/nation])", date: "2025-07-03" },
+  { link: "law/oom/lumeris/", order: "Order of the Triarchy", rank: "Grand Luminary", recipient: "[nation]Lumeris[/nation] (aka [nation]Oseao[/nation])", date: "2025-07-03" },
+  { link: "law/oom/eltran_fenda/", order: "Order of the Fenda Moth", rank: "Medallion", recipient: "[nation]Eltran Space Force[/nation]", date: "2025-07-20" },
+  { link: "law/oom/missouria_fenda/", order: "Order of the Fenda Moth", rank: "Supreme Defender", recipient: "[nation]Missouria[/nation]", date: "2025-07-22" },
+  { link: "law/oom/irenae/", order: "Order of Lysaris", rank: "Grand Luminary", recipient: "[nation]Irenae[/nation]", date: "2025-08-16" },
+  { link: "law/oom/irenae/", order: "Order of the Triarchy", rank: "Grand Luminary", recipient: "[nation]Irenae[/nation]", date: "2025-08-16" },
+  { link: "law/oom/dogeland_fenda/", order: "Order of the Fenda Moth", rank: "Grand Defender", recipient: "[nation]Dogeland[/nation]", date: "2026-03-16" },
+  { link: "law/oom/cessarea_triarchy/", order: "Order of the Triarchy", rank: "Luminary", recipient: "[nation]Cessarea[/nation]", date: "2026-03-22" },
+  { link: "law/oom/merethin_triarchy/", order: "Order of the Triarchy", rank: "Luminary", recipient: "[nation]Merethin[/nation]", date: "2026-03-22" },
+  { link: "law/oom/kaidan/", order: "Order of Lysaris", rank: "Luminary", recipient: "[nation]Kaidan[/nation]", date: "2026-07-12" },
+  { link: "law/oom/kaidan/", order: "Order of the Triarchy", rank: "Luminary", recipient: "[nation]Kaidan[/nation]", date: "2026-07-12" },
+  { link: "law/oom/kadaizee_fenda/", order: "Order of the Fenda Moth", rank: "Star-Medallion", recipient: "[nation]Kadaizee[/nation]", date: "2026-08-20" },
+  { link: "law/oom/celia_triarchy/", order: "Order of the Triarchy", rank: "Luminary", recipient: "[nation]Alainian Federation[/nation]", date: "2026-10-28" },
+];
+
 // honorary title table data
 var h = [
   { link: "law/honorary/lysaris/", title: "Luminarch Emerita", recipient: "Lysaris", date: "2025-02-24", authors: "[nation]Spaceship Earth[/nation]" },
