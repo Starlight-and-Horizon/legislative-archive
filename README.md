@@ -1,4 +1,7 @@
 # archiver
+[![Pages deployment](https://github.com/idinist/archiver/actions/workflows/docs.yml/badge.svg)](https://github.com/idinist/archiver/actions/workflows/docs.yml)
+[![CodeQL](https://github.com/idinist/archiver/actions/workflows/github-code-scanning/codeql/badge.svg)](https://github.com/idinist/archiver/actions/workflows/github-code-scanning/codeql)
+
 An archival site for the Halls of Solaris archives, built with [Zensical](https://github.com/zensical/zensical) and Tabulator.
 
 ## View the stable build
