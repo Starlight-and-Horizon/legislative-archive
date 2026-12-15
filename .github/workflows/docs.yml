@@ -1,4 +1,4 @@
-name: Documentation
+name: Pages deployment
 on:
   workflow_dispatch:
 
