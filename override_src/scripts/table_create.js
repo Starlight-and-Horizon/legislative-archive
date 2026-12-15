@@ -85,6 +85,25 @@ document$.subscribe(function () {
     });
   };
 
+  if (document.getElementById("oom-table") !== null) {
+    new Tabulator("#oom-table", {
+      responsiveLayout: "hide",
+      layout:"fitDataStretch",
+      data:o,
+      dataTree:true,
+      dataTreeStartExpanded: false,
+      dataTreeExpandElement: eE,
+      dataTreeCollapseElement: cE,
+      columns: [
+        { title: "Order of Merit", field: "order", sorter: "string", visible: false, variableHeight: true, headerWordWrap: true },
+        { title: "Order of Merit", field: "link", sorter: "string", width: 190, responsive: 0, formatter: "link", formatterParams: { labelField: "order", urlPrefix: "../" }, variableHeight: true, headerWordWrap: true },
+        { title: "Rank", field: "rank", sorter: "string", width: 175, responsive: 1, variableHeight: true, headerWordWrap: true },
+        { title: "Recipient", field: "recipient", sorter: "string", width: 175, responsive: 1, formatter:nationFormatter, variableHeight: true, headerWordWrap: true },
+        { title: "Date Ratified", field: "date", sorter: "date", width: 140, responsive: 2, variableHeight: true, headerWordWrap: true },
+      ],
+    });
+  };
+
   if (document.getElementById("honorary-table") !== null) {
     new Tabulator("#honorary-table", {
       responsiveLayout: "hide",

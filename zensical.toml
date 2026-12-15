@@ -70,6 +70,18 @@ nav = [
               { "Stars on the Horizon Decree" = "archive/law/decree/horizon.md" },
           ]}
       ]},
+      { "Orders of Merit" = [
+        { "Lumeris for Order of Lysaris and Order of the Triarchy" = "archive/law/oom/lumeris.md" },
+        { "Eltran Space Force for Order of the Fenda Moth" = "archive/law/oom/eltran_fenda.md" },
+        { "Missouria for Order of the Fenda Moth" = "archive/law/oom/missouria_fenda.md" },
+        { "Irenae for Order of Lysaris and Order of the Triarchy" = "archive/law/oom/irenae.md" },
+        { "Dogeland for Order of the Fenda Moth" = "archive/law/oom/dogeland_fenda.md" },
+        { "Cessarea for Order of the Triarchy" = "archive/law/oom/cessarea_triarchy.md" },
+        { "Merethin for Order of the Triarchy" = "archive/law/oom/merethin_triarchy.md" },
+        { "Kaidan for Order of Lysaris and Order of the Triarchy" = "archive/law/oom/kaidan.md" },
+        { "Kadaizee for Order of the Fenda Moth" = "archive/law/oom/kadaizee_fenda.md" },
+        { "Alainian Federation for Order of the Triarchy" = "archive/law/oom/celia_triarchy.md" },
+      ]},
       { "Honorary Titles" = [
         { "Lysaris for Luminarch Emerita and Honorary Founder" = "archive/law/honorary/lysaris.md" },
         { "Kaidan for Solari Extraordinaire" = "archive/law/honorary/kaidan_solari.md" },

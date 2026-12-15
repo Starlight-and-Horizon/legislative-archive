@@ -32,9 +32,11 @@ tags:
 <div id="policy-table"></div>
 
 ## Orders of Merit
-!!! bug "Not added"
-    Orders of Merit are not available in this copy of the Archives at present. Please consult the gameside Archives, [here](https://www.nationstates.net/page=dispatch/id=2629921#orders), and the Orders of Merit dispatch, [here](https://www.nationstates.net/page=dispatch/id=2684295).
+!!! note ""
+    You can find more information about Orders of Merit by checking out [:lucide-external-link: the dedicated dispatch](https://www.nationstates.net/page=dispatch/id=2684295) or [the Honorary Titles Act](./law/statutory/honorary.md).
 <div id="oom-table"></div>
 
 ## Honorary Titles
+!!! note ""
+    You can find more information about Honorary Titles by checking out [:lucide-external-link: the dedicated dispatch](https://www.nationstates.net/page=dispatch/id=2803682) or [the Honorary Titles Act](./law/statutory/honorary.md).
 <div id="honorary-table"></div>
