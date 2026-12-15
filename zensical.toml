@@ -87,7 +87,7 @@ nav = [
 extra_javascript = [
     "scripts/tabulator.min.js",
     "scripts/luxon.min.js",
-    "scripts/archive_tables.js"
+    "scripts/custom.min.js"
 ]
 extra_css = [
     "stylesheets/tabulator_semanticui.min.css",

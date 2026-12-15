@@ -1,7 +1,7 @@
 name: Documentation
 on:
   workflow_dispatch:
-  
+
   push:
     branches:
       - master
@@ -28,7 +28,7 @@ jobs:
       - run: wget --output-document docs/scripts/tabulator.min.js https://unpkg.com/tabulator-tables@6.6.1/dist/js/tabulator.min.js
       - run: wget --output-document docs/scripts/luxon.min.js https://cdn.jsdelivr.net/npm/luxon@3.7.2/build/global/luxon.min.js
       - run: npm install terser uglifycss -g
-      - run: terser override_src/scripts/archive_tables.js --compress --mangle --output docs/scripts/archive_tables.js
+      - run: terser override_src/scripts/* --compress --mangle --output docs/scripts/custom.min.js
       - run: uglifycss override_src/stylesheets/zensical_tabulator_slate_link.css > docs/stylesheets/zensical_tabulator_slate_link.css
       - run: pip install zensical
       - run: zensical build --clean
