@@ -19,8 +19,6 @@ tags:
 <div id="repeal-table"></div>
 
 ## Decrees (Executive Orders)
-!!! bug "Not added"
-    Decrees are not available in this copy of the Archives at present. Please consult the gameside Archives, [here](https://www.nationstates.net/page=dispatch/id=2629921#decrees).
 <div id="decree-table"></div>
 
 ## Treaties

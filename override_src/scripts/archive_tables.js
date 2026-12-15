@@ -113,6 +113,15 @@ var r = [
   },
 ];
 
+// decree table data
+var d = [
+  { link: "law/decree/starborn/", name: "Starborn Standards Decree", date: "2025-04-21" },
+  { link: "law/decree/continuity/", name: "Continuity of Governance Decree", date: "2025-06-21" },
+  { link: "law/decree/sentinels/", name: "Celestial Sentinels Decree", date: "2025-09-21" },
+  { link: "law/decree/horizon/", name: "Stars on the Horizon Decree", date: "2025-10-19" },
+  { link: "law/decree/opsec/", name: "Operational Security Decree", date: "2026-05-12" },
+];
+
 // honorary title table data
 var h = [
   { link: "law/honorary/lysaris/", title: "Luminarch Emerita", recipient: "Lysaris", date: "2025-02-24", authors: "[nation]Spaceship Earth[/nation]" },
@@ -192,6 +201,23 @@ document$.subscribe(function () {
         { title: "Law", field: "link", sorter: "string", width: 325, responsive: 0, formatter: "link", formatterParams: { labelField: "name", urlPrefix: "../" }, variableHeight: true, headerWordWrap: true },
         { title: "Date Passed", field: "date", sorter: "date", width: 130, responsive: 1, variableHeight: true, headerWordWrap: true },
         { title: "Author(s)", field: "authors", sorter: "string", width: 225, responsive: 2, formatter:nationFormatter, variableHeight: true, headerWordWrap: true }
+      ],
+    });
+  };
+
+  if (document.getElementById("decree-table") !== null) {
+    new Tabulator("#decree-table", {
+      responsiveLayout: "hide",
+      layout:"fitDataStretch",
+      data:d,
+      dataTree:true,
+      dataTreeStartExpanded: false,
+      dataTreeExpandElement: expandElement,
+      dataTreeCollapseElement: collapseElement,
+      columns: [
+        { title: "Name", field: "name", visible: false, variableHeight: true, headerWordWrap: true },
+        { title: "Law", field: "link", sorter: "string", width: 500, responsive: 0, formatter: "link", formatterParams: { labelField: "name", urlPrefix: "../" }, variableHeight: true, headerWordWrap: true },
+        { title: "Date Passed", field: "date", sorter: "date", width: 130, responsive: 1, variableHeight: true, headerWordWrap: true }
       ],
     });
   };

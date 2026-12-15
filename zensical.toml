@@ -41,6 +41,10 @@ nav = [
               { "The Holiday Creation Act" = "archive/law/statutory/holiday.md" },
               { "The Human Creativity Act" = "archive/law/statutory/human.md" },
               { "The Mandate of the Stars Act" = "archive/law/statutory/mandate.md" },
+              { "Starborn Standards Decree" = "archive/law/decree/starborn.md" },
+              { "Continuity of Governance Decree" = "archive/law/decree/continuity.md" },
+              { "Celestial Sentinels Decree" = "archive/law/decree/sentinels.md" },
+              { "Operational Security Decree" = "archive/law/decree/opsec.md" },
           ]},
           { "Amendments" = [
               { "Electoral Expedience Act" = "archive/law/statutory/amendment/expedience.md" },
@@ -62,7 +66,8 @@ nav = [
               { "Regional Holidays Act" = "archive/law/statutory/repeal/holiday.md" },
               { "The Deputy Ministerial Act" = "archive/law/statutory/repeal/deputy.md" },
               { "Penal Procedure Code" = "archive/law/statutory/repeal/penal_procedure.md" },
-              { "World Assembly Voting Policy Act" = "archive/law/statutory/repeal/wavp.md"},
+              { "World Assembly Voting Policy Act" = "archive/law/statutory/repeal/wavp.md" },
+              { "Stars on the Horizon Decree" = "archive/law/decree/horizon.md" },
           ]}
       ]},
       { "Honorary Titles" = [
