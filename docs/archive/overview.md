@@ -3,10 +3,10 @@ icon: lucide/scale
 tags:
   - archive
 ---
-!!! warning
-    This copy of the Archives is not complete and does not accurately reflect the full state of regional law. The current, up-to-date Archives can be found on the NationStates website, [here](https://www.nationstates.net/page=dispatch/id=2629921).
-!!! info
-    The Archives were last updated on the 14th December 2026.
+!!! example ""
+    The Archives can also be found [:lucide-external-link: on the NationStates website](https://www.nationstates.net/page=dispatch/id=2629921).
+!!! info ""
+    The Archives were last updated on 17th December 2026.
 
 <!-- Table data is stored and formatted by scripts/archive_tables.js, which is in itself sourced from scripts_src/archive_tables.js  -->
 ## Constitutional Law
