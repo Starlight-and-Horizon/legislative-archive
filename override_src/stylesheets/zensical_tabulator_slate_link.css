@@ -1,3 +1,4 @@
+/* define some colours */
 [data-md-color-scheme="slate"] {
     --colour-dark: hsla(var(--md-hue), 15%, 18%, 1);
     --colour: hsla(var(--md-hue), 15%, 21%, 1);
@@ -5,58 +6,75 @@
     --colour-vlight: hsla(var(--md-hue), 15%, 10%, 0.26);
     --colour-red: #ab4646;
     --colour-darkred: #8c3a3a;
-    --colour-yellow: #351123;
-    --colour-darkyellow: #230b17;
+    --colour-purple: #351123;
+    --colour-darkpurple: #230b17;
 }
 
-[data-md-color-scheme="slate"] .tabulator {
-    background: var(--colour-dark) !important;
-    background-color: var(--colour-dark) !important;
+/* all light mode tables use black text */
+.tabulator,
+.tabulator .tabulator-row,
+.tabulator .tabulator-header,
+.tabulator .tabulator-footer,
+.tabulator .tabulator-header .tabulator-col,
+.tabulator .tabulator-tableholder .tabulator-table .tabulator-row.error,
+.tabulator .tabulator-tableholder .tabulator-table .tabulator-row .tabulator-cell.error,
+.tabulator .tabulator-tableholder .tabulator-table .tabulator-row.error:hover,
+.tabulator .tabulator-tableholder .tabulator-table .tabulator-row .tabulator-cell.error:hover,
+.tabulator .tabulator-tableholder .tabulator-table .tabulator-row.warning,
+.tabulator .tabulator-tableholder .tabulator-table .tabulator-row .tabulator-cell.warning,
+.tabulator .tabulator-tableholder .tabulator-table .tabulator-row.warning:hover,
+.tabulator .tabulator-tableholder .tabulator-table .tabulator-row .tabulator-cell.warning:hover {
+    color: #000000 !important;
+}
+
+/* all dark mode tables use white text */
+[data-md-color-scheme="slate"] .tabulator,
+[data-md-color-scheme="slate"] .tabulator .tabulator-row,
+[data-md-color-scheme="slate"] .tabulator .tabulator-header,
+[data-md-color-scheme="slate"] .tabulator .tabulator-footer,
+[data-md-color-scheme="slate"] .tabulator .tabulator-header .tabulator-col,
+[data-md-color-scheme="slate"] .tabulator .tabulator-tableholder .tabulator-table .tabulator-row.error,
+[data-md-color-scheme="slate"] .tabulator .tabulator-tableholder .tabulator-table .tabulator-row .tabulator-cell.error,
+[data-md-color-scheme="slate"] .tabulator .tabulator-tableholder .tabulator-table .tabulator-row.error:hover,
+[data-md-color-scheme="slate"] .tabulator .tabulator-tableholder .tabulator-table .tabulator-row .tabulator-cell.error:hover,
+[data-md-color-scheme="slate"] .tabulator .tabulator-tableholder .tabulator-table .tabulator-row.warning,
+[data-md-color-scheme="slate"] .tabulator .tabulator-tableholder .tabulator-table .tabulator-row .tabulator-cell.warning,
+[data-md-color-scheme="slate"] .tabulator .tabulator-tableholder .tabulator-table .tabulator-row.warning:hover,
+[data-md-color-scheme="slate"] .tabulator .tabulator-tableholder .tabulator-table .tabulator-row .tabulator-cell.warning:hover {
     color: #e0e0e0 !important;
+}
+
+[data-md-color-scheme="slate"] .tabulator,
+[data-md-color-scheme="slate"] .tabulator .tabulator-cell,
+[data-md-color-scheme="slate"] .tabulator .tabulator-row,
+[data-md-color-scheme="slate"] .tabulator .tabulator-header,
+[data-md-color-scheme="slate"] .tabulator .tabulator-footer,
+[data-md-color-scheme="slate"] .tabulator .tabulator-header .tabulator-col {
     border-color: var(--colour-vlight) !important;
 }
 
-[data-md-color-scheme="slate"] .tabulator .tabulator-header {
-    background-color: var(--colour) !important;
-    color: #e0e0e0 !important;
-    border-color: var(--colour-vlight) !important;
-}
-
+[data-md-color-scheme="slate"] .tabulator .tabulator-header,
+[data-md-color-scheme="slate"] .tabulator .tabulator-footer,
+[data-md-color-scheme="slate"] .tabulator .tabulator-row:nth-child(even),
 [data-md-color-scheme="slate"] .tabulator .tabulator-header .tabulator-col {
     background-color: var(--colour) !important;
-    color: #e0e0e0 !important;
-    border-color: var(--colour-vlight) !important;
 }
 
+[data-md-color-scheme="slate"] .tabulator,
 [data-md-color-scheme="slate"] .tabulator .tabulator-row {
+    background: var(--colour-dark) !important;
     background-color: var(--colour-dark) !important;
-    color: #e0e0e0 !important;
-    border-color: var(--colour-vlight) !important;
-}
-
-[data-md-color-scheme="slate"] .tabulator .tabulator-row:nth-child(even) {
-    background-color: var(--colour) !important;
 }
 
 [data-md-color-scheme="slate"] .tabulator .tabulator-row:hover {
     background-color: var(--colour-light) !important;
 }
 
-[data-md-color-scheme="slate"] .tabulator .tabulator-cell {
-    border-color: var(--colour-vlight) !important;
-}
-
-[data-md-color-scheme="slate"] .tabulator .tabulator-footer {
-    background-color: var(--colour) !important;
-    color: #e0e0e0 !important;
-    border-color: var(--colour-vlight) !important;
-}
-
+/* rows marked error display in dark red in dark mode and have hover */
 [data-md-color-scheme="slate"] .tabulator .tabulator-tableholder .tabulator-table .tabulator-row.error,
 .tabulator .tabulator-tableholder .tabulator-table .tabulator-row .tabulator-cell.error {
     box-shadow: 0px 0px 0px var(--colour-red) inset !important;
     background: var(--colour-red) !important;
-    color: #e0e0e0 !important;
 }
 
 [data-md-color-scheme="slate"] .tabulator .tabulator-tableholder .tabulator-table .tabulator-row.error:hover,
@@ -64,14 +82,25 @@
     background: var(--colour-darkred) !important;
 }
 
+/* rows marked warning display in dark purple in dark mode and have hover */
 [data-md-color-scheme="slate"] .tabulator .tabulator-tableholder .tabulator-table .tabulator-row.warning,
 .tabulator .tabulator-tableholder .tabulator-table .tabulator-row .tabulator-cell.warning {
-    box-shadow: 0px 0px 0px var(--colour-yellow) inset !important;
-    background: var(--colour-yellow) !important;
-    color: #e0e0e0 !important;
+    box-shadow: 0px 0px 0px var(--colour-purple) inset !important;
+    background: var(--colour-purple) !important;
 }
 
 [data-md-color-scheme="slate"] .tabulator .tabulator-tableholder .tabulator-table .tabulator-row.warning:hover,
 .tabulator .tabulator-tableholder .tabulator-table .tabulator-row .tabulator-cell.warning:hover {
-    background: var(--colour-darkyellow) !important;
+    background: var(--colour-darkpurple) !important;
+}
+
+.tabulator .tabulator-tableholder .tabulator-table .tabulator-row.warning,
+.tabulator .tabulator-tableholder .tabulator-table .tabulator-row .tabulator-cell.warning {
+    box-shadow: 0px 0px 0px #fee5ee inset !important;
+    background: #fee5ee !important;
+}
+
+.tabulator .tabulator-tableholder .tabulator-table .tabulator-row.warning:hover,
+.tabulator .tabulator-tableholder .tabulator-table .tabulator-row .tabulator-cell.warning:hover {
+    background: #fdcedf !important;
 }
