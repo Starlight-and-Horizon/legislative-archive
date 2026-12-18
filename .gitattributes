@@ -1,1 +1,5 @@
 *.md linguist-detectable
+docs/scripts/*.js linguist-generated
+docs/stylesheets/*.css linguist-generated
+docs/scripts/*.js.map linguist-vendored
+docs/scripts/*.css.map linguist-vendored
