@@ -70,6 +70,10 @@ nav = [
               { "Stars on the Horizon Decree" = "archive/law/decree/horizon.md" },
           ]}
       ]},
+      { "Policies" = [
+        { "Sanctioned Regions List" = "archive/law/policy/sanctions.md" },
+        { "Legislative Guide 2.0" = "archive/law/policy/legislative_v2.md" },
+      ]},
       { "Orders of Merit" = [
         { "Lumeris for Order of Lysaris and Order of the Triarchy" = "archive/law/oom/lumeris.md" },
         { "Eltran Space Force for Order of the Fenda Moth" = "archive/law/oom/eltran_fenda.md" },

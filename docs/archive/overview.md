@@ -27,8 +27,10 @@ tags:
 <div id="treaty-table"></div>
 
 ## Policies
-!!! bug "Not added"
-    Decrees are not available in this copy of the Archives at present. Please consult the gameside Archives, [here](https://www.nationstates.net/page=dispatch/id=2629921#policies).
+!!! note ""
+    Policies are usually issued by the Executive Government and are therefore subject to change at short notice. The Office of the Flamewarden will endeavour to keep these Archives as up-to-date as possible, but always reference official Government sources before these.
+!!! bug ""
+    Rows highlighted in this colour indicate policies that are only available gameside.
 <div id="policy-table"></div>
 
 ## Orders of Merit

@@ -122,6 +122,21 @@ var d = [
   { link: "law/decree/opsec/", name: "Operational Security Decree", date: "2026-05-12" },
 ];
 
+// policy table data
+var p = [
+  { link: "https://www.nationstates.net/page=dispatch/id=2585442", name: "Starlight RMB Guidelines", date: "2024-11-26", authors: "[nation]Irenae[/nation]" },
+  { link: "https://www.nationstates.net/page=dispatch/id=2599372", name: "Foreign Affairs Policy", date: "2024-12-xx", authors: "[nation]Irenae[/nation] (and modified by subsequent authorities)" },
+  { link: "https://www.nationstates.net/page=dispatch/id=2601993", name: "Hyperion Guards", date: "2025-01-xx", authors: "[nation]Kaidan[/nation], [nation]Irenae[/nation], and [nation]Lumeris[/nation] (aka [nation]Oseao[/nation])" },
+  {
+    link: "https://www.nationstates.net/page=dispatch/id=2681115", name: "Legislative Guide", date: "2025-07-12", authors: "[nation]Kaidan[/nation] (and modified by subsequent Flamewardens)", _children: [
+      { link: "../law/policy/legislative_v2/", name: "Legislative Guide 2.0", date: "2026-08-30", authors: "[nation]Idinist[/nation] (and modified by subsequent Flamewarden)" }
+    ]
+  },
+  { link: "../law/policy/sanctions/", name: "Sanctioned Regions List", date: "2025-10-14", authors: "[nation]Lumeris[/nation] (aka [nation]Oseao[/nation]) (and modified by subsequent authorities)" },
+  { link: "https://www.nationstates.net/page=dispatch/id=2714008", name: "Horizon RMB Rules", date: "2025-10-20", authors: "[nation]Oseao[/nation]" },
+  { link: "https://www.nationstates.net/page=dispatch/id=2746080", name: "Horizon Endorsement Cap", date: "2026-01-24", authors: "[nation]Merethin[/nation], [nation]Oseao[/nation], and [nation]Irenae[/nation]" },
+];
+
 // order of merit table data
 var o = [
   { link: "law/oom/lumeris/", order: "Order of Lysaris", rank: "Grand Luminary", recipient: "[nation]Lumeris[/nation] (aka [nation]Oseao[/nation])", date: "2025-07-03" },

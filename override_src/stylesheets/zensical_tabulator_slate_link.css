@@ -3,8 +3,10 @@
     --colour: hsla(var(--md-hue), 15%, 21%, 1);
     --colour-light: hsla(var(--md-hue), 15%, 10%, 0.54);
     --colour-vlight: hsla(var(--md-hue), 15%, 10%, 0.26);
-    --colour-red: #bd5e5e;
-    --colour-darkred: #ab4747;
+    --colour-red: #ab4646;
+    --colour-darkred: #8c3a3a;
+    --colour-yellow: #351123;
+    --colour-darkyellow: #230b17;
 }
 
 [data-md-color-scheme="slate"] .tabulator {
@@ -60,4 +62,16 @@
 [data-md-color-scheme="slate"] .tabulator .tabulator-tableholder .tabulator-table .tabulator-row.error:hover,
 .tabulator .tabulator-tableholder .tabulator-table .tabulator-row .tabulator-cell.error:hover {
     background: var(--colour-darkred) !important;
+}
+
+[data-md-color-scheme="slate"] .tabulator .tabulator-tableholder .tabulator-table .tabulator-row.warning,
+.tabulator .tabulator-tableholder .tabulator-table .tabulator-row .tabulator-cell.warning {
+    box-shadow: 0px 0px 0px var(--colour-yellow) inset !important;
+    background: var(--colour-yellow) !important;
+    color: #e0e0e0 !important;
+}
+
+[data-md-color-scheme="slate"] .tabulator .tabulator-tableholder .tabulator-table .tabulator-row.warning:hover,
+.tabulator .tabulator-tableholder .tabulator-table .tabulator-row .tabulator-cell.warning:hover {
+    background: var(--colour-darkyellow) !important;
 }

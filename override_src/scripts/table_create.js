@@ -85,6 +85,31 @@ document$.subscribe(function () {
     });
   };
 
+  if (document.getElementById("policy-table") !== null) {
+    new Tabulator("#policy-table", {
+      rowFormatter: function (row) {
+        if (row.getData().link.match(/https:\/\//) !== null) {
+        row.getElement().classList.add("warning");
+        } else if (Object.hasOwn(row.getData(), "_children")) { // if the object has children it must be a repealed bill
+        row.getElement().classList.add("error");
+        }
+      },
+      responsiveLayout: "hide",
+      layout:"fitDataStretch",
+      data:p,
+      dataTree:true,
+      dataTreeStartExpanded: true,
+      dataTreeExpandElement: eE,
+      dataTreeCollapseElement: cE,
+      columns: [
+        { title: "Name", field: "name", visible: false, variableHeight: true, headerWordWrap: true },
+        { title: "Policy", field: "link", sorter: "string", width: 190, responsive: 0, formatter: "link", formatterParams: { labelField: "name", urlPrefix: "" }, variableHeight: true, headerWordWrap: true },
+        { title: "Date Passed", field: "date", sorter: "date", width: 130, responsive: 1, variableHeight: true, headerWordWrap: true },
+        { title: "Author(s)", field: "authors", sorter: "string", width: 225, responsive: 2, formatter:nationFormatter, variableHeight: true, headerWordWrap: true }
+      ],
+    });
+  };
+
   if (document.getElementById("oom-table") !== null) {
     new Tabulator("#oom-table", {
       responsiveLayout: "hide",
