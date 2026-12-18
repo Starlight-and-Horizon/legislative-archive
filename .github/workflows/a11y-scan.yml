@@ -1,0 +1,37 @@
+name: Accessibility Scanner
+on: 
+  workflow_dispatch:
+  
+  push:
+      branches:
+        - master
+        - main
+
+jobs:
+  accessibility_scanner:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: github/accessibility-scanner@v3
+        with:
+          urls: | # Provide a newline-delimited list of URLs to scan; more information below.
+            https://idinist.github.io/archiver
+          repository: idinist/archiver # Provide a repository name-with-owner (in the format "primer/primer-docs"). This is where issues will be filed and where Copilot will open PRs; more information below.
+          token: ${{ secrets.GH_TOKEN }} # This token must have write access to the repo above (contents, issues, and PRs); more information below. Note: GitHub Actions' GITHUB_TOKEN cannot be used here.
+          cache_key: cached_results-idinist-archiver-gh-pages.json # Provide a filename that will be used when caching results. We recommend including the name or domain of the site being scanned.
+          # base_url: https://REPLACE_THIS # Optional: GitHub API base URL to pass into Octokit (required for GitHub Enterprise Server)
+          # login_url: # Optional: URL of the login page if authentication is required
+          # username: # Optional: Username for authentication
+          # password: ${{ secrets.PASSWORD }} # Optional: Password for authentication (use secrets!)
+          # auth_context: # Optional: Stringified JSON object for complex authentication
+          skip_copilot_assignment: true # Optional: Set to true to skip assigning issues to GitHub Copilot (or if you don't have GitHub Copilot)
+          include_screenshots: true # Optional: Set to true to capture screenshots and include links to them in filed issues
+          open_grouped_issues: true # Optional: Set to true to open an issue grouping individual issues per violation
+          # group_by: finding # Optional: 'finding' (default, one issue per violation), 'rule' (one per rule), or 'rule+url' (one per rule per URL)
+          file_best_practice_issues: true # Optional: Set to false to stop filing new issues for best-practice findings (recommendations that are not hard WCAG failures)
+          file_experimental_issues: true # Optional: Set to false to stop filing new issues for experimental findings (checks that are not yet stable)
+          # dry_run: false # Optional: Set to true to scan and log what would be filed without creating/closing issues or writing the cache
+          # reduced_motion: no-preference # Optional: Playwright reduced motion configuration option
+          # color_scheme: light # Optional: Playwright color scheme configuration option
+          # ignore_https_errors: false # Optional: Set to true to ignore HTTPS errors when scanning URLs with self-signed certificates
+          scans: '["axe","accesslint"]' # Optional: An array of scans (or plugins) to be performed. Built-in engines are 'axe' and 'accesslint'; any other entry is a plugin name. If not provided, only Axe will be performed.
+          # url_configs: '[{"url":"https://example.com","excludeSelectors":["iframe","#widget"],"waitForSelectors":["#app","[data-ready]"]}]' # Optional: Per-URL config with CSS selectors to exclude from Axe or wait for before scanning. When provided, takes precedence over 'urls'.
