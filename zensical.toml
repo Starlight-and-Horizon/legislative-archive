@@ -160,7 +160,7 @@ nav = [
 "id/dec4.md" = "archive/law/decree/horizon.md"
 "id/dec5.md" = "archive/law/decree/opsec.md"
 
-"id/hos67.md" = "archive/law/statutory/joke/brainrot.md"
+"id/hos67.md" = "archive/law/joke/brainrot.md"
 
 [project.theme]
 favicon = "assets/favicon.png"
