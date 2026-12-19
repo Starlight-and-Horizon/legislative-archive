@@ -20,6 +20,10 @@ extra_css = [
     "stylesheets/zensical_tabulator_slate_link.css"
 ]
 
+not_in_nav = """
+archive/law/joke/*
+"""
+
 nav = [
   { "Home" = "index.md" },
   { "About" = "about.md" },
@@ -155,6 +159,8 @@ nav = [
 "id/dec3.md" = "archive/law/decree/sentinels.md"
 "id/dec4.md" = "archive/law/decree/horizon.md"
 "id/dec5.md" = "archive/law/decree/opsec.md"
+
+"id/hos67.md" = "archive/law/statutory/joke/brainrot.md"
 
 [project.theme]
 favicon = "assets/favicon.png"
