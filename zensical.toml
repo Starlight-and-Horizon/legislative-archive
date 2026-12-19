@@ -10,6 +10,16 @@ repo_url = "https://github.com/idinist/archiver"
 repo_name = "idinist/archiver"
 # edit_uri = "edit/main/docs/"
 
+extra_javascript = [
+    "scripts/tabulator.min.js",
+    "scripts/luxon.min.js",
+    "scripts/custom.min.js"
+]
+extra_css = [
+    "stylesheets/tabulator_semanticui.min.css",
+    "stylesheets/zensical_tabulator_slate_link.css"
+]
+
 nav = [
   { "Home" = "index.md" },
   { "About" = "about.md" },
@@ -100,15 +110,51 @@ nav = [
   ]}
 ]
 
-extra_javascript = [
-    "scripts/tabulator.min.js",
-    "scripts/luxon.min.js",
-    "scripts/custom.min.js"
-]
-extra_css = [
-    "stylesheets/tabulator_semanticui.min.css",
-    "stylesheets/zensical_tabulator_slate_link.css"
-]
+[project.plugins.redirects.redirect_maps]
+"id/hos1.md" = "archive/law/statutory/nomination.md"
+"id/hos2.md" = "archive/law/statutory/repeal/holiday.md"
+"id/hos3.md" = "archive/law/statutory/honorary.md"
+"id/hos4.md" = "archive/law/statutory/repeal/deputy.md"
+"id/hos5.md" = "archive/law/statutory/amendment/merit.md"
+"id/hos6.md" = "archive/law/statutory/procedures.md"
+"id/hos7.md" = "archive/law/statutory/repeal/wavp.md"
+"id/hos8.md" = "archive/law/statutory/amendment/expedience.md"
+"id/hos9.md" = "archive/law/statutory/judicial.md"
+"id/hos10.md" = "archive/law/statutory/sanctions.md"
+"id/hos11.md" = "archive/law/statutory/penal.md"
+"id/hos12.md" = "archive/law/statutory/repeal/penal_procedure.md"
+"id/hos13.md" = "archive/law/statutory/amendment/honorary_amend.md"
+"id/hos14.md" = "archive/law/statutory/repeal/deputy_repeal.md"
+"id/hos15.md" = "archive/law/statutory/governance.md"
+"id/hos16.md" = "archive/law/statutory/repeal/holiday_repeal.md"
+"id/hos17.md" = "archive/law/statutory/amendment/nomination_amend.md"
+"id/hos18.md" = "archive/law/statutory/repeal/penal_procedure_repeal.md"
+"id/hos19.md" = "archive/law/statutory/draconian.md"
+"id/hos20.md" = "archive/law/statutory/holiday.md"
+"id/hos21.md" = "archive/law/statutory/human.md"
+"id/hos22.md" = "archive/law/statutory/mandate.md"
+"id/hos23.md" = "archive/law/statutory/amendment/horizon.md"
+"id/hos24.md" = "archive/law/statutory/amendment/misrepresentation.md"
+"id/hos25.md" = "archive/law/statutory/repeal/wavp_repeal.md"
+"id/hos26.md" = "archive/law/statutory/amendment/holiday_amend.md"
+"id/hos27.md" = "archive/law/statutory/amendment/flexible_framework.md"
+
+"id/hca1.md" = "archive/law/constitutional/judicial.md"
+"id/hca2.md" = "archive/law/constitutional/territories.md"
+"id/hca3.md" = "archive/law/constitutional/horizon.md"
+"id/hca4.md" = "archive/law/constitutional/citizenship.md"
+"id/hca5.md" = "archive/law/constitutional/flamin.md"
+"id/hca6.md" = "archive/law/constitutional/delegation.md"
+"id/hca7.md" = "archive/law/constitutional/voting.md"
+"id/hca8.md" = "archive/law/constitutional/clarification.md"
+"id/hca9.md" = "archive/law/constitutional/skyweaver.md"
+"id/hca10.md" = "archive/law/constitutional/procedure.md"
+
+"id/dec1.md" = "archive/law/decree/starborn.md"
+"id/dec2.md" = "archive/law/decree/continuity.md"
+"id/dec3.md" = "archive/law/decree/sentinels.md"
+"id/dec4.md" = "archive/law/decree/horizon.md"
+"id/dec5.md" = "archive/law/decree/opsec.md"
 
 [project.theme]
 favicon = "assets/favicon.png"
@@ -220,6 +266,9 @@ pymdownx.tasklist.custom_checkbox = true
 pymdownx.tilde = {}
 
 [project.plugins.tags]
+
+[project.plugins.redirects]
+enabled = true
 
 [project.extra]
 generator = false

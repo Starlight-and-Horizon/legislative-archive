@@ -19,9 +19,10 @@ document$.subscribe(function () {
       dataTreeExpandElement: eE,
       dataTreeCollapseElement: cE,
       columns: [
+        { title: "ID", field: "id", sorter: "string", width: 100, responsive: 0, variableHeight: true, headerWordWrap: true },
         { title: "Name", field: "name", visible: false, variableHeight: true, headerWordWrap: true },
-        { title: "Law", field: "link", sorter: "string", width: 350, responsive: 0, formatter: "link", formatterParams: { labelField: "name", urlPrefix: "../" }, variableHeight: true, headerWordWrap: true },
-        { title: "Date Passed", field: "date", sorter: "date", width: 130, responsive: 1, variableHeight: true, headerWordWrap: true },
+        { title: "Law", field: "link", sorter: "string", width: 300, responsive: 0, formatter: "link", formatterParams: { labelField: "name", urlPrefix: "../" }, variableHeight: true, headerWordWrap: true },
+        { title: "Date Passed", field: "date", sorter: "date", width: 105, responsive: 1, variableHeight: true, headerWordWrap: true },
         { title: "Author(s)", field: "authors", sorter: "string", width: 225, responsive: 2, formatter:nationFormatter, variableHeight: true, headerWordWrap: true }
       ],
     });
@@ -37,9 +38,10 @@ document$.subscribe(function () {
       dataTreeExpandElement: eE,
       dataTreeCollapseElement: cE,
       columns: [
+        { title: "ID", field: "id", sorter: "string", width: 100, responsive: 0, variableHeight: true, headerWordWrap: true },
         { title: "Name", field: "name", visible: false, variableHeight: true, headerWordWrap: true },
         { title: "Law", field: "link", sorter: "string", width: 325, responsive: 0, formatter: "link", formatterParams: { labelField: "name", urlPrefix: "../" }, variableHeight: true, headerWordWrap: true },
-        { title: "Date Passed", field: "date", sorter: "date", width: 130, responsive: 1, variableHeight: true, headerWordWrap: true },
+        { title: "Date Passed", field: "date", sorter: "date", width: 105, responsive: 1, variableHeight: true, headerWordWrap: true },
         { title: "Author(s)", field: "authors", sorter: "string", width: 225, responsive: 2, formatter:nationFormatter, variableHeight: true, headerWordWrap: true }
       ],
     });
@@ -60,9 +62,10 @@ document$.subscribe(function () {
       dataTreeExpandElement: eE,
       dataTreeCollapseElement: cE,
       columns: [
+        { title: "ID", field: "id", sorter: "string", width: 100, responsive: 0, variableHeight: true, headerWordWrap: true },
         { title: "Name", field: "name", visible: false, variableHeight: true, headerWordWrap: true },
-        { title: "Law", field: "link", sorter: "string", width: 325, responsive: 0, formatter: "link", formatterParams: { labelField: "name", urlPrefix: "../" }, variableHeight: true, headerWordWrap: true },
-        { title: "Date Passed", field: "date", sorter: "date", width: 130, responsive: 1, variableHeight: true, headerWordWrap: true },
+        { title: "Law", field: "link", sorter: "string", width: 305, responsive: 0, formatter: "link", formatterParams: { labelField: "name", urlPrefix: "../" }, variableHeight: true, headerWordWrap: true },
+        { title: "Date Passed", field: "date", sorter: "date", width: 105, responsive: 1, variableHeight: true, headerWordWrap: true },
         { title: "Author(s)", field: "authors", sorter: "string", width: 225, responsive: 2, formatter:nationFormatter, variableHeight: true, headerWordWrap: true }
       ],
     });
@@ -78,6 +81,7 @@ document$.subscribe(function () {
       dataTreeExpandElement: eE,
       dataTreeCollapseElement: cE,
       columns: [
+        { title: "ID", field: "id", sorter: "string", width: 90, responsive: 0, variableHeight: true, headerWordWrap: true },
         { title: "Name", field: "name", visible: false, variableHeight: true, headerWordWrap: true },
         { title: "Law", field: "link", sorter: "string", width: 500, responsive: 0, formatter: "link", formatterParams: { labelField: "name", urlPrefix: "../" }, variableHeight: true, headerWordWrap: true },
         { title: "Date Passed", field: "date", sorter: "date", width: 130, responsive: 1, variableHeight: true, headerWordWrap: true }
@@ -124,7 +128,7 @@ document$.subscribe(function () {
         { title: "Order of Merit", field: "link", sorter: "string", width: 190, responsive: 0, formatter: "link", formatterParams: { labelField: "order", urlPrefix: "../" }, variableHeight: true, headerWordWrap: true },
         { title: "Rank", field: "rank", sorter: "string", width: 175, responsive: 1, variableHeight: true, headerWordWrap: true },
         { title: "Recipient", field: "recipient", sorter: "string", width: 175, responsive: 1, formatter:nationFormatter, variableHeight: true, headerWordWrap: true },
-        { title: "Date Ratified", field: "date", sorter: "date", width: 140, responsive: 2, variableHeight: true, headerWordWrap: true },
+        { title: "Date Ratified", field: "date", sorter: "date", width: 105, responsive: 2, variableHeight: true, headerWordWrap: true },
       ],
     });
   };
@@ -142,7 +146,7 @@ document$.subscribe(function () {
         { title: "Honorary Title", field: "title", sorter: "string", visible: false, variableHeight: true, headerWordWrap: true },
         { title: "Honorary Title", field: "link", sorter: "string", width: 250, responsive: 0, formatter: "link", formatterParams: { labelField: "title", urlPrefix: "../" }, variableHeight: true, headerWordWrap: true },
         { title: "Recipient", field: "recipient", sorter: "string", width: 175, responsive: 1, formatter:nationFormatter, variableHeight: true, headerWordWrap: true },
-        { title: "Date Ratified", field: "date", sorter: "date", width: 140, responsive: 2, variableHeight: true, headerWordWrap: true },
+        { title: "Date Ratified", field: "date", sorter: "date", width: 105, responsive: 2, variableHeight: true, headerWordWrap: true },
         { title: "Sponsor(s)", field: "authors", sorter: "string", width: 225, responsive: 2, formatter:nationFormatter, variableHeight: true, headerWordWrap: true },
       ],
     });
