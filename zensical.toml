@@ -237,6 +237,9 @@ link = "https://nationstates.net/region=starlight"
 icon = "lucide/flag"
 link = "https://nationstates.net/region=horizon"
 
+[project.extra.status]
+repealed = "Repealed"
+
 [project.markdown_extensions]
 abbr = {}
 admonition = {}

@@ -4,6 +4,7 @@ tags:
   - archive
   - statutory
   - repealed
+status: repealed
 ---
 # World Assembly Voting Policy Act
 !!! abstract

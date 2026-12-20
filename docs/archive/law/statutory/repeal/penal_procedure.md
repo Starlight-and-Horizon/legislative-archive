@@ -4,6 +4,7 @@ tags:
   - archive
   - statutory
   - repealed
+status: repealed
 ---
 # Penal Procedure Code
 !!! abstract

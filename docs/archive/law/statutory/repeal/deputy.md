@@ -4,6 +4,7 @@ tags:
   - archive
   - statutory
   - repealed
+status: repealed
 ---
 # The Deputy Ministerial Act
 !!! abstract
