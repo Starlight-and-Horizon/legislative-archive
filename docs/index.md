@@ -19,3 +19,4 @@ This is a Markdown-based mirror of the Halls of Solaris Archives, designed with 
 - [ ] All Treaties copied
 - [ ] All Policies copied
 - [ ] Basic Halls guide implemented
+- [ ] Contributing guide implemented
