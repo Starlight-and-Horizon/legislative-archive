@@ -31,8 +31,8 @@ scripts/*.md
 
 nav = [
   { "Home" = "index.md" },
-  { "About" = "about.md" },
   { "Contributing" = "contributing.md" },
+  { "Referencing" = "referencing.md "},
   { "Archives" = [
       { "Overview" = "archive/overview.md" },
       { "Constitution" = "archive/law/constitutional/constitution.md" },
