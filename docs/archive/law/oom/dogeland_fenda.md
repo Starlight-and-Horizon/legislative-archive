@@ -15,7 +15,7 @@ tags:
     | Award proclamation | [:lucide-external-link: Link](https://discord.com/channels/1299450621044330616/1299475709852516352/1483170904308449311) |
     | Awarded under | [:lucide-link: The Honorary Titles Act](../statutory/honorary.md) and the [:lucide-link: Orders of Merit Act](../statutory/amendment/merit.md) |
 
-## Triune Circle Announcement[^1]
+## :halls-star: Triune Circle Announcement[^1]
 We have unanimously agreed to recognize [Dogeland][^2] for his impressive record of leadership and service in the Galactic Armada of Starlight since his arrival in July!
 
 Dogeland currently serves as a Nova Marshal - since joining the Armada in 2025 on July 16th, Dogeland has been a rising star as somebody who's dedicated himself to attending almost every update! To say that the Armada hasn’t massively grown (both in updaters and Star Wars watch parties) thanks to Dogeland’s help would be a massive understatement.

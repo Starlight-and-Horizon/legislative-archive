@@ -16,10 +16,10 @@ tags:
     | Date passed | 14th October 2025 |
     | Status | :lucide-badge-check: In Effect |
 
-## Enforcement and Exceptions
+## :halls-star: Enforcement and Exceptions
 The Triune Circle, and any representatives it designates, retains full authority to enforce these sanctions. Exceptions may be granted to individuals who are not materially supporting sanctioned activities in certain cases and shall be communicated as such if granted.
 
-## List of Sanctioned Regions
+## :halls-star: List of Sanctioned Regions
 | Region | Reason for Sanction | Current Status |
 | :----: | :-----------------: | :------------: |
 | The Communist Bloc | Raider | Active |

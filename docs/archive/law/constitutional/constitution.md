@@ -8,16 +8,16 @@ tags:
 !!! abstract
     The primary law of Starlight and Horizon, covering essential governance concepts.
 
-## Preamble
+## :halls-star: Preamble
 Under the endless sky, where stars shine as both guides and witnesses, the Starborn of Starlight and Horizon come together to define our future. In this moment, we bind ourselves to one another, united by the light of our shared home and the promise of what we can become. Through this Constitution, we commit to governing with fairness, respect, and the people's will, ensuring Starlight remains a place where all are heard and our community growth will never falter. As we look to the stars above, let this document be our steady course that reflects our collective spirit and the strength we find in each other.
 
-## Article I - Definitions
+## :halls-star: Article I - Definitions
 ### Section 1: Terms and Definitions
 1. A Stargazer is defined as any individual with a World Assembly nation residing in either Starlight or Horizon and endorsing its lawfully recognized delegate.
 2. A Starborn is defined as any formally recognized citizen of Starlight or Horizon.
 3. The Luminous Triarchy of Starlight is defined as the legitimate government of the regions of Starlight and Horizon, encompassing all executive and legislative functions of governance.
 
-## Article II - Rights and Freedoms
+## :halls-star: Article II - Rights and Freedoms
 ### Section 1: Fundamental Freedoms
 1. The following rights may be reasonably restricted when their exercise poses a clear and substantial threat to the community or governance of Starlight and Horizon.
     1. Every Stargazer has the right to freely express their thoughts, beliefs, and opinions, with restrictions on hate speech, any speech glorifying or in support of hateful extremist ideologies, any speech that could infringe upon or be in support of infringing upon the rights of others or any speech which jeopardize Starlight or Horizon’s stability.
@@ -26,7 +26,7 @@ Under the endless sky, where stars shine as both guides and witnesses, the Starb
     1. Every Starborn has the right to peacefully assemble for social, political, or cultural purposes to foster community engagement, provided such assemblies respect others' rights and do not disrupt governance.
     1. Every Starborn has the right to vote, run for office, and engage in legislative processes, with regulations defined by law to ensure fairness and prevent abuses within or towards governance and the region and its democratic processes.
 
-## Article III - Triune Circle
+## :halls-star: Article III - Triune Circle
 ### Section 1: Composition and Authority of the Triune Circle
 1. The Executive Council of Starlight and Horizon, hereinafter referred to as the Triune Circle, shall function as the primary governing authority of the region.
 2. The Triune Circle shall consist of two permanent members, referred to as the Luminous Triarchs or Luminarchs, and one elected member, referred to as the Aetherion.
@@ -60,7 +60,7 @@ Under the endless sky, where stars shine as both guides and witnesses, the Starb
 1. The Triune Circle shall ensure transparency and fairness in all governance practices, with decisions subject to review for constitutional compliance.
 2. These provisions shall govern the conduct and structure of the Triune Circle, ensuring the integrity and continuity of Starlight and Horizon's leadership.
 
-## Article IV - Citizenship
+## :halls-star: Article IV - Citizenship
 ### Section 1: Definitions and Process for Obtaining Citizenship
 1. To be granted Starborn status, a resident of Starlight or Horizon must meet one or multiple of the following criteria:
     1. Have Stargazer status.
@@ -71,7 +71,7 @@ Under the endless sky, where stars shine as both guides and witnesses, the Starb
 3. The Triune Circle reserves the right to revoke Starborn status if an individual fails to meet the relevant criteria (established in Clause 1 of this Section) or engages in conduct detrimental to the region.
 4. Individuals whose citizenship is revoked may utilize a formal appeal process to challenge the decision.
 
-## Article V - Executive Government
+## :halls-star: Article V - Executive Government
 ### Section 1: Appointment and Powers of Executive Government
 1. The Executive Government of Starlight and Horizon shall be composed of the Triune Circle, the Skyweaver, and any Starborn appointed by the Triune Circle to assist.
 2. The Triune Circle shall exercise executive authority in implementing policies, enforcing laws, and managing the day-to-day affairs of Starlight and Horizon.
@@ -87,7 +87,7 @@ Under the endless sky, where stars shine as both guides and witnesses, the Starb
 5. If the Skyweaver resigns or is removed from office, a special election shall be conducted to select a replacement.
 6. The Skyweaver may designate a temporary replacement, herein referred to as the Acting Skyweaver, who shall exercise the same duties and powers as the Skyweaver during a temporary leave of absence.
 
-## Article VI - Halls of Solaris
+## :halls-star: Article VI - Halls of Solaris
 ### Section 1: Assembly Establishment
 1. There shall be a regional assembly composed of all Starborn, known as the Halls of Solaris, in which every Starborn has the right to participate.
 2. Every three months, the Starborn shall elect one member from their ranks to serve as Flamewarden, representing all Starborns’ collective interests in the Halls of Solaris.
@@ -115,7 +115,7 @@ Under the endless sky, where stars shine as both guides and witnesses, the Starb
 5. The Triune Circle and the Flamewarden, together, have the right to overturn laws or actions found unconstitutional via a judicial review and may provide rulings to clarify the interpretation of the Constitution and extant laws.
 6. An appeals process may be initiated by Starborn who feel that they have been unjustly punished or restricted by a ruling. The appeals process shall involve presenting evidence to the Triune Circle, which shall review the case and provide a final judgment.
 
-## Article VII - Galactic Armada
+## :halls-star: Article VII - Galactic Armada
 ### Section 1: Establishment and Organization of the Armada
 1. Starlight and Horizon shall maintain a military force known as the Galactic Armada of Starlight, hereinafter referred to as the Galactic Armada.
 2. The Galactic Armada exists to defend the region and protect the values of Starlight and Horizon, with Starborn serving as the defensive arm of the region.
@@ -127,7 +127,7 @@ Under the endless sky, where stars shine as both guides and witnesses, the Starb
 2. The Galactic Armada shall maintain a defender alignment which its members shall adhere to when engaging in military operations.
 3. The Triune Circle may recognize and reward significant military contributions to the region, providing honors and titles for exceptional service.
 
-## Article VIII - Amendments and Precedence
+## :halls-star: Article VIII - Amendments and Precedence
 ### Section 1: Amendment Definitions and Processes
 1. Any Starborn may submit a proposed amendment to the Triune Circle for review, where the amendment's clarity, relevance, and potential impact on the region shall be evaluated.
 2. The Triune Circle may either accept the amendment for voting or reject it if found unsuitable.

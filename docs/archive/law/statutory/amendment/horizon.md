@@ -27,7 +27,7 @@ tags:
     | Applies to | [:lucide-link: Penal Code (HoS#11)](../penal.md) |
     | Applies to | [:lucide-link: The Flexible and Standardized Governance Act (HoS#15)](../governance.md) |
 
-## Preamble
+## :halls-star: Preamble
 Acknowledging that Horizon exists,
 
 Noticing that the Executive Government of Starlight and Horizon is a legally defined body,
@@ -35,7 +35,7 @@ Noticing that the Executive Government of Starlight and Horizon is a legally def
 Deciding that Horizon and the Executive Government should be mentioned in law instead of solely Starlight,
 
 Makes the following corrections under the Procedures of the Halls of Solaris Act, Article I, Clause 4:
-## Section I - Amendments to the Nomination and Election of Officials Act
+## :halls-star: Section I - Amendments to the Nomination and Election of Officials Act
 1. References to clauses in Section I shall refer to the Nomination and Election of Officials Act.
 2. Article I, Clause 1, which currently reads "The system of nominations outlined within this article shall be used for all elected positions in the government of Starlight. Specific provisions for special elections are outlined in Article IV.", shall be corrected to:
 > The system of nominations outlined within this article shall be used for all elected positions in the Executive Government of Starlight and Horizon. Specific provisions for special elections are outlined in Article IV.
@@ -50,7 +50,7 @@ Makes the following corrections under the Procedures of the Halls of Solaris Act
 7. Article III, Clause 1, which currently reads "The system of voting outlined within this article shall be used for all elected positions in the government of Starlight. Specific provisions for special elections are outlined in Article IV.", shall be corrected to:
 > The system of voting outlined within this article shall be used for all elected positions in the Executive Government of Starlight and Horizon. Specific provisions for special elections are outlined in Article IV.
 
-## Section II - Amendments to the Honorary Titles Act
+## :halls-star: Section II - Amendments to the Honorary Titles Act
 1. References to clauses in Section II shall refer to the Honorary Titles Act.
 2. Article I, Clause 3, which currently reads "Orders of Merit are ceremonial honours given to individuals - Starborn or not - and incorporated into their full title which reflect achievements in a given field of interest to Starlight. They are given at several hierarchically disposed grades according to the perceived quantity and quality of the relevant achievements.", shall be corrected to:
 > Orders of Merit are ceremonial honours given to individuals - Starborn or not - and incorporated into their full title which reflect achievements in a given field of interest to Starlight and Horizon. They are given at several hierarchically disposed grades according to the perceived quantity and quality of the relevant achievements.
@@ -61,7 +61,7 @@ Makes the following corrections under the Procedures of the Halls of Solaris Act
 5. Article V, Clause 3, which currently reads "Order of the Triarchy: Given to residents of Starlight that made instrumental and vital contributions to the Regional government in its organisation and administration. Grades: Grand Luminary, Luminary, Star-Medallion, Medallion, Knight-Captain, Knight.", shall be corrected to:
 > Order of the Triarchy: Given to residents of Starlight or Horizon that made instrumental and vital contributions to the Executive Government of Starlight and Horizon in its organisation and administration. Grades: Grand Luminary, Luminary, Star-Medallion, Medallion, Knight-Captain, Knight.
 
-## Section III - Amendments to the Procedures of the Halls of Solaris Act
+## :halls-star: Section III - Amendments to the Procedures of the Halls of Solaris Act
 1. References to clauses in Section III shall refer to the Procedures of the Halls of Solaris Act.
 2. The preamble, which currently reads "The Halls of Solaris serves as the legislative body of Starlight, where Starborn can engage in legislative processes through proposals, debate, and voting. These rules are crafted to ensure compliance with the Constitution of Starlight, guaranteeing fairness, transparency, and equitable governance.", shall be corrected to:
 > The Halls of Solaris serves as the legislative body of Starlight and Horizon, where Starborn can engage in legislative processes through proposals, debate, and voting. These rules are crafted to ensure compliance with the Constitution of Starlight and Horizon, guaranteeing fairness, transparency, and equitable governance.
@@ -70,7 +70,7 @@ Makes the following corrections under the Procedures of the Halls of Solaris Act
 4. Article V, Clause 1, which currently reads "A treaty is a formal agreement between Starlight and another region or entity that requires approval by the Halls of Solaris.", shall be corrected to:
 > A treaty is a formal agreement between Starlight and Horizon and another region or entity that requires approval by the Halls of Solaris.
 
-## Section IV - Amendments to the World Assembly Voting Policy Act
+## :halls-star: Section IV - Amendments to the World Assembly Voting Policy Act
 1. References to clauses in Section IV shall refer to the World Assembly Voting Policy Act.
 2. The preamble (titled "The World Assembly Voting Policy Act"), which currently reads "Creates a World Assembly policy for Starlight, which dictates how the Region will vote in specific matters and situations.", shall have its title renamed to 'Preamble', and shall be corrected to:
 > Creates a World Assembly policy for Starlight and Horizon, which dictates how the regions will vote in specific matters and situations.
@@ -83,14 +83,14 @@ Makes the following corrections under the Procedures of the Halls of Solaris Act
 6. Section II, Clause II, which currently reads "Starlight will also vote Against proposals whose authors or co-authors were proscribed by its government.", shall be corrected to:
 > Starlight and Horizon will also vote Against proposals whose authors or co-authors are proscribed by the Executive Government of Starlight and Horizon.
 
-## Section V – Amendments to the Judicial Review Act
+## :halls-star: Section V – Amendments to the Judicial Review Act
 1. References to clauses in Section V shall refer to the Judicial Review Act.
 2. Article I, Clause 2, which currently reads "A judicial review has the power to reform (directly or by ordering that such reform be executed by the actioned party of a review) or nullify—partially or fully—any action taken by any of Starlight's institutions, to ensure they fall into compliance with the Constitution.", shall be corrected to:
 > A judicial review has the power to reform (directly or by ordering that such reform be executed by the actioned party of a review) or nullify—partially or fully—any action taken by any of Starlight and Horizon's institutions, to ensure they fall into compliance with the Constitution.
 3. Article III, Clause 1, which currently reads "The results of a judicial review and legal ruling may be subject to an appeal initiated by any involved party. The request for an appeal must be presented with reasoning to the Committee, which must argue and reasonably prove that the conclusions reached by the deliberation of the Committee are contrary to the legal standards, norms, and precepts of Starlight.", shall be corrected to:
 > The results of a judicial review and legal ruling may be subject to an appeal initiated by any involved party. The request for an appeal must be presented with reasoning to the Committee, which must argue and reasonably prove that the conclusions reached by the deliberation of the Committee are contrary to the legal standards, norms, and precepts of Starlight and Horizon.
 
-## Section VI – Amendments to the Starlight Sanctions Standards Act
+## :halls-star: Section VI – Amendments to the Starlight Sanctions Standards Act
 1. References to clauses in Section VI shall refer to the Starlight Sanctions Standards Act.
 2. The preamble, which currently reads "An act to outline Starlight's official policy on forbidding those who take part in attacking or destroying other regions from maintaining residency in Starlight, or accessing or using Starlight's platforms and infrastructure.", shall be corrected to:
 > An act to outline Starlight and Horizon's official policy on forbidding those who take part in attacking or destroying other regions from maintaining residency in Starlight or Horizon, or accessing or using Starlight and Horizon's platforms and infrastructure.
@@ -101,7 +101,7 @@ Makes the following corrections under the Procedures of the Halls of Solaris Act
 5. Article III, Clause 1c, which currently reads "Regions engaging in destabilizing and/or aggressive behavior against Starlight or our allies.", shall be corrected to:
 > Regions engaging in destabilizing and/or aggressive behavior against Starlight and Horizon or their allies.
 
-## Section VII – Amendments to the Penal Code
+## :halls-star: Section VII – Amendments to the Penal Code
 1. References to clauses in Section VII shall refer to the Penal Code.
 2. The preamble, which currently reads "Establishes the Penal Code of Starlight, describing the conducts recognised as crimes in the region, the appropriate actions the government may take in response, and due process.", shall be corrected to:
 > Establishes the Penal Code of Starlight and Horizon, describing the conducts recognised as crimes in the region, the appropriate actions the government may take in response, and due process.
@@ -148,7 +148,7 @@ Makes the following corrections under the Procedures of the Halls of Solaris Act
 23. Article VI, Clause 5, which currently reads "Foreigners are subject to all crimes of Articles III except for Public Reprehensibility, IV, and V, as they pertain to Starlight. Foreigners may suffer Removal for any crime they are found to be guilty of. Foreigners will not be judged for the crimes in Article V committed outside of Starlight.", shall be corrected to:
 > Foreigners are subject to all crimes of Articles III except for Public Reprehensibility, IV, and V, as they pertain to Starlight and Horizon. Foreigners may suffer Removal for any crime they are found to be guilty of. Foreigners will not be judged for the crimes in Article V committed outside of Starlight and Horizon.
 
-## Section VIII – Amendments to the Flexible and Standardized Governance Act
+## :halls-star: Section VIII – Amendments to the Flexible and Standardized Governance Act
 1. References to clauses in Section VIII shall refer to the Flexible and Standardized Governance Act.
 2. The preamble's second line, which currently reads "Affirming that said flexibility in executive governance structure is a core principle of Starlight,", shall be corrected to:
 > Affirming that said flexibility in executive governance structure is a core principle of Starlight and Horizon,
@@ -165,5 +165,5 @@ Makes the following corrections under the Procedures of the Halls of Solaris Act
 8. Article IV, Clause 3, which currently reads "For the purposes of legal review, judicial proceedings, or the application of penalties as otherwise defined in Starlight law, authority shall be assessed based on the scope of authority delegated, not solely on title or position.", shall be corrected to:
 > For the purposes of legal review, judicial proceedings, or the application of penalties as otherwise defined in Starlight and Horizon law, authority shall be assessed based on the scope of authority delegated, not solely on title or position.
 
-## Section IX - Implementation Clause
+## :halls-star: Section IX - Implementation Clause
 1. As specified in the Procedures of the Halls of Solaris Act, Article I, Clause 4, in the absence of any objections from Starborn within 48 hours of this being presented to the Halls of Solaris, the corrections described shall be applied.

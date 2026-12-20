@@ -17,10 +17,10 @@ tags:
     | Voting thread | [:lucide-external-link: Link](https://discord.com/channels/1299450621044330616/1342614242981052486) |
     | Applies to | [:lucide-link: The Honorary Titles Act (HoS#3)](../honorary.md) |
 
-## Preamble
+## :halls-star: Preamble
 Amends the Honorary Titles Act to create Orders of Merit for Starlight, which serve as further means of recognising contributions to the Region.
 
-## Section I - Of The Amendments to the Honorary Titles Act
+## :halls-star: Section I - Of The Amendments to the Honorary Titles Act
 1. The following shall be included as articles of Section I:
 > a. Orders of Merit are ceremonial honours given to individuals - Starborn or not - and incorporated into their full title which reflect achievements in a given field of interest to Starlight. They are given at several hierarchically disposed grades according to the perceived quantity and quality of the relevant achievements.
 2. The following shall be included as articles of Section V, titled "Orders of Merit":

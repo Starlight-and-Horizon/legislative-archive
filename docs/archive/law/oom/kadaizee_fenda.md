@@ -15,7 +15,7 @@ tags:
     | Award proclamation | [:lucide-external-link: Link](https://discord.com/channels/1299450621044330616/1299475709852516352/1540030463224188928) |
     | Awarded under | [:lucide-link: The Honorary Titles Act](../statutory/honorary.md) and the [:lucide-link: Orders of Merit Act](../statutory/amendment/merit.md) |
 
-## Triune Circle Announcement[^1]
+## :halls-star: Triune Circle Announcement[^1]
 We have unanimously agreed to recognize [Kadaizee][^2] for his awe-inspiring defending skills, as well as his extraordinary record of service in the Galactic Armada of Starlight since he joined in August 2025.
 
 Kadaizee currently serves as a Marshal in the Armada, or our second-highest officer rank below the Fleetmaster and Triune Circle. Another rising star of the Armada, Kadaizee was also recently promoted to Libcord’s Junior Command, a recognition of his ability to motivate updaters and lead in times of need. Kadaizee is a key part of why the Galactic Armada today fields the largest, most skilled updating force on the site.

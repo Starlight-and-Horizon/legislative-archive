@@ -17,7 +17,7 @@ tags:
     | Applies to | [:lucide-link: Constitution](./constitution.md) |
     | Applies to | [:lucide-link: The Procedures of the Halls of Solaris Act (HoS#6)](../statutory/procedures.md) |
 
-## Preamble
+## :halls-star: Preamble
 Noting the changes made under the Flamin’ Hot Amendment to the minimum voting period utilised for laws passing through the Halls of Solaris,
 
 Acknowledging that the purpose of those changes was to bring de jure policy into line with existing de facto policy,
@@ -26,17 +26,17 @@ Reiterating that said de facto policy was instigated only due to technical limit
 
 Enacts the following amendments to the Constitution and the Procedures of the Halls of Solaris, to reduce the de jure minimum time to its previous value.
 
-## Article I - Amendments to the Constitution
+## :halls-star: Article I - Amendments to the Constitution
 1. References to clauses in Section I shall refer to the Constitution.
 2. Clause VI.2.3, "Following the motion and two seconds, the Flamewarden shall open a voting period lasting no less than 72 hours, during which all Starborn may cast their votes without interference or persuasion." shall be replaced with:
 > Following the motion and two seconds, the Flamewarden shall open a voting period lasting no less than 48 hours, during which all Starborn may cast their votes without interference or persuasion.
 
-## Article II - Amendments to the Procedures of the Halls of Solaris
+## :halls-star: Article II - Amendments to the Procedures of the Halls of Solaris
 1. References to clauses in Section II shall refer to The Procedures of the Halls of Solaris Act.
 2. Clause VI.3, "Voting periods shall last no less than 72 hours but may be extended, at the Flamewarden’s discretion, up to 7 days." shall be replaced with:
 > Voting periods shall last no less than 48 hours but may be extended, at the Flamewarden’s discretion, up to 7 days.
 
-## Article III - Implementation Clause
+## :halls-star: Article III - Implementation Clause
 1. Section I shall take effect after approval by the Halls of Solaris and the Triune Circle, unless the Triune Circle exercises veto power within 72 hours.
 2. If vetoed, Section I may only be enacted by a 75% override vote with a signed petition by five (5) Starborn.
 3. Section II shall take effect immediately after passage.

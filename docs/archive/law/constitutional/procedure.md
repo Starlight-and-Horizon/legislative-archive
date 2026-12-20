@@ -16,10 +16,10 @@ tags:
     | Voting thread | [:lucide-external-link: Link](https://discord.com/channels/1299450621044330616/1572321533471232191) |
     | Applies to | [:lucide-link: Constitution](./constitution.md) |
 
-## Preamble
+## :halls-star: Preamble
 The Halls of Solaris is partly governed by statutory law and partly by the Constitution - for this reason, in order to ensure that the Halls maintains the highest standards of governance going forward, a constitutional amendment is required.
 
-## Article I - Regulation of Bills and Proposals
+## :halls-star: Article I - Regulation of Bills and Proposals
 1. Clause VI.2.1, which currently reads "Any Starborn may submit a serious proposal to the Halls of Solaris. Upon submission, the Flamewarden shall announce the new proposal for debate, allowing no less than 48 hours for discussion among the Starborn." shall be amended to
 > "Any Starborn may submit to the Halls of Solaris any proposal that is classified as formally relevant to the Halls."
 2. Clause VI.2.2, which currently reads "After this 48-hour period, the original proposer may motion for a vote. This motion must be seconded by two additional unique Starborn before the proposal can proceed to a vote." shall be struck out and rendered null and void.
@@ -35,7 +35,7 @@ with a subclause 'a' that shall read
 > "The Halls shall be responsible for the maintenance of the body of regional law, through the creation of new law, amendments to existing law, and repeals of existing law."
 8. Clause VI.2.7, which currently reads "The Halls shall have the authority to override the removal or amendment of any law by the Triune Circle, following the submission of a petition signed by at least five Starborn, a debate period of at least 48 hours, and at least three-quarters support at vote.", shall be struck out and rendered null and void.
 
-## Article II - Confirmation of Constitutional Precedence
+## :halls-star: Article II - Confirmation of Constitutional Precedence
 1. Article VIII, which is currently named "Amendments", shall be renamed to "Amendments and Precedence".
 2. A new section shall be inserted as Section VIII.2, and be named
 > "Constitutional Precedence".
@@ -44,10 +44,10 @@ with a subclause 'a' that shall read
 4. A new clause shall be inserted as Clause VIII.2.2, and read
 > "All regional law shall be equal in terms of precedence. In the case of contradiction, the Triune Circle and the Flamewarden, convening together, shall have the ultimate authority on matters of legislative precedence." 
 
-## Article III - Removal of Open Sessions
+## :halls-star: Article III - Removal of Open Sessions
 1. Clause VI.1.8, which currently reads "The Halls of Solaris shall convene an open session, to allow Starborn to voice concerns and present ideas, at the request of the Flamewarden or at least five Starborn." shall be struck out and rendered null and void.
 
-## Article IV - Implementation Clause
+## :halls-star: Article IV - Implementation Clause
 1. This Constitutional Amendment shall take effect after approval by the Halls of Solaris and the Triune Circle, unless the Triune Circle exercises veto power within 72 hours.
 2. If vetoed, the amendment may only be enacted by a 75% override vote with a signed petition by five (5) Starborn.
 3. The Office of the Flamewarden shall take all reasonable steps to assist the Triune Circle with the updating of the Constitution to bring it into line with the changes enacted by this amendment.

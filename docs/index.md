@@ -9,7 +9,7 @@ This is a Markdown-based mirror of the Halls of Solaris Archives, designed with 
 
 [:lucide-scroll-text: View the Halls Archives](./archive/overview.md){ .md-button .md-button--primary }
 
-## Roadmap
+## :halls-star: Roadmap
 - [x] Basic implementation of all main features
 - [x] All Constitutional amendments copied
 - [x] All Statutory law copied

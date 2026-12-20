@@ -16,7 +16,7 @@ tags:
     | Voting thread | [:lucide-external-link: Link](https://discord.com/channels/1299450621044330616/1573798171145150505) |
     | Awarded under | [:lucide-link: The Honorary Titles Act](../statutory/honorary.md) |
 
-## Preamble
+## :halls-star: Preamble
 Fondly remembering Idinist’s origins in Starlight and Horizon, formally joining as a Stargazer in January 2026 and becoming a Starborn in March 2026 after committing their World Assembly nation,
 
 Impressed at Idinist’s quick ascension within the community, as they immediately took an active role in both the Ministry of World Assembly Affairs and the Halls of Solaris, the former of which they served as an Acting Minister of a month after becoming Starborn, and eventually served as the Minister of,
@@ -29,11 +29,11 @@ Amazed by Idinist’s impressive legislative resume, which includes three consti
 
 The Halls of Solaris hereby nominate Idinist for Solari Extraordinaire in accordance with The Honorary Titles Act of the Luminous Triarchy of Starlight.
 
-## Article I - Nominee Information
+## :halls-star: Article I - Nominee Information
 - **Nominee**: [Idinist](https://nationstates.net/nation=idinist)
 - **Honorary Title**: Solari Extraordinaire
 
-## Article II - Justification for Nomination
+## :halls-star: Article II - Justification for Nomination
 This is a recognition that I believe is very much deserved at the moment, even though Idinist’s own career is still blossoming. Idinist got their start here in the Spring of 2026, having been one of many valuable members of our community to join the ranks of the Starborn after a change in channel access made our main channels WA-member only. Since making the jump to Starlight and Horizon, Idinist has been a momentous contributor, especially in developing our legislative base and the office of the Flamewarden.
 
 Perhaps most prominently, Idinist introduced the Flamebringer, a discord integrated bot that now handles automatic posting of Halls of Solaris votes, and automatically posts results once a vote concludes – greatly streamlining the functioning of the Halls and relieving a burden on the Flamewarden and their staff to perform tedious formatting work. Their leveraging of technological skills to improve the office has had a lasting impact, and redefined how the Flamewarden and their staff handle one of the most important aspects of the office.

@@ -16,7 +16,7 @@ tags:
     | Voting thread | [:lucide-external-link: Link](https://discord.com/channels/1299450621044330616/1452164480325910599) |
     | Awarded under | [:lucide-link: The Honorary Titles Act](../statutory/honorary.md) |
 
-## Preamble
+## :halls-star: Preamble
 Acknowledging, Frenzy’s status as a foundational and long time member of Starlight and Horizon’s roleplaying community across multiple roleplays.
 
 Celebrating, Frenzy’s instrumental role in the creation of both Celestara and Nebulon roleplays, which have become part of the lifeblood of the Starlight region for all of our history.
@@ -25,11 +25,11 @@ Believing, this recognition to be long overdue for one of the most deserving can
 
 The Halls of Solaris hereby nominate Frenzy, more formally known as Hjem System, for Roleplayer Extraordinaire, in accordance with The Honorary Titles Act of the Luminous Triarchy of Starlight.
 
-## Article I – Nominee Information
+## :halls-star: Article I – Nominee Information
 - **Nominee**: [Hjem System](https://nationstates.net/nation=hjem_system)
 - **Honorary Title**: Roleplayer Extraordinaire
 
-## Article II – Justification for Nomination
+## :halls-star: Article II – Justification for Nomination
 Ordinarily, I would probably construct this nomination in a clean list / legalist style format that many of you are used to seeing across various Halls of Solaris proposals. For this nomination, however, I want to do something just a tad bit different. I, personally, do not feel that a list alone would properly capture the scope of what is being recognized here, nor would it do justice to the amount of time and effort that has gone into Frenzy's numerous contributions.
 
 Hjem System, hereinafter referred to as Frenzy, joined Starlight in our earliest days and has been a member of this community for nearly as long as the region has existed. From the very beginning, they were absolutely instrumental in the creation and foundation of Starlight’s Celestara roleplay. They created the galaxy map that we all know and love, and went on to serve as an RP Moderator and later RP Administrator throughout that entire span of time, a role they continue to do to this day. Their work was pivotal in both setting up and shaping the structure of our Celestara roleplay.

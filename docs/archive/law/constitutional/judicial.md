@@ -16,10 +16,10 @@ tags:
     | Voting thread | [:lucide-external-link: Link](https://discord.com/channels/1299450621044330616/1379536460725882930) |
     | Applies to | [:lucide-link: Constitution](./constitution.md) |
 
-## Preamble
+## :halls-star: Preamble
 Amends the Constitution to give Aetherions the same legal authority as Luminarchs on matters of Constitutionality and grants the Flamewarden the power to arbitrate judicial reviews alongside the Triune Circle.
 
-## Article I - Of The Amendments to the Constitution
+## :halls-star: Article I - Of The Amendments to the Constitution
 1. The following shall replace Clause 3 of Section 3, Article IV:
 > The Triune Circle and the Flamewarden may independently call for a judicial review of any actions taken by the Triune Circle, Executive Government, Halls of Solaris or any other Starlight governmental institution to ensure compliance with the Constitution. The Triune Circle and the Flamewarden, convening together, have the ultimate authority on matters of constitutionality.
 2. The following shall replace Clause 6 of Section 3, Article IV:

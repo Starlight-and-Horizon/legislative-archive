@@ -16,7 +16,7 @@ tags:
     | Voting thread | [:lucide-external-link: Link](https://discord.com/channels/1299450621044330616/1464721464002613411) |
     | Status | :lucide-badge-check: In Effect |
 
-## Preamble
+## :halls-star: Preamble
 Applauding that the Constitution of the Luminous Triarchy of Starlight intentionally affords the Triune Circle broad discretion in organizing executive governance,
 
 Affirming that said flexibility in executive governance structure is a core principle of Starlight and Horizon,
@@ -25,7 +25,7 @@ Acknowledging, however, the benefit and necessity of structural definitions in s
 
 Believing this will serve as an adequate replacement for the recently repealed Deputy Ministerial Act and address perceived gaps in Starlight and Horizon's legal apparatus.
 
-## Article I - Terms and Definitions
+## :halls-star: Article I - Terms and Definitions
 For the purposes of this Act and Starlight and Horizon’s broader legal system, the following terms are defined to clarify usage and resolve ambiguity. These definitions shall not be construed as requiring any specific executive governance structure.
 
   1. **Executive Government**: The Triune Circle, Skyweaver, Aethereal Councilors, Ministers, Deputy Ministers, and any Starborn appointed to an Equivalent Role for the preceding two positions.
@@ -35,25 +35,25 @@ For the purposes of this Act and Starlight and Horizon’s broader legal system,
   5. **Equivalent Role**: Any position established under an alternative executive structure that fulfills a role substantially similar to that of an Aethereal Councilor, Minister, or Deputy Minister, with a clearly defined scope and purpose.
   6. **Cabinet**: For the purposes of this Act, the Cabinet shall be understood as the collective body composed of the Triune Circle, the Skyweaver, and any Aethereal Councilors, Ministers or Equivalent Roles exercising responsibilities equivalent in scope to that of a Minister.
 
-## Article II - Appointment and Dismissal
+## :halls-star: Article II - Appointment and Dismissal
 The appointment and removal of Starborn to the Executive Government shall be governed in accordance with the Constitution of Starlight and Horizon and the authority vested therein in the Triune Circle.
 
   1. The Triune Circle retains the authority, as specified in the Constitution, to confirm, revoke, or dismiss any executive appointment, including Ministers, Deputy Ministers, and any Equivalent Roles, at will, and for any reason.
   2. Any delegation of said executive authority shall be limited in scope to the responsibilities assigned, for the duration specified, and shall remain subject to review, modification, or revocation by the Triune Circle as necessary.
 
-## Article III – Authority and Delegation of Authority
+## :halls-star: Article III – Authority and Delegation of Authority
 1. All executive appointments derive their authority from the Triune Circle, whether exercised directly or through delegation consistent with the Constitution of Starlight and Horizon and other applicable established legal standards.
 2. The Triune Circle may delegate executive authority to Starborn, either directly or through intermediary roles or structures, as it deems appropriate.
 3. A Minister, or any Equivalent Role of similar power and scope, may further delegate portions of their authority or responsibilities, provided such delegation does not exceed the authority granted to them or contradict directives of the Triune Circle.
 4. Any delegated authority shall remain subordinate to its source and may be reviewed, changed, or revoked at the discretion of the Triune Circle or other designated authorities within the delegation hierarchy.
 
-## Article IV – Executive Structure and Accountability
+## :halls-star: Article IV – Executive Structure and Accountability
 1. The Triune Circle may organize the Executive Government using any structure, format, names, or hierarchy it deems appropriate.
 2. Where alternative structures are employed, the Triune Circle may declare roles within those structures to be equivalent to Aethereal Councilors, Ministers, Deputy Ministers, or any other Equivalent Role, for the purposes of governance and accountability.
 3. For the purposes of legal review, judicial proceedings, or the application of penalties as otherwise defined in Starlight and Horizon law, authority shall be assessed based on the scope of authority delegated, not solely on title or position.
 4. Any official Cabinet channel for the conduct of executive governance shall be restricted to members of the Cabinet as defined in Article I, or to Starborn granted temporary or limited access by the Triune Circle for a defined purpose.
 
-## Article V - Implementation Clause
+## :halls-star: Article V - Implementation Clause
 1. This Act shall take effect immediately after passage.
 2. The Triune Circle shall oversee implementation, while still recognizing existing appointments and delegations of power, and may issue guidance to ensure clarity as needed.
 

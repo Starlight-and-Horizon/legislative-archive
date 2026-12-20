@@ -17,12 +17,12 @@ tags:
     | Decree proclamation | [:lucide-external-link: Link](https://discord.com/channels/1299450621044330616/1354553702861508722/1419399911631224853) |
     | Status | :lucide-badge-check: In Effect |
 
-## Article I – Establishment and Purpose
+## :halls-star: Article I – Establishment and Purpose
 1. The Celestial Sentinels are hereby established as a permanent security body within Starlight and Horizon.
 2. Their purpose is to safeguard the region against external threats, provide continuity of delegacy in case of vacancy or inactivity, and serve as stabilizing guardians of Starlight and Horizon's sovereignty.
 3. The Celestial Sentinels are not part of the executive government but function as a complementary defensive institution under the oversight of the Triune Circle. 
 
-## Article II – Membership
+## :halls-star: Article II – Membership
 1. Eligibility is restricted to Starborn whose nations are in the World Assembly with a high amount of endorsements and regional influence.
 2. Candidates must be nominated by the Triune Circle.
 3. Nominations shall be subject to confirmation by a majority vote of the current Celestial Sentinels.
@@ -30,7 +30,7 @@ tags:
 5. Loss of World Assembly membership or Starborn status shall result in immediate removal from the body.
 6. Members may also be removed for inactivity or misconduct through the same procedure as their appointment. 
 
-## Article III – Powers and Responsibilities
+## :halls-star: Article III – Powers and Responsibilities
 1. Celestial Sentinels may serve as regional officers with Border Control authority.
 2. Sentinels shall act only in defense of Starlight and Horizon and in accordance with their laws.
 3. Sentinels are empowered to autonomously eject or ban clear and immediate threats to Starlight and Horizon's security, such as spammers or raiders.
@@ -41,11 +41,11 @@ tags:
 8. Any Delegacy of Starlight or Horizon not held by a Sentinel shall be deemed illegitimate and any measures necessary, including ordering Starborn to remove endorsements from the illegitimate delegate, using border control powers to eject them from the region and/or seeking military assistance from allies and partners.
 9. The Triune Circle retains ultimate oversight and may issue directives regulating the exercise of Sentinel powers.
 
-## Article IV – Accountability and Oversight
+## :halls-star: Article IV – Accountability and Oversight
 1. All actions taken by the Celestial Sentinels in the exercise of Border Control powers must be promptly reported to the Triune Circle.
 2. Wrongful ejections or bans of Starborn shall be subject to immediate review and reversal by the Triune Circle.
 3. Abuse of Sentinel authority shall result in removal from the body following the removal procedure defined in Article II. 
 
-## Article V – Access
+## :halls-star: Article V – Access
 1. The Celestial Sentinels shall not be given access to government deliberative channels, unless separately authorized by the relevant authorities.
 2. Celestial Sentinels shall be granted access to security-related communication channels on the regional discord, as designated by the Triune Circle.

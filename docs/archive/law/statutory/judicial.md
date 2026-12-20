@@ -16,10 +16,10 @@ tags:
     | Voting thread | [:lucide-external-link: Link](https://discord.com/channels/1299450621044330616/1378536014255100006) |
     | Status | :lucide-badge-check: In Effect |
 
-## Preamble
+## :halls-star: Preamble
 Delineates the use and process of judicial review as foreseen by Clauses 3 and 4 of Section 3, Article IV of the the Constitution.
 
-## Article I - Powers and Procedures of Judicial Review
+## :halls-star: Article I - Powers and Procedures of Judicial Review
 1. Judicial review is a power granted directly to the Triune Circle and the Flamewarden, who may each call for it independently of one another, per Clause 3 and 6 of Section 3, Article IV of the Constitution. Starborn may also collectively call for a judicial review, requiring the support of no less than 3 Starborn.
 2. A judicial review has the power to reform (directly or by ordering that such reform be executed by the actioned party of a review) or nullify—partially or fully—any action taken by any of Starlight and Horizon's institutions, to ensure they fall into compliance with the Constitution.
 3. Upon being called, the actioning party must state its preliminary reasons for believing that the review is necessary.
@@ -35,7 +35,7 @@ Delineates the use and process of judicial review as foreseen by Clauses 3 and 4
     4. 2 days to implement a reformation or nullification of an illegal action.
 10.Ties in any vote taken by the Committee shall be resolved by an additional vote from the Flamewarden.
 
-## Article II - Powers and Procedures of Legal Ruling
+## :halls-star: Article II - Powers and Procedures of Legal Ruling
 1. Legal ruling is a power granted directly to the Triune Circle and the Flamewarden, who may each call for it independently of one another. Institutions of Starlight's government may request a legal ruling at any moment, as may a group of no less than 3 Starborn.
 2. A legal ruling decides if the Legal Committee would consider a given course of action legal, were it to be the subject of a judicial review. It establishes precedent and resolves legal disputes before they have to be tried under a review. Legal rulings are exclusively on hypothetical or potential situations, not ones that have already begun to have material effect.
 3. Judicial reviews may reference legal rulings and use them to immediately decide on a review's results during the hearing phase, if it is found that the judicial review's matter is the same as a previous legal ruling's.
@@ -43,14 +43,14 @@ Delineates the use and process of judicial review as foreseen by Clauses 3 and 4
 5. When considering whether or not to hear a legal ruling petition, the Committee must give attention to the relevance of the matter, the likelihood of illegality, and the likelihood that it will be practised by the petitioning party.
 6. Legal rulings have a fixed maximum time limit of 21 days to be heard and voted on, possibly turned to 14 days at the request of the petitioning party, and with the assent of at least one Committee member.
 
-## Article III - Appeals
+## :halls-star: Article III - Appeals
 1. The results of a judicial review and legal ruling may be subject to an appeal initiated by any involved party. The request for an appeal must be presented with reasoning to the Committee, which must argue and reasonably prove that the conclusions reached by the deliberation of the Committee are contrary to the legal standards, norms, and precepts of Starlight and Horizon.
 2. Appeals may also argue that one or more of the regular members of the Committee are personally involved in the matter being judged, and may request that they recognise this and appoint replacements, per Clause 3 of Article IV.
 3. Once requested, appeals are heard by the Committee and voted on, subject to the time constraints of Clause 9 of Article I and Clause 6 of Article II for judicial reviews and legal rulings respectively.
 4. An appeal of a judicial review may request the reformation or nullification, partial or whole, of a decision taken to remedy the illegality initially found. An appeal of a legal ruling may request the change or erasure of the precedent fixated by the initial decision, partially or entirely.
 5. Appeals of judicial reviews must be made within 14 days of the decision's publishing, and appeals of legal rulings must be filed within 21 days of the decision's publishing.
 
-## Article IV - Prerogatives of the Legal Committee
+## :halls-star: Article IV - Prerogatives of the Legal Committee
 1. The Legal Committee shall form their decisions on reviews and rulings based on, hierarchically:
     1. The Constitution;
     2. Laws passed by the Halls of Solaris and Executive Decrees;

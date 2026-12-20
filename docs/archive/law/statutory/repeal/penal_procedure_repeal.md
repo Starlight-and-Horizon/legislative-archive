@@ -17,7 +17,7 @@ tags:
     | Voting thread | [:lucide-external-link: Link](https://canary.discord.com/channels/1299450621044330616/1526760005146251295) |
     | Applies to | [:lucide-link: Penal Procedure Code](./penal_procedure.md) |
 
-## Preamble
+## :halls-star: Preamble
 Recognizing, that the Penal Procedure Code has never once been invoked or utilized in any manner throughout the history of Starlight and Horizon,
 
 Observing, that the procedures established by the Act are unnecessarily lengthy, highly prescriptive, and provide little practical benefit to the region,
@@ -26,11 +26,11 @@ Acknowledging, that the Triune Circle has successfully governed the region witho
 
 Believing, that the purpose of legislation is to establish a framework for governance while providing the Executive with sufficient flexibility to respond effectively to the needs of the region.
 
-## Article I – Repeal of the Penal Procedure Code
+## :halls-star: Article I – Repeal of the Penal Procedure Code
 1. The Penal Procedure Code is hereby repealed in its entirety.
 
-## Article II – Transitional Provisions
+## :halls-star: Article II – Transitional Provisions
 1. Any remaining responsibilities or powers previously held under the repealed law shall be transferred to the Triune Circle and Flamewarden respectively as is appropriate.
 
-## Article III – Implementation Clause
+## :halls-star: Article III – Implementation Clause
 1. This Act shall take effect immediately upon passage.

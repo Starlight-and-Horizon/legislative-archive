@@ -17,7 +17,7 @@ tags:
     | Voting thread | [:lucide-external-link: Link](https://discord.com/channels/1299450621044330616/1560737387154378814) |
     | Applies to | [:lucide-link: World Assembly Voting Policy Act](./wavp.md) |
 
-## Preamble
+## :halls-star: Preamble
 Acknowledging the World Assembly Voting Policy Act as an initial piece of legislation in our history of World Assembly involvement, formalizing restrictions on foreign-originating campaign telegrams,
 
 However, cognizant that all the provisions of this bill are nigh-guaranteed to be practiced in the absence of formal legislation, particularly surrounding obligatory against votes,
@@ -28,5 +28,5 @@ Dismayed at the reference in the Act to “prescribed raider Regions,” a missp
 
 Ultimately favoring an approach that allows the Triune Circle to reasonably organize a specific Ministry and its duties, rather than through the existence of regulating Acts,
 
-## Article I – Implementation
+## :halls-star: Article I – Implementation
 1. The World Assembly Voting Policy Act is hereby repealed from the Halls of Solaris, effective immediately.

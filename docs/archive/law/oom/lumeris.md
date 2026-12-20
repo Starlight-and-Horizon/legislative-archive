@@ -15,7 +15,7 @@ tags:
     | Award proclamation | [:lucide-external-link: Link](https://discord.com/channels/1299450621044330616/1299475709852516352/1390415227908128899) |
     | Awarded under | [:lucide-link: The Honorary Titles Act](../statutory/honorary.md) and the [:lucide-link: Orders of Merit Act](../statutory/amendment/merit.md) |
 
-## Triune Circle Announcement[^1]
+## :halls-star: Triune Circle Announcement[^1]
 The Triune Circle has decided to recognise the staggering amount of contributions made by [Lumeris][^2], and her dedication. Lumeris is the founder of our region and has been at the forefront of Starlight’s regional development since its inception and infancy, shaping its most basic institutions - alongside other pioneering Starborn - and making Starlight into what it is today. We would not be here without her. Her relentless dedication to the community, watchful guidance in foreign affairs, leadership as one of our Luminarchs, her recruitment activity, and welcoming attitude towards all who seek refuge in Starlight have made this region one to be proud of.
 
 Working alongside her in government affairs has revealed to us her die hard motivation to make something larger of what used to be just a roleplay experiment. May she take pride in what she has accomplished so far, and continue to accomplish more in the weeks and months to come.

@@ -16,7 +16,7 @@ tags:
     | Voting thread | [:lucide-external-link: Link](https://discord.com/channels/1299450621044330616/1527686341385650380) |
     | Awarded under | [:lucide-link: The Honorary Titles Act](../statutory/honorary.md) |
 
-## Preamble
+## :halls-star: Preamble
 Applauding, Kitteh's foundational role in the creation of Starlight & Horizon's Dawnbreak roleplay.
 
 Celebrating, Kitteh's continued efforts to engage newcomers from across the world of Dawnbreak and galaxy of Celestara, ensuring richer storytelling for us all while helping new roleplayers feel like a true part of our collaborative storytelling project.
@@ -25,11 +25,11 @@ Recognizing, that Kitteh's enduring contributions, from designing much of Dawnbr
 
 The Halls of Solaris hereby nominate Kitteh, more formally known as Stevist Guam, for the title of Roleplayer Extraordinaire, in accordance with the Honorary Titles Act of the Luminous Triarchy of Starlight.
 
-## Article I - Nominee Information
+## :halls-star: Article I - Nominee Information
 - **Nominee**: [Stevist Guam](https://nationstates.net/nation=stevist_guam)
 - **Honorary Title**: Roleplayer Extraordinaire
 
-## Article II - Justification for Nomination
+## :halls-star: Article II - Justification for Nomination
 Howdy Horizon and Starlight! Today I bring before you all a proposal to recognize one of the individuals whose efforts directly brought Starlight & Horizon's Dawnbreak fantasy-tech roleplay into existence, Stevist Guam, better known throughout our communities as Greatkitteh or simply Kitteh!
 
 When discussing the history of Dawnbreak, there are few people whose contributions are as fundamental to Dawnbreak's foundations as Kitteh's were. Before Dawnbreak became the expansive fantasy-tech roleplay that it is today, before it grew into a world filled with countless nations, characters, and interconnected stories, it was simply a formless idea, far from being realized. Starlight was looking to expand our community and into establishing a sister region. Early on, it was decided that Horizon would need a roleplay of its own - both to attract new members and to stand on a more equal status to Starlight. And eventually, I proposed the idea of Dawnbreak: a free form nation roleplay with very loose standards and scope with its first nation being Elarithil! Soon however, I realized the roleplay needed a bit more substance to it, so I enlisted the help of then Minister of Internal Affairs Stevist Guam aka Kitteh to help me transform this idea into a real roleplay. Not even like six hours later that night and she had presented me with a complete rule-set. As usual, her speed and ability to deliver was on full display. From there we worked to further get things off the ground, more people joined and in time Dawnbreak grew into the titan it is today. Here, Kitteh was the first to bring Worldbuilding Wednesday into a Dawnbreak context, drafted numerous personal invitations to Horizon’s earliest gameside nations, and wrote multiple dispatches in Starlight’s roleplay portal to describe and promote Dawnbreak.

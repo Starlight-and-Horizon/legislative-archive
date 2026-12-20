@@ -16,7 +16,7 @@ tags:
     | Voting thread | [:lucide-external-link: Link](https://discord.com/channels/1299450621044330616/1537269718543503390) |
     | Awarded under | [:lucide-link: The Honorary Titles Act](../statutory/honorary.md) |
 
-## Preamble
+## :halls-star: Preamble
 Applauding, Celia's incredible efforts in modernizing the Celestara Roleplay, including overhauling its map twice and serving as a major contributor to Celestara's brand new ruleset.
 
 Recognizing, Celia's unwavering dedication to exceptional worldbuilding and storytelling across both our Celestara and Dawnbreak roleplay settings.
@@ -25,11 +25,11 @@ Acknowledging, that Celia's contributions extend far beyond Celestara. She has b
 
 The Halls of Solaris hereby nominate Celia, more formally known as Alainian Federation, for the title of Roleplayer Extraordinaire, in accordance with the Honorary Titles Act of the Luminous Triarchy of Starlight.
 
-## Article I - Nominee Information
+## :halls-star: Article I - Nominee Information
 - **Nominee**: [Alainian Federation](https://nationstates.net/nation=alainian_federation)
 - **Honorary Title**: Roleplayer Extraordinaire
 
-## Article II - Justification for Nomination
+## :halls-star: Article II - Justification for Nomination
 Konbanwa once again, Starlight & Horizon! Today I bring before you all a nomination for someone whose work has profoundly shaped the foundations of both of the premier Starlight & Horizon Roleplays. Of course, who else would I be talking about besides Celia, also called Alainian Federation / Alainian Otters! Time and time again she has stepped forward to improve the systems, lore, and foundations that make our collaborative storytelling projects possible in the first place, leaving an impact upon both Dawnbreak and especially Celestara that continues to shape the foundations of our roleplay settings to this day. That is without even mentioning her own stellar worldbuilding, narrative writing and dedication towards uplifting others in our roleplays.
 
 When discussing the modern rejuvenation and broader modern era of Celestara, it is impossible not to mention Celia. Over the past nine months she has become one of the principal architects behind our roleplay's modernization, performing not one, but two massive map overhauls to our setting - laying down the foundations and eventual creation of the central Starlanes System of our roleplay, designing a brand new regional map for Starlight - as well as contributing extensively to Celestara's entirely rewritten rule-set. Additionally, she has contributed significantly towards overhauling, and standardizing Celestara's infrastructure both off-site and on-site, from join applications to moderation procedures. To say that we would not be anywhere close to where we are now without her is an immense understatement. These are far more than just cosmetic updates as well. Celia's work has modernized our roleplay up to standards befitting of what we proclaim it to be, and improved the roleplaying experience for all Celestarans - current, past and future. Modernizing an established roleplay is no easy feat. People can be averse to change, yet Celia conducted all of this in a manner that was respectful of community input and delivered a peak experience for us all. Celia's diligence shines through in both the most grandiose reworks and in the most routine of tasks. Having kept the Celestara map updated for many months - sometimes single-handedly - she ensured that Celestara's stories can continue to be told for generations of Starborn roleplayers to come.

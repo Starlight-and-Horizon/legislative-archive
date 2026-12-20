@@ -17,7 +17,7 @@ tags:
     | Voting thread | [:lucide-external-link: Link](https://discord.com/channels/1299450621044330616/1505741340208795738) |
     | Applies to | [:lucide-link: Nomination and Election of Officials Act (HoS#1)](../nomination.md) |
 
-## Preamble
+## :halls-star: Preamble
 Noting the current duration of Starlight & Horizon's election periods as almost two weeks, being comprised of 3 days of nominations, 6 days of campaigning, and 3 days of voting,
 
 Recognizing that it's incredibly rare for the entirety of the current duration of campaign period to be used productively, as there's entire days where there's no significant activity in election nominations or campaigning,
@@ -28,7 +28,7 @@ Additionally noting a few instances of unclear wording in the current text of th
 
 Hereby implements the following amendments to the Nomination and Election of Officials Act.
 
-## Section I - Article I Amendments
+## :halls-star: Section I - Article I Amendments
 1. Article I.1, which currently reads "The system of nominations outlined within this article shall be used for all elected positions in the government of Starlight." shall be replaced with the following:
 > The system of nominations outlined within this article shall be used for all elected positions in the government of Starlight. Specific provisions for special elections are outlined in Article IV.
 2. Article I.3, which currently reads "All Nominees receiving a nomination and two seconds shall be evaluated by the Luminarchs to determine their eligibility and suitability as Candidates." shall be replaced with the following:
@@ -45,7 +45,7 @@ Hereby implements the following amendments to the Nomination and Election of Off
 4. Article I.6, which currently reads "Nominations shall open 12 days before an election is scheduled, and shall run for a period of 3 days, or until at least one qualified Nominee is standing for election for every office. Elections for an office may be delayed in order to secure a Nominee, as necessary." shall be replaced with the following:
 > Nominations shall open 9 days before the scheduled conclusion of an election, and shall run for a period of 2 days, or until at least one qualified Nominee is standing for election for every office. Elections for an office may be delayed in order to secure a Nominee, as necessary.
 
-## Section II - Article II Amendments
+## :halls-star: Section II - Article II Amendments
 1. Article II.1, which currently reads "The system of campaigning outlined within this article shall be used for all elected positions in the government of Starlight." shall be replaced with the following:
 > The system of campaigning outlined within this article shall be used for all elected positions in the government of Starlight. Specific provisions for special elections are outlined in Article IV.
 2. Article II.2, which currently reads "At the closure of Nominations, all Candidates will have 6 days to campaign and make their case as to why Starborn should vote for them in the elections." shall be replaced with the following:
@@ -55,7 +55,7 @@ Hereby implements the following amendments to the Nomination and Election of Off
 4. Article II.6, which currently reads "Any Candidate running without a platform may be removed from the election at the Luminarchs' discretion." shall be replaced with the following:
 > Any Candidate running without a substantive platform may be removed from the election at the Luminarchs' discretion.
 
-## Section III - Article III Amendments
+## :halls-star: Section III - Article III Amendments
 1. Article III.1, which currently reads "The system of voting outlined within this article shall be used for all elected positions in the government of Starlight." shall be replaced with the following:
 > The system of voting outlined within this article shall be used for all elected positions in the government of Starlight. Specific provisions for special elections are outlined in Article IV.
 2. Article III.2, which currently reads "At the closure of Campaigning, Starborn shall have 3 days to vote for Candidates." shall be replaced with the following:
@@ -63,7 +63,7 @@ Hereby implements the following amendments to the Nomination and Election of Off
 3. Article III.4, which currently reads "In the event of a tie, a runoff election shall be held between the top two Candidates." shall be replaced with the following:
 > In the event of a tie in any given election, a runoff voting period of 2 days between the tied Candidates shall be held.
 
-## Section IV - Special Elections
+## :halls-star: Section IV - Special Elections
 The following shall be inserted as Article IV of the Nomination and Election of Officials Act.
 > 1. Special elections shall be held as dictated by the Constitution.
 > 2. Special elections for a vacant office shall be scheduled immediately upon the recall or removal of the relevant official.

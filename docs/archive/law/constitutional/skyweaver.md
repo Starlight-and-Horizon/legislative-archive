@@ -17,7 +17,7 @@ tags:
     | Applies to | [:lucide-link: Constitution](./constitution.md) |
     | Applies to | [:lucide-link: The Flexible and Standardized Governance Act (HoS#15)](../statutory/governance.md) |
 
-## Section I - Defining the Skyweaver
+## :halls-star: Section I - Defining the Skyweaver
 The following shall be inserted as Section 2: The Skyweaver of Article V of the Constitution.
 > 1. Every three months, the Starborn shall elect a Skyweaver from amongst their ranks to serve as a member of the Executive Government of Starlight and Horizon through a regional election process overseen by the Luminarchs.
 >     1. The Luminarchs may appoint Election Officers to assist with this process.
@@ -27,7 +27,7 @@ The following shall be inserted as Section 2: The Skyweaver of Article V of the 
 > 5. If the Skyweaver resigns or is removed from office, a special election shall be conducted to select a replacement.
 > 6. The Skyweaver may designate a temporary replacement, herein referred to as the Acting Skyweaver, who shall exercise the same duties and powers as the Skyweaver during a temporary leave of absence.
 
-## Section II - Supporting Amendments to the Constitution
+## :halls-star: Section II - Supporting Amendments to the Constitution
 1. V.1.1 of the Constitution, which currently reads “The Executive Government of Starlight and Horizon shall be composed of the Triune Circle and any Starborn appointed by the Triune Circle to assist,” shall be replaced with the following:
 > The Executive Government of Starlight and Horizon shall be composed of the Triune Circle, the Skyweaver, and any Starborn appointed by the Triune Circle to assist.
 2. The following shall be inserted below III.2.1 of the Constitution:
@@ -51,7 +51,7 @@ The following shall be inserted as Section 2: The Skyweaver of Article V of the 
 10. The following shall be inserted below VI.1.5 of the Constitution:
 > The Flamewarden may resign from office by notifying the Triune Circle of their resignation via proper official channels.
 
-## Section III - Supporting Amendments to The Flexible & Standardized Governance Act
+## :halls-star: Section III - Supporting Amendments to The Flexible & Standardized Governance Act
 1. The definition of Executive Government within The Flexible & Standardized Governance Act, which currently reads “The Triune Circle, Ministers, Deputy Ministers, and any Starborn appointed to an Equivalent Role for the preceding two positions,” shall be replaced with the following:
 > The Triune Circle, Skyweaver, Aethereal Councilors, Ministers, Deputy Ministers, and any Starborn appointed to an Equivalent Role for the preceding two positions.
 2. The following definition shall be added below the definition of Executive Government.

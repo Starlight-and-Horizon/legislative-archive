@@ -20,14 +20,14 @@ status: repealed
     | Voting thread | [:lucide-external-link: Link](https://discord.com/channels/1299450621044330616/1356350469311692892) |
     | Status | :lucide-badge-x: Repealed |
 
-## Preamble
+## :halls-star: Preamble
 Creates a World Assembly policy for Starlight and Horizon, which dictates how the regions will vote in specific matters and situations.
 
-## Section I - Telegram Campaign Restrictions
+## :halls-star: Section I - Telegram Campaign Restrictions
 1. Starlight and Horizon will not accept any campaign telegrams to their residents (excluding the Delegate) unless they are specifically authorised by the Minister of World Assembly Affairs, subject to approval from the Triune Circle.
 2. The Delegate may be instructed by the Ministry of World Assembly Affairs to vote in the opposite direction of any telegram campaign sent to its residents (excluding the Delegate), whether For or Against the current at-vote, in retaliation.
 
-## Section II - Obligatory Against Votes
+## :halls-star: Section II - Obligatory Against Votes
 1. Starlight and Horizon will vote Against all proposals whose author or co-authors:
     1. Are associated with bigotry,
     2. Are associated with fascism,

@@ -15,7 +15,7 @@ tags:
     | Award proclamation | [:lucide-external-link: Link](https://discord.com/channels/1299450621044330616/1299475709852516352/1402512587928895488) |
     | Awarded under | [:lucide-link: The Honorary Titles Act](../statutory/honorary.md) and the [:lucide-link: Orders of Merit Act](../statutory/amendment/merit.md) |
 
-## Triune Circle Announcement[^1]
+## :halls-star: Triune Circle Announcement[^1]
 We have agreed unanimously, with the full support of the Cabinet and the Flamewarden, to recognize [Irene][^2], or Irenai, for her immense contributions to the foundation and continued growth of Starlight!
 
 From the earliest days of our region, Irenai has been a steady and experienced beacon of guidance. When Lysaris, one of our earliest members and the first Luminarch, departed suddenly, it was Irenai who was thrust into the role of Luminarch, a role which at the time she accepted without hesitation. She not only maintained the momentum of Starlight as a new region but brought all sorts of new ideas and helped steer us in entirely new ways. In other words, her influence was felt immediately, as she authored outright or contributed heavily to the formation of many key policies, built upon our established government and legislative frameworks, and brought long term vision and experience to the table that continues to carry us forward to this day.

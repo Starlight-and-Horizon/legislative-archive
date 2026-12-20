@@ -15,7 +15,7 @@ tags:
     | Award proclamation | [:lucide-external-link: Link](https://discord.com/channels/1299450621044330616/1299475709852516352/1397348882488492124) |
     | Awarded under | [:lucide-link: The Honorary Titles Act](../statutory/honorary.md) and the [:lucide-link: Orders of Merit Act](../statutory/amendment/merit.md) |
 
-## Triune Circle Announcement[^1]
+## :halls-star: Triune Circle Announcement[^1]
 Now this announcement will come as no surprise to anyone who's been paying attention. We’ve agreed to recognize [Missouria][^2] for his unmatched updating prowess and the pivotal role he’s played in building the Galactic Armada of Starlight since our inception.
 
 Moth currently serves as our [Fleetmaster][^3], a position he’s held since the Armada’s very beginning, and for good reason. He’s been Starlight’s most active updater for months on end, a constant and dependable presence across all updates, across every type and, at every scale. A beacon of light guiding the rest of the Armada, a mentor to many within our forces, and the kind of person you can always count on. We quite literally would not be where we are today without him.

@@ -15,7 +15,7 @@ tags:
     | Award proclamation | [:lucide-external-link: Link](https://discord.com/channels/1299450621044330616/1299475709852516352/1396626697389871214) |
     | Awarded under | [:lucide-link: The Honorary Titles Act](../statutory/honorary.md) and the [:lucide-link: Orders of Merit Act](../statutory/amendment/merit.md) |
 
-## Triune Circle Announcement[^1]
+## :halls-star: Triune Circle Announcement[^1]
 We have unanimously agreed to recognize [Eltran][^2] or Eltran Space Force, for his numerous contributions to the Galactic Armada of Starlight, and for his unwavering dedication to the cause of defending under our banner!
 
 Eltran currently serves as a Nova Marshal, and from the moment he joined the Armada, he’s been instrumental in shaping it into what it is today. Bringing with him years of defending experience, Eltran played a key role in getting the Armada off the ground. His guidance laid the foundation for those who followed, including personally teaching both Moth and me on skills, serving as a walking knowledge base for the entire Armada, and constantly encouraging more Starborn to get involved within the Armada. 

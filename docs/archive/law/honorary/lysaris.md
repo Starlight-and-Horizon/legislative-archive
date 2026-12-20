@@ -16,7 +16,7 @@ tags:
     | Voting thread | [:lucide-external-link: Link](https://discord.com/channels/1299450621044330616/1341975725825069068) |
     | Awarded under | [:lucide-link: The Honorary Titles Act](../statutory/honorary.md) |
 
-## Nomination[^1]
+## :halls-star: Nomination[^1]
 Following the passing of the Honorary Titles Act, I would like to nominate the first person ever for honorary titles: Lysaris. 
 
 I want *[to]* nominate her for Luminarch Emeritia *[sic]* and Honorary Founder Section Subsections 2 and 3.

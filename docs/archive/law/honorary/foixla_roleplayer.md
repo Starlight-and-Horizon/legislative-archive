@@ -16,7 +16,7 @@ tags:
     | Voting thread | [:lucide-external-link: Link](https://discord.com/channels/1299450621044330616/1459761524967997460) |
     | Awarded under | [:lucide-link: The Honorary Titles Act](../statutory/honorary.md) |
 
-## Preamble
+## :halls-star: Preamble
 Recognizing, Evelyn’s numerous contributions to Starlight’s Celestara future tech nation roleplay.
 
 Applauding, Evelyn’s unwavering commitment to Starlight’s worldbuilding, demonstrated through their leadership in Worldbuilding Wednesdays, ongoing galaxy map updates, and consistent efforts to keep our roleplay universe welcoming, and alive for all Starborn, old and new alike.
@@ -25,11 +25,11 @@ Concluding, that the time has long since come for this honor to be bestowed by t
 
 The Halls of Solaris hereby nominate Evelyn, more formally known as Foixla, for Roleplayer Extraordinaire, in accordance with The Honorary Titles Act of the Luminous Triarchy of Starlight.
 
-## Article I - Nominee Information
+## :halls-star: Article I - Nominee Information
 - **Nominee**: [Foixla](https://nationstates.net/nation=foixla)
 - **Honorary Title**: Roleplayer Extraordinaire
 
-## Article II – Justification for Nomination
+## :halls-star: Article II – Justification for Nomination
 Evelyn has always been a thoughtful and extraordinary writer, so we think that it is only right that we pay homage to her realized talents in extended written form, borrowing from the precedent set by [Hjem System For Roleplayer Extraordinaire](./hjem_roleplayer.md). Her attentiveness, consistency, and competency shine as an example for all Starborn to aspire to, and we believe that the fruits of her labor should be evident not just in the rich lore found in Celestara and Dawnbreak, but also in the history of the stars.
 
 Evelyn joined Starlight on June 22nd 2025. Since attaining Starborn status, she has created a rich portfolio in roleplay, culture, and community development, all of which she has undertaken in the most critical and impactful ways.

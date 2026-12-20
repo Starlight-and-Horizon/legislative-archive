@@ -21,12 +21,12 @@ status: repealed
     | Decree proclamation | [:lucide-external-link: Link](https://discord.com/channels/1299450621044330616/1354553702861508722/1429562108944580760) |
     | Status | :lucide-badge-x: Repealed |
 
-## Article I – Terms and Definitions
+## :halls-star: Article I – Terms and Definitions
 1. Horizon shall be recognized as a territory of the Luminous Triarchy of Starlight in accordance with the constitiutional provision in Article I on the definition of territories.
 2. All resident nations of Horizon shall be designated as Stargazers, consistent with the resident designation of all territories within the Triarchy.
 3. All resident nations of Horizon shall be afforded the same opportunities and subject to the same limitations as those of Starlight to attain Starborn status or citizenship within the Luminous Triarchy.
 4. Horizon shall hold equal legal status, standing, and authority to the Starlight territory within the Luminous Triarchy.
 
-## Article II – Enactment
+## :halls-star: Article II – Enactment
 1. This Decree shall enter into full force and effect immediately upon its passage by the Triune Circle.
 2. Henceforth, Horizon shall be recognized as an equal and integral part of the Luminous Triarchy of Starlight.

@@ -17,12 +17,12 @@ search:
     | Date passed | 19th December 2026 |
     | Status | :lucide-badge-x: Joke |
 
-## Preamble
+## :halls-star: Preamble
 Recognising the proliferation of brainrot in modern culture,
 
 Finding that the Halls of Solaris are no place for modern culture,
 
 Enacts the following.
 
-## Article I – Prohibition of Brainrot
+## :halls-star: Article I – Prohibition of Brainrot
 1. Any Starborn utilising terms deemed as "brainrot" by the Flamewarden shall have their citizenship immediately revoked.

@@ -16,7 +16,7 @@ tags:
     | Voting thread | [:lucide-external-link: Link](https://discord.com/channels/1299450621044330616/1311391174397001749/1311391174397001749) |
     | Status | :lucide-badge-check: In Effect |
 
-## Article I - Nominations
+## :halls-star: Article I - Nominations
 1. The system of nominations outlined within this article shall be used for all elected positions in the Executive Government of Starlight and Horizon. Specific provisions for special elections are outlined in Article IV.
 2. Nominees for office shall be nominated by any other Starborn and seconded by two additional Starborn, neither of which shall be the Nominee.
 3. All Nominees receiving a nomination and two seconds shall be evaluated by the Luminarchs to determine their eligibility and suitability as Candidates. Candidates deemed ineligible or unsuitable by the Luminarchs shall be barred from running for office. Candidates may be deemed unsuitable if they:
@@ -27,7 +27,7 @@ tags:
 5. No Candidate may run for multiple offices in a single term. Any Nominee who receives a nomination for more than one office must choose one office to run for.
 6. Nominations shall open 9 days before the scheduled conclusion of an election, and shall run for a period of 2 days, or until at least one qualified Nominee is standing for election for every office. Elections for an office may be delayed in order to secure a Nominee, as necessary.
 
-## Article II - Campaigning
+## :halls-star: Article II - Campaigning
 1. The system of campaigning outlined within this article shall be used for all elected positions in the Executive Government of Starlight and Horizon. Specific provisions for special elections are outlined in Article IV.
 2. At the closure of Nominations, Campaigning shall open, in which all Candidates shall have 5 days to lawfully campaign for their election. Campaigning shall take place on the Regional Message Board, as well as dedicated campaigning spaces or otherwise permissible spaces on any offsite properties managed by Starlight and Horizon.
 3. All Starborn are encouraged to ask questions of the Candidates and raise ideas for what they would like to see in Starlight and Horizon for the next term.
@@ -35,7 +35,7 @@ tags:
 5. Any violations of Clause 4 will be investigated and reviewed by the Luminarchs and any election officers they have appointed, and may incur punishment in the region including removal from the election at their discretion.
 6. Any Candidate running without a substantive platform may be removed from the election at the Luminarchs' discretion.
 
-## Article III - Voting
+## :halls-star: Article III - Voting
 1. The system of voting outlined within this article shall be used for all elected positions in the Executive Government of Starlight and Horizon. Specific provisions for special elections are outlined in Article IV.
 2. At the closure of Campaigning, Starborn shall have 2 days to vote for eligible Candidates.
 3. If more than two Candidates are running for any single position, the election shall be decided by a ranked-choice vote, proceeding as follows:
@@ -45,7 +45,7 @@ tags:
     4. This cycle shall continue until one Candidate is elected by a majority vote.
 4. In the event of a tie in any given election, a runoff voting period of 2 days between the tied Candidates shall be held.
 
-## Article IV - Special Elections
+## :halls-star: Article IV - Special Elections
 1. Special elections shall be held as dictated by the Constitution.
 2. Special elections for a vacant office shall be scheduled immediately upon the recall or removal of the relevant official.
     1. If the recall or removal of the relevant official occurs within 10 days of the scheduled conclusion of an election, the Triune Circle shall appoint an Acting officeholder for the remainder of the term. Acting officeholders shall be appointed in accordance with the procedures prescribed by the Constitution, where such procedures are provided.

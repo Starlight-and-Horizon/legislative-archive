@@ -17,10 +17,10 @@ tags:
     | Voting thread | [:lucide-external-link: Link](https://discord.com/channels/1299450621044330616/1565218386970017863/1567952949265694831) |
     | Applies to | [:lucide-link: Holiday Creation Act (HoS#20)](../holiday.md) |
 
-## Preamble
+## :halls-star: Preamble
 The Holiday Creation Act created a flexible standard by which the community could create holidays for itself. However, the original law was not perfect, and in the interest of making it easier to propose, create, and remove holidays, the following amendments shall be made to that Act:
 
-## Section I - Amendment Text
+## :halls-star: Section I - Amendment Text
 1. Clause 1 of Article I in the Holiday Creation Act, which currently reads: 
 > "Starborn may submit proposals for new holidays to the Halls of Solaris. These proposals must, at minimum, present a name for the holiday, a brief explanation of its purpose, and if necessary make a recommendation for the date(s) it is celebrated."
 shall be replaced with the following:
@@ -34,7 +34,7 @@ shall be replaced with the following:
 >    1. All new holidays must be proposed as amendments to this Article, and shall be recorded within this Article upon passage.
 >    2. The following are the standing holidays of Starlight and Horizon:[^1]
 
-## Section II - Implementation Clause
+## :halls-star: Section II - Implementation Clause
 1. This Amendment shall take effect immediately after passage.
 2. The Flamewarden or designee shall update all relevant law references accordingly.
 

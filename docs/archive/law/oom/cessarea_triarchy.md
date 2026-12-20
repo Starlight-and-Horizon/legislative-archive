@@ -15,7 +15,7 @@ tags:
     | Award proclamation | [:lucide-external-link: Link](https://discord.com/channels/1299450621044330616/1299475709852516352/1485327197563781211) |
     | Awarded under | [:lucide-link: The Honorary Titles Act](../statutory/honorary.md) and the [:lucide-link: Orders of Merit Act](../statutory/amendment/merit.md) |
 
-## Triune Circle Announcement[^1]
+## :halls-star: Triune Circle Announcement[^1]
 Hi friends! We have unanimously agreed to recognize [Cessarea][^2] for her instrumental contributions in establishing our region’s presence in the World Assembly, as well as her exemplary leadership as Aetherion, Flamewarden, and in the Ministries of World Assembly Affairs and Communications.
 
 Cessarea arrived in the region on 22 January 2025 as somebody who wanted to retire to exclusively roleplaying. However, plans quickly changed as the stars aligned for her to become Minister of World Assembly Affairs 3 days later. Under her tenure, she built up the Ministry into one of the most active in government and successfully established a still-thriving culture of contributing to the World Assembly.

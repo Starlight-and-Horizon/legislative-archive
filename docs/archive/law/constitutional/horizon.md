@@ -16,10 +16,10 @@ tags:
     | Voting thread | [:lucide-external-link: Link](https://discord.com/channels/1299450621044330616/1483885757239394456) |
     | Applies to | [:lucide-link: Constitution](./constitution.md) |
 
-## Preamble
+## :halls-star: Preamble
 We recognize the Constitution of Starlight and Horizon as the supreme law of these regions, and in the effort of keeping it polished and maintained, we issue this amendment to make general adjustments to the language of the Constitution, regarding Horizon and the position of top command in our army.
 
-## Article I - Amendment Text
+## :halls-star: Article I - Amendment Text
 1. Replaces the following from Article II.1.1: "The Stargazers and Starborns of Starlight are entitled to the following rights and freedoms, which may be reasonably restricted when their exercise poses a clear and substantial threat to the community or governance of Starlight.", with the following:
 > "The Stargazers and Starborns of Starlight and Horizon are entitled to the following rights and freedoms, which may be reasonably restricted when their exercise poses a clear and substantial threat to the community or governance of Starlight and Horizon."
 2. Replaces the following from Article III.1.1a: "Join the World Assembly and endorse Starlight’s duly chosen World Assembly Delegate.", with the following:
@@ -69,7 +69,7 @@ We recognize the Constitution of Starlight and Horizon as the supreme law of the
 > "The Galactic Armada of Starlight shall maintain a defender alignment which its members are expected to adhere to when engaging in military operations."
 25. All numbering and references shall be updated accordingly in the Constitution upon enactment.
 
-## Article II - Implementation Clause
+## :halls-star: Article II - Implementation Clause
 1. This Constitutional Amendment shall take effect after approval by the Halls of Solaris and the Triune Circle, unless the Triune Circle exercises veto power within 72 hours.
 2. If vetoed, the amendment may only be enacted by a 75% override vote with a signed petition by five (5) Starborn.
 3. Clarifies that the changes within this amendment need not be applied across all existing legislation, as all prior legislation continues to comply with the Constitution, and the Stars on the Horizon Decree clarifies the legal status of Horizon for all prior legislation.

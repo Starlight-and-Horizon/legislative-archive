@@ -17,7 +17,7 @@ tags:
     | Voting thread | [:lucide-external-link: Link](https://discord.com/channels/1299450621044330616/1462196349368926383) |
     | Applies to | [:lucide-link: The Deputy Ministerial Act](./deputy.md) |
 
-## Preamble
+## :halls-star: Preamble
 Appreciating the efforts undertaken to clarify our early government structure through the authoring of The Deputy Ministerial Act,
 
 However, believing The Deputy Ministerial Act is flawed and limits the executive's flexibility in organizing government, evidenced by the following:
@@ -28,5 +28,5 @@ However, believing The Deputy Ministerial Act is flawed and limits the executive
 
 Believing that a replacement should allow for flexible organizing of government, including allowing for more than one Deputy Minister per Minister if it's beneficial,
 
-## Section I – Implementation
+## :halls-star: Section I – Implementation
 1. The Deputy Ministerial Act is hereby repealed from the Halls of Solaris, effective immediately.

@@ -15,7 +15,7 @@ tags:
     | Award proclamation | [:lucide-external-link: Link](https://discord.com/channels/1299450621044330616/1299475709852516352/1525915153647014000) |
     | Awarded under | [:lucide-link: The Honorary Titles Act](../statutory/honorary.md) and the [:lucide-link: Orders of Merit Act](../statutory/amendment/merit.md) |
 
-## Triune Circle Announcement[^1]
+## :halls-star: Triune Circle Announcement[^1]
 
 Hi! We’ve unanimously agreed to recognize three-time Flamewarden [Kaidan][^2] for his incredibly extensive record of service to the Triarchy. As somebody who’s been here since our early days in 2024, Kaidan’s served excellently in all positions he’s held, including in his current tenure as an Aethereal Councilor and Celestial Sentinel.
 

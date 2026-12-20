@@ -16,10 +16,10 @@ tags:
     | Voting thread | [:lucide-external-link: Link](https://discord.com/channels/1299450621044330616/1439621620540117123/1448551523989848166) |
     | Status | :lucide-badge-check: In Effect |
 
-## Preamble
+## :halls-star: Preamble
 Establishes the Penal Code of Starlight and Horizon, describing the conducts recognised as crimes in the region, the appropriate actions the government may take in response, and due process.
 
-## Article I – General Principles of Penal Law
+## :halls-star: Article I – General Principles of Penal Law
 1. Starlight and Horizon Penal Law serves to protect the region and its members from threats to its security, stability, or well-being, when other measures fail or are not applicable.
 2. All Stargazers and Starborn are to be held equally accountable for the crimes described herein, at all times. An exception is made for the following groups, who may only be held criminally accountable under specific provisions mentioned by law:
     1. Luminarchs;
@@ -29,7 +29,7 @@ Establishes the Penal Code of Starlight and Horizon, describing the conducts rec
 4. Starlight and Horizon must take into account the severity of the crime, the history and community standing of the perpetrator, and any mitigating or aggravating circumstances of the crime when deciding the appropriate sanction to apply.
 5. When applying sanctions defined as permanent, Starlight and Horizon must set a minimum serving period which may be used as criteria for actions in further legislation, including Parole.
 
-## Article II - Penal Sanctions
+## :halls-star: Article II - Penal Sanctions
 1. A penal sanction is any action taken by the Executive Government of Starlight and Horizon against any perpetrator of a legally recognised crime or other penal infraction. Sanctions may only be applied after due process, as defined by law, is concluded, and may be reversed as deemed fit by law or the Triune Circle. They may only be applied as described in previously-written law.
 2. Penal sanctions beyond the scope of this act must be specifically defined by the law that seeks to establish and use them, becoming inapplicable otherwise.
 3. Crimes established in any law shall be accompanied by the applicable penal sanctions, from which any number may be chosen during sentencing.
@@ -50,7 +50,7 @@ Establishes the Penal Code of Starlight and Horizon, describing the conducts rec
 8. All temporary sanctions must have their time set prior to application and the sanctioned person must be fully informed of it.
 9. All sanctioned persons shall have unadulterated, lawful redaction notwithstanding, access to the verdicts and sentences regarding their own conducts.
 
-## Article III – Crimes Against the Triune Circle and the Cabinet
+## :halls-star: Article III – Crimes Against the Triune Circle and the Cabinet
 1. **Leaking**: Deliver to the general public any media or information deemed to be under Operational Security, as defined by the Executive Government of Starlight and Horizon, and the Law, in a way that endangers regional security, institutional stability, or the reputation of Starlight. The leaking of High Opsec information will be punished as Espionage.
     1. Voting, electoral and/or governmental restraint.
     2. Citizenship suspension.
@@ -103,7 +103,7 @@ Establishes the Penal Code of Starlight and Horizon, describing the conducts rec
     4. Removal for up to 2 years.
     5. Banishment.
 
-## Article IV – Crimes Against Order and Justice
+## :halls-star: Article IV – Crimes Against Order and Justice
 1. **Attempt to subvert a judicial decision**.
     1. Voting, electoral, and/or governmental restraint.
     2. Citizenship suspension.
@@ -122,7 +122,7 @@ Establishes the Penal Code of Starlight and Horizon, describing the conducts rec
     2. Governmental restraint.
     3. Citizenship suspension.
 
-## Article V – Crimes Against Individuals
+## :halls-star: Article V – Crimes Against Individuals
 1. **Slander**: Publicly, unduly accuse someone of a crime without evidence. Individuals exercising any governmental duty cannot be victims of slander, if it is related to their duty.
     1. Restraint.
     2. Retraction.
@@ -132,13 +132,13 @@ Establishes the Penal Code of Starlight and Horizon, describing the conducts rec
     2. Retraction.
     3. Rebuke.
 
-## Article VI – Special Cases & Addenda
+## :halls-star: Article VI – Special Cases & Addenda
 1. Conspiring to help the execution of any crime is punishable under same terms as the crime in question. It is up to the judging body to determine a lower sentence according to participation and other mitigating or aggravating circumstances.
 2. Operational Security and High Operational Security cannot be alleged for the purposes of a crime if it was not previously established by law or by the government.
 3. Luminarchs are subject to all crimes of Articles III except for Public Reprehensibility and Leaking, IV, and V, as they pertain to Starlight and Horizon. Luminarchs are exempt from any sanction that would remove their citizenship. Inability to execute a sanction upon a Luminarch due to mechanical constraints will imply the extinction of the sanction.
 4. Diplomats are subject to all crimes of Articles III except for Public Reprehensibility, IV, and V, as they pertain to Starlight and Horizon. If they are the target of a trial, the judging body will contact the government from which the diplomat originates and ask it for an official position on the matter. Foreigners will not be judged for the crimes in Article V committed outside of Starlight and Horizon.
 5. Foreigners are subject to all crimes of Articles III except for Public Reprehensibility, IV, and V, as they pertain to Starlight and Horizon. Foreigners may suffer Removal for any crime they are found to be guilty of. Foreigners will not be judged for the crimes in Article V committed outside of Starlight and Horizon.
 
-## Article VII - Implementation
+## :halls-star: Article VII - Implementation
 1. This act shall take immediate effect after passing.
 2. The government is urged to mark any channels currently operating under OpSec and High OpSec standards accordingly.

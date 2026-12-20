@@ -27,10 +27,10 @@ tags:
         | Voting thread | [:lucide-external-link: Link](https://discord.com/channels/1299450621044330616/1548774177337516073) |
         | Status | :lucide-badge-check: In Effect |
 
-## Preamble
+## :halls-star: Preamble
 The Halls of Solaris have expanded greatly since their conception, with legislation repeatedly granting it more powers and available subtypes of legislation. As these responsibilities grow, it is important that the Halls of Solaris maintain procedures that continually ensure consistency and constitutional compliance.
 
-## Article I - Halls Proposals
+## :halls-star: Article I - Halls Proposals
 1. All matters that fall under the legislative powers of the Halls of Solaris shall be "proposals", which shall be categorised into "types".
 2. Types of proposals shall:
     1. Be named and defined by regional law, and
@@ -41,7 +41,7 @@ The Halls of Solaris have expanded greatly since their conception, with legislat
     2. Omnibus proposals must meet the standard and specific requirements of all of their proposal types. If any requirements conflict, the Flamewarden may choose to waive a conflicting requirement at their discretion.
     3. The Flamewarden shall ensure that proposals have the most appropriate type(s) upon presentation.
 
-## Article II - Standard Requirements
+## :halls-star: Article II - Standard Requirements
 1. All business in the Halls of Solaris must take place in a dedicated space designated by the Flamewarden and accessible to all Starborn.
 2. Proposals shall be presented to the Halls of Solaris under the following standard requirements:
     1. All Starborn may present proposals to the Halls of Solaris.
@@ -81,7 +81,7 @@ The Halls of Solaris have expanded greatly since their conception, with legislat
     2. All amendments should contain copies of all amended sections of targeted proposals.
 8. The Flamewarden may temporarily block any Starborn from participating in any debate(s), or temporarily block any debate from continuing, if they determine either to be in breach of debate rules, as laid down by regional law and policy.
 
-## Article III - Legislative Proposals
+## :halls-star: Article III - Legislative Proposals
 1. "Legislative proposals" shall be defined as a type of proposal that affects regional law, with the following additional requirements:
     1. Legislative proposals must contain:
         1. A title,
@@ -93,7 +93,7 @@ The Halls of Solaris have expanded greatly since their conception, with legislat
     4. Legislative proposals that amend this bill may be blocked from proceeding to debate by the Flamewarden if they are deemed to be detrimental to their desired operation of the Halls.
         1. The Triune Circle may override this block and allow a bill to proceed to debate.
 
-## Article IV - Constitutional Amendments
+## :halls-star: Article IV - Constitutional Amendments
 1. "Constitutional amendments" shall be defined as a type of proposal that amends the Constitution, with the following additional requirements:
     1. Constitutional amendments must contain:
         1. A title,
@@ -114,20 +114,20 @@ The Halls of Solaris have expanded greatly since their conception, with legislat
         2. Successful override petitions cause the targeted constitutional amendment to immediately take effect.
         3. Only one override petition may target any one constitutional amendment.
 
-## Article V - Treaties
+## :halls-star: Article V - Treaties
 1. "Treaties" shall be defined as a type of proposal that serves as a formal agreement between Starlight and Horizon and another region or entity, subject to the following additional requirements:
     1. Starborn may not present treaties to the Halls of Solaris unless authorised to do so by the Triune Circle. The Triune Circle or Flamewarden may present treaties to the Halls of Solaris.
     2. The Triune Circle or Flamewarden may motion to put a treaty to vote.
     3. Treaties must have at least three-fifths of total votes, excluding “Abstain” votes, be “Aye” in order to succeed.
 
-## Article VI - Minor Amendments
+## :halls-star: Article VI - Minor Amendments
 1. "Minor amendments" shall be defined as a type of proposal that makes minor grammatical or formatting corrections to existing proposals, subject to the following additional requirements:
     1. Only the Flamewarden may present minor amendments to the Halls of Solaris.
     2. Minor amendments may amend any proposal type.
     3. Minor amendments may not alter the meaning or intent of a proposal.
     4. Minor amendments do not require voting and succeed on the completion of the debate period, unless three or more unique Starborn motion the amendments to a full vote, in which case the proposal must follow the specific requirements of legislative proposals.
 
-## Article VII - Oversight and Governance
+## :halls-star: Article VII - Oversight and Governance
 1. Within the Halls of Solaris, the Flamewarden shall:
     1. moderate debates,
     2. schedule and count votes,

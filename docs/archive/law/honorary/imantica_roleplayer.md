@@ -16,7 +16,7 @@ tags:
     | Voting thread | [:lucide-external-link: Link](https://discord.com/channels/1299450621044330616/1525991205886889994) |
     | Awarded under | [:lucide-link: The Honorary Titles Act](../statutory/honorary.md) |
 
-## Preamble
+## :halls-star: Preamble
 Noting, Aoife's unwavering presence and lasting commitment to Starlight and Horizon's Dawnbreak fantasy-tech roleplay.
 
 Celebrating, Aoife's exceptional worldbuilding and storytelling across Dawnbreak, authoring more roleplay posts than any other roleplayer in Dawnbreak's history, and her tireless commitment to welcoming, mentoring, and guiding newcomers throughout nearly her entire time in the roleplay, both before and during her time serving as a Dawnbreak Roleplay Moderator.
@@ -25,11 +25,11 @@ Recognizing, that Aoife's creativity, dedication, and contributions have helped 
 
 The Halls of Solaris hereby nominate Aoife, more formally known as Imantica, for the title of Roleplayer Extraordinaire, in accordance with the Honorary Titles Act of the Luminous Triarchy of Starlight.
 
-## Article I - Nominee Information
+## :halls-star: Article I - Nominee Information
 - **Nominee**: [Imantica](https://nationstates.net/nation=imantica)
 - **Honorary Title**: Roleplayer Extraordinaire
 
-## Article II - Justification for Nomination
+## :halls-star: Article II - Justification for Nomination
 Hi hi Starborn and Stargazers alike, and I am once again back with another long overdue roleplay award recognition. Today we recognize Horizon's most prolific roleplayer, Imantica, better known to all of us as Aoife!
 
 Since first joining Horizon around six months ago, Aoife has become one of the defining authors of our Dawnbreak roleplay. During that relatively short period of time, she crafted well over 120 [individual](https://www.nationstates.net/page=rmb/postid=62064388) [roleplay](https://www.nationstates.net/page=rmb/postid=61675081) [posts](https://www.nationstates.net/page=rmb/postid=61406601) and responses, accounting for more than one quarter of every roleplay post written across the entire setting – a remarkable feat considering Dawnbreak’s only existed for around six months. Those numbers alone would already place her as one of, if not the most active writers our community has ever seen. However, the raw numbers only tell part of the story. Behind every single one of those posts is an incredible amount of creativity, thoughtful worldbuilding, and genuine enthusiasm for collaborative storytelling that has helped shape Dawnbreak into the thriving fantasy roleplay it is today. Aoife has never been one for the one line reply to say the least.

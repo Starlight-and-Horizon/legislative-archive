@@ -16,7 +16,7 @@ tags:
     | Voting thread | [:lucide-external-link: Link](https://discordapp.com/channels/1299450621044330616/1522758154671231007) |
     | Applies to | [:lucide-link: Constitution](./constitution.md) |
 
-## Preamble
+## :halls-star: Preamble
 Applauding the efforts of the many contributors to the Constitution of Starlight and Horizon,
 
 Yet noticing various inconsistencies and flaws regarding the structure and language of the existing clauses,
@@ -25,22 +25,22 @@ Seeking to provide greater clarity to the provisions made by the Constitution by
 
 Enacts the following amendments to the Constitution.
 
-## Section I - Amendments to Naming
+## :halls-star: Section I - Amendments to Naming
 1. The Constitution, which is currently named “Constitution of Starlight”, shall have its name be replaced with the following:
 > Constitution of Starlight and Horizon
 
-## Section II - Amendments to Preamble
+## :halls-star: Section II - Amendments to Preamble
 1. The Preamble, which currently reads “Under the endless sky, where stars shine as both guides and witnesses, the Starborn of Starlight come together to define our future. In this moment, we bind ourselves to one another, united by the light of our shared home and the promise of what we can become. Through this Constitution, we commit to governing with fairness, respect, and the people's will, ensuring Starlight remains a place where all are heard and our community growth will never falter. As we look to the stars above, let this document be our steady course that reflects our collective spirit and the strength we find in each other.”, shall be replaced with the following:
 > Under the endless sky, where stars shine as both guides and witnesses, the Starborn of Starlight and Horizon come together to define our future. In this moment, we bind ourselves to one another, united by the light of our shared home and the promise of what we can become. Through this Constitution, we commit to governing with fairness, respect, and the people's will, ensuring Starlight and Horizon remain places where all are heard and our community growth will never falter. As we look to the stars above, let this document be our steady course that reflects our collective spirit and the strength we find in each other.
 
-## Section III - Amendments to Article I
+## :halls-star: Section III - Amendments to Article I
 1. Clause I.1.2, which currently reads “A Starborn is defined as any formally recognized citizen of Starlight.”, shall be replaced with the following:
 > A Starborn is defined as any formally recognized citizen of Starlight or Horizon.
 2. Clause I.1.3, which currently reads “A territory of Starlight is defined as any regional or non-regional organisation under Starlight's jurisdiction, declared as such by any lawful act of its government or legislature.”, shall be removed.
 3. The following new clause shall be inserted as Clause I.1.3:
 > The Luminous Triarchy of Starlight is defined as the legitimate government of the regions of Starlight and Horizon, encompassing all executive and legislative functions of governance.
 
-## Section IV - Amendments to Article II
+## :halls-star: Section IV - Amendments to Article II
 1. Section II.2, which is currently named “Fundamental Freedoms in Starlight”, shall have its name be replaced with the following:
 > Fundamental Freedoms
 2. Clause II.1.1, which currently reads “The Stargazers and Starborns of Starlight and Horizon are entitled to the following rights and freedoms, which may be reasonably restricted when their exercise poses a clear and substantial threat to the community or governance of Starlight and Horizon.”, shall be replaced with the following:
@@ -60,7 +60,7 @@ Enacts the following amendments to the Constitution.
 > Every Stargazer shall be viewed equally under the law and receive equal protection from the law, without discrimination.
 11. Clause II.1.1e shall be renumbered to Clause II.1.1c.
 
-## Section V - Amendments to Article III
+## :halls-star: Section V - Amendments to Article III
 1. Article III shall be renumbered to Article IV.
 2. Section III.1, which is currently named “Composition and Authorities of the Triune Circle”, shall have its name be replaced with the following:
 > Composition and Authority of the Triune Circle
@@ -74,7 +74,7 @@ Enacts the following amendments to the Constitution.
 7. Clause III.1.3, which currently reads “The Triune Circle may revoke Starborn status if an individual fails to meet the established commitments or engages in conduct detrimental to the region.”, shall be replaced with the following:
 > The Triune Circle reserves the right to revoke Starborn status if an individual fails to meet the relevant criteria (established in Clause 1 of this Section) or engages in conduct detrimental to the region.
 
-## Section VI - Amendments to Article IV
+## :halls-star: Section VI - Amendments to Article IV
 1. Article IV shall be renumbered to Article III.
 2. Clause IV.1.2, which currently reads “The Triune Circle shall consist of two permanent members, known as the Luminous Triarchs or Luminarchs, and one elected member, referred to as the Aetherion.”, shall be replaced with the following:
 > The Triune Circle shall consist of two permanent members, referred to as the Luminous Triarchs or Luminarchs, and one elected member, referred to as the Aetherion.
@@ -98,7 +98,7 @@ Enacts the following amendments to the Constitution.
 > The Luminarchs may remove the Aetherion from office in extraordinary circumstances where their actions or conduct pose a direct threat to Starlight and Horizon's security or stability, and may call and hold a special election at their discretion.
 14. Clause IV.2.6 shall be renumbered to Clause IV.2.7.
 
-## Section VII - Amendments to Article V
+## :halls-star: Section VII - Amendments to Article V
 1. Clause V.1.1, which currently reads “The Executive Branch of Starlight and Horizon shall be composed of the Triune Circle and any Starborn appointed by the Triune Circle to assist in the governance and administration of Starlight and Horizon.”, shall be replaced with the following:
 > The Executive Government of Starlight and Horizon shall be composed of the Triune Circle and any Starborn appointed by the Triune Circle to assist.
 2. Clause V.1.2, which currently reads “The Triune Circle reserves the right to appoint and dismiss Starborn as needed to ensure the efficient and effective running of Starlight and Horizon. Appointees may be assigned specific responsibilities and roles to support governance and community needs.”, shall be removed.
@@ -112,7 +112,7 @@ Enacts the following amendments to the Constitution.
 > In times of emergency, the Triune Circle may exercise any special powers necessary to protect Starlight and Horizon. These powers shall be limited in scope and duration, and the Triune Circle shall remain accountable for actions taken under these powers.
 9. Clause V.1.7 shall be renumbered to Clause V.1.4.
 
-## Section VIII - Amendments to Article VI
+## :halls-star: Section VIII - Amendments to Article VI
 1. Clause VI.1.1, which currently reads “There shall be a regional assembly composed of all Starborn, known as the Halls of Solaris.”, shall be replaced with the following:
 > There shall be a regional assembly composed of all Starborn, known as the Halls of Solaris, in which every Starborn has the right to participate.
 2. Clause VI.1.2, which currently reads “All Starborn are entitled to participate in the Halls of Solaris, thereby ensuring representation and inclusivity in regional decision-making.”, shall be removed.
@@ -148,7 +148,7 @@ Enacts the following amendments to the Constitution.
 23. Clause VI.3.4, which currently reads “A judicial review may also be called upon the petition of a meaningful collective of Starborn, defined as no fewer than three Starborn acting collectively.”, shall be replaced with the following:
 > A judicial review may also be called upon the petition of three or more Starborn acting collectively.
 
-## Section IX - Amendments to Article VII
+## :halls-star: Section IX - Amendments to Article VII
 1. Clause VII.1.1, which currently reads “Starlight and Horizon shall maintain a military force known as the Galactic Armada of Starlight.”, shall be replaced with the following:
 > Starlight and Horizon shall maintain a military force known as the Galactic Armada of Starlight, hereinafter referred to as the Galactic Armada.
 2. Clause VII.1.3, which currently reads “The Triune Circle reserves the right to appoint a commander of the Galactic Armada.”, shall be replaced with the following:
@@ -160,11 +160,11 @@ Enacts the following amendments to the Constitution.
 5. Clause VII.2.3, which currently reads “The Triune Circle reserves the right to recognize and reward significant military contributions to the region, providing honors and titles for exceptional service.”, shall be replaced with the following:
 > The Triune Circle may recognize and reward significant military contributions to the region, providing honors and titles for exceptional service.
 
-## Section X - Amendments to Article VIII
+## :halls-star: Section X - Amendments to Article VIII
 1. Clause VIII.1.2, which currently reads “The Triune Circle reserves the right to either accept the amendment for voting or reject it if found unsuitable.”, shall be replaced with the following:
 > The Triune Circle may either accept the amendment for voting or reject it if found unsuitable.
 
-## Section XI - Implementation Clause
+## :halls-star: Section XI - Implementation Clause
 1. This Constitutional Amendment shall take effect after approval by the Halls of Solaris and the Triune Circle, unless the Triune Circle exercises veto power within 72 hours.
 2. If vetoed, the amendment may only be enacted by a 75% override vote with a signed petition by five (5) Starborn.
 3. The Office of the Flamewarden shall take all reasonable steps to assist the Triune Circle with the updating of the Constitution to bring it into line with the changes enacted by this amendment.

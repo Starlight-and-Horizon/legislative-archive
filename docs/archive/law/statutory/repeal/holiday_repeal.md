@@ -17,7 +17,7 @@ tags:
     | Voting thread | [:lucide-external-link: Link](https://discord.com/channels/1299450621044330616/1490013470564028447) |
     | Applies to | [:lucide-link: Regional Holidays Act](./holiday.md) |
 
-## Preamble
+## :halls-star: Preamble
 Appreciative of the purpose of the Regional Holidays Act in allowing for a means of recognizing and celebrating significant dates in community history,
 
 However, noting the Regional Holidays Act’s complete lack of use since being passed in January 2025,
@@ -31,5 +31,5 @@ Further pointing to the following flaws of the Regional Holidays Act:
 
 Favoring a flexible approach that allows for the government to celebrate important regional occasions without following a strict procedure requiring the approval of a Ministry that may not always exist,
 
-## Section I - Implementation
+## :halls-star: Section I - Implementation
 1. The Regional Holidays Act is hereby repealed from the Halls of Solaris, effective immediately.

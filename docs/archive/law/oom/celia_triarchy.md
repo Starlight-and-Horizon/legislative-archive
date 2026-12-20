@@ -15,7 +15,7 @@ tags:
     | Award proclamation | [:lucide-external-link: Link](https://discord.com/channels/1299450621044330616/1299475709852516352/1564837975261577227) |
     | Awarded under | [:lucide-link: The Honorary Titles Act](../statutory/honorary.md) and the [:lucide-link: Orders of Merit Act](../statutory/amendment/merit.md) |
 
-## Triune Circle Announcement[^1]
+## :halls-star: Triune Circle Announcement[^1]
 Hi hi Starborn, Stargazers and Voyagers alike! Today, I, Oseao, on behalf of the Triune Circle of Starlight & Horizon, bring before you an incredibly special and incredibly overdue announcement. Following unanimous consensus, the Triune Circle is proud to recognize **Celia / Alainian Federation** for her immense contributions to our regions and community across regional governance, roleplay, communications and so, so much more!
 
 Celia first joined our community on July 10th, 2025, initially taking an interest in Starlight & Horizon's future-tech roleplay, Celestara, where she would eventually become one of the most influential nations within the setting, alongside quickly ascending to the role of Celestara Roleplay Mod and serving as the setting's Cartographer. It would not take long for her interests to extend into government and legislation in the Halls of Solaris. Celia authored the Starlight Sanctions Act, Starlight & Horizon's standing low on proscriptions to this day, and quickly rose to become a Vice Flamewarden during Kaidan's term, following an impressive electoral performance for a newcomer in that term's respective Flamewarden elections.

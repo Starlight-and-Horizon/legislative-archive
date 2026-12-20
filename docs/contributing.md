@@ -6,17 +6,17 @@ tags:
 # Contributing to the Markdown Archives
 Contributions to the Archives usually consist of maintaining the archived law itself: when the Halls passes new law or amendments, the existing body of law must be amended. 
 
-## Prerequisites
-### Required
+## :halls-star: Prerequisites
+### :halls-star: Required
 - A [:fontawesome-brands-github: GitHub](https://github.com) account
 - Knowledge of [:lucide-external-link: basic Markdown syntax](https://www.markdownguide.org/basic-syntax/)
 - Knowledge of basic Halls procedures
 
-### Recommended
+### :halls-star: Recommended
 - Knowledge of the Git version control system
 - Knowledge of how to use [:lucide-external-link: admonitions](https://zensical.org/docs/authoring/admonitions/#usage), [:lucide-external-link: data tables](https://zensical.org/docs/authoring/data-tables/#usage), and [:lucide-external-link: content tabs](https://zensical.org/docs/authoring/content-tabs/#group-other-content)
 
-### Editing methods
+### :halls-star: Editing methods
 You can make edits using:
 
 - A local IDE or text editor
@@ -28,10 +28,10 @@ You can make edits using:
 !!! warning
     Working with Github.com and the web editor will mean you have *no* preview of the Markdown you are writing! GitHub's Markdown preview is inaccurate and does not correctly reflect how your changes will appear on the real site.
 
-## Preparing to make and save changes
+## :halls-star: Preparing to make and save changes
 Navigate to the Archiver repo, [idinist/archiver](https://github.com/idinist/archiver), and click the **:octicons-repo-forked-24: Fork** button (near the top-right). Click **Create fork** on the new page that comes up.
 
-### Working on the web
+### :halls-star: Working on the web
 If using Github.com, once your fork has been created, you can immediately start making amendments (as described in greater detail later).  Basic guides for the four main actions you can take are given below:
 
 === "Creating new files"
@@ -66,7 +66,7 @@ If using Github.com, once your fork has been created, you can immediately start 
 
 If you already have a fork, make sure to click **:octicons-sync-24: Sync fork** before making any changes.
 
-### Working locally, with an IDE
+### :halls-star: Working locally, with an IDE
 This guide section assumes you have `git`, `npm` and a Python package manager installed.
 
 **Clone your archiver fork**
@@ -110,8 +110,8 @@ You can now start making amendments (as described in greater detail later). Edit
 
 Commit your changes, push them to your remote fork, and open a pull request back to the main repository once you are done.
 
-## Making changes
-### Amending an existing law document
+## :halls-star: Making changes
+### :halls-star: Amending an existing law document
 Amending an existing document is really quite trivial as all of the text is there for you already, so this guide will not go into it further, except for the case of repeals:
 ??? note "How to amend repeals"
     For repeals, one must:
@@ -125,7 +125,7 @@ Amending an existing document is really quite trivial as all of the text is ther
           This bill has been repealed by [Repeal: "{BILL NAME}"](./{REPEAL FILE NAME}.md) and its provisions are no longer in effect.
       ```
 
-### Creating a new law document
+### :halls-star: Creating a new law document
 Creating a new law, on the other hand, is a little more complex.
 
 **Create the Markdown file**
@@ -177,10 +177,10 @@ There are already templates for most existing proposal types. Use the most appro
         | Voting thread | [:lucide-external-link: Link]({VOTING THREAD LINK}) |
         | Status | :lucide-badge-check: In Effect |
     
-    ## Preamble
+    ## :halls-star: Preamble
     {PREAMBLE, with line breaks between each line}
     
-    ## Article I – {ARTICLE TITLE}
+    ## :halls-star: Article I – {ARTICLE TITLE}
     1. {CLAUSE 1}
     2. {CLAUSE 2, etc.}
     ```
@@ -206,10 +206,10 @@ There are already templates for most existing proposal types. Use the most appro
         | Voting thread | [:lucide-external-link: Link]({VOTING THREAD LINK}) |
         | Applies to | [:lucide-link: {AMENDED BILL NAME} (HoS#{ID})](../{FILE NAME OF AMENDED BILL}.md) |
 
-    ## Preamble
+    ## :halls-star: Preamble
     {PREAMBLE, with line breaks between each line}
     
-    ## Article I - {ARTICLE NAME}
+    ## :halls-star: Article I - {ARTICLE NAME}
     1. {CLAUSE 1, shall be replaced with etc.}
     > {NEW CLAUSE, etc.}
     2. {CLAUSE 2}
@@ -236,10 +236,10 @@ There are already templates for most existing proposal types. Use the most appro
         | Voting thread | [:lucide-external-link: Link]({VOTING THREAD LINK}) |
         | Applies to | [:lucide-link: {REPEALED BILL TITLE}](./{REPEALED BILL FILE NAME}.md) |
     
-    ## Preamble
+    ## :halls-star: Preamble
     {PREAMBLE, with line breaks between each line}
     
-    ## Section I – {SECTION TITLE}
+    ## :halls-star: Section I – {SECTION TITLE}
     1. {CLAUSE 1}
     ```
     
@@ -263,10 +263,10 @@ There are already templates for most existing proposal types. Use the most appro
         | Voting thread | [:lucide-external-link: Link]({VOTING THREAD LINK}) |
         | Applies to | [:lucide-link: Constitution](./constitution.md) |
     
-    ## Preamble
+    ## :halls-star: Preamble
     {PREAMBLE, with line breaks between each line}
     
-    ## Article I - {ARTICLE TITLE}
+    ## :halls-star: Article I - {ARTICLE TITLE}
     1. {CLAUSE 1}
     ```
 
@@ -291,7 +291,7 @@ There are already templates for most existing proposal types. Use the most appro
         | Decree proclamation | [:lucide-external-link: Link]({ANNOUNCEMENT MESSAGE LINK}) |
         | Status | :lucide-badge-check: In Effect |
     
-    ## Article I – {ARTICLE TITLE}
+    ## :halls-star: Article I – {ARTICLE TITLE}
     1. {CLAUSE 1}
     ```
 
@@ -315,14 +315,14 @@ There are already templates for most existing proposal types. Use the most appro
         | Voting thread | [:lucide-external-link: Link]({VOTING THREAD LINK}) |
         | Awarded under | [:lucide-link: The Honorary Titles Act](../statutory/honorary.md) |
     
-    ## Preamble
+    ## :halls-star: Preamble
     {PREAMBLE, with line breaks between each line}
     
-    ## Section I – Nominee Information
+    ## :halls-star: Section I – Nominee Information
     **Name of Nominee**: [{NOMINEE NATION NAME}](https://nationstates.net/nation={NOMINEE NATION NAME})
     **Title Proposed**: {TITLE}
     
-    ## Section II – Justification for Nomination
+    ## :halls-star: Section II – Justification for Nomination
     {JUSTIFICATION}
     ```
 
@@ -345,7 +345,7 @@ There are already templates for most existing proposal types. Use the most appro
         | Award proclamation | [:lucide-external-link: Link]({ANNOUNCEMENT MESSAGE LINK}) |
         | Awarded under | [:lucide-link: The Honorary Titles Act](../statutory/honorary.md) and the [:lucide-link: Orders of Merit Act](../statutory/amendment/merit.md) |
     
-    ## Triune Circle Announcement[^1]
+    ## :halls-star: Triune Circle Announcement[^1]
     {ANNOUNCEMENT MESSAGE, with Discord @s of users and channels replaced with Markdown links and footnoted with [^2], for example}
     
     [^1]: The award was announced by {TRIUNE CIRCLE MEMBER}, {LUMINARCH / THEN-AETHERION}.

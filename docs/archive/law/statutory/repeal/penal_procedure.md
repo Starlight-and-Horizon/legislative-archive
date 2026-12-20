@@ -20,10 +20,10 @@ status: repealed
     | Voting thread | [:lucide-external-link: Link](https://discord.com/channels/1299450621044330616/1439622803308417116/1448770979542339705) |
     | Status | :lucide-badge-x: Repealed |
 
-## Preamble
+## :halls-star: Preamble
 Establishes the Penal Code of Starlight, describing the conducts recognised as crimes in the region, the appropriate actions the government may take in response, and due process.
 
-## Article I – Starlight Penal Procedure
+## :halls-star: Article I – Starlight Penal Procedure
 1. The Triune Circle ordinarily receives criminal denouncements from any Starborn or Stargazer and has the authority to initiate a trial, investigate, judge, and hand out sentences. The Legal Committee, as defined in the Judicial Review Act, may extraordinarily receive said complaints, with the same authority, per Article II. When acting in this capacity, the Legal Committee abides by its legally-defined Prerogatives as relevant.
 2. The denouncer must state their reasoning and, if applicable, present evidence before the judging body regarding the alleged crime. The denounced has the right to present counterarguments and evidence supporting their innocence during this preliminary phase, before the judging body finishes their vote to hear, and may exercise it in a period of, at most, 2 days after the denouncement has been made.
 3. Once the denouncement is accepted, the judging body will convene in a public space with the involved parts, beginning the trial phase. All involved parts have the right to emit their statement on the matter, appending evidence as they deem fit.
@@ -40,14 +40,14 @@ Establishes the Penal Code of Starlight, describing the conducts recognised as c
 10. The individual members of the judging body may request extension of the verdict and sentencing times, increasing them in total by, at most, 1 day.
 11. A Penal procedure cannot ordinarily last more than 7 days. A unanimous vote of the judging body may extend this to, at most, 9 days.
 
-## Article II – Appeals & Legal Committee
+## :halls-star: Article II – Appeals & Legal Committee
 1. Any involved party of a Penal procedure may appeal any decision made by the Triune Circle within 3 days of its announcement, initially, to itself, presenting their reasoning. Such appeals may allege illegality, honest mistakes in the process, or unjust and biased behaviour by the members of the Triune Circle.
 2. The Triune Circle may reform their decision to conform with the appeal, partially or fully, or reject it. If the appealing party is still unsatisfied, they may submit their call upon the Legal Committee to convene and hear their appeal, within a period of 3 days after the decision was made.
 3. The Legal Committee has the authority to order the Triune Circle to reform its decision or to itself emit a new decision. No further appeals are admitted after this.
 4. The Legal Committee may receive denouncements directly, abiding by the procedures of Article I, if any of the denounced parties are ministers of the government or members of the Triune Circle.
 5. Ties in any vote taken by the Legal Committee are resolved by an additional vote from the Flamewarden.
 
-## Article III – Application of Sanctions, Clemency, and Parole
+## :halls-star: Article III – Application of Sanctions, Clemency, and Parole
 1. During sentencing, the judging body must take into account the severity of the crime, the history and community standing of the denounced, as well as any mitigating or aggravating circumstances surrounding the facts when deciding on sanctions.
 2. The Triune Circle is directly responsible for carrying out sentences.
 3. The application of any sentence may only happen after all opportunities to appeal have been explored.
@@ -61,5 +61,5 @@ Establishes the Penal Code of Starlight, describing the conducts recognised as c
 11. A sanction with no minimum serving period may only be reversed by a motion in the Halls of Solaris petitioned by at least 10% of Starlight's Starborn, passing with at least 70% approval, excusing the sanction.
 12. Popularly-initiated pardon votes may only happen once for every individual sanction.
 
-## Article IV – Implementation
+## :halls-star: Article IV – Implementation
 1. This act shall take immediate effect after the passage of a subsequent act that defines crimes and sanctions for Starlight.

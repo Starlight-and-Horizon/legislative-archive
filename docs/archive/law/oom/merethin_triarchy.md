@@ -15,7 +15,7 @@ tags:
     | Award proclamation | [:lucide-external-link: Link](https://discord.com/channels/1299450621044330616/1299475709852516352/1485385391694549203) |
     | Awarded under | [:lucide-link: The Honorary Titles Act](../statutory/honorary.md) and the [:lucide-link: Orders of Merit Act](../statutory/amendment/merit.md) |
 
-## Triune Circle Announcement[^1]
+## :halls-star: Triune Circle Announcement[^1]
 Hi again! We’re unanimously recognizing [Merethin][^2] for their extensive and highly impressive contributions as a two-term Aetherion, during which our community extended into the cosmos with the addition of Horizon and the establishment of our present foreign affairs network. 
 
 Merethin first emerged within Starlight’s orbit on 8 June 2025, and quickly became involved in several ministries, such as R&I, Culture, and Foreign Affairs. They were appointed as Deputy Foreign Affairs on 14 July, launching their career in higher government – one that culminated in their election as Aetherion of Starlight on 10 September! They also quickly rose to become a Marshal and a vital part of the Galactic Armada's Officer Corps.
