@@ -10,6 +10,7 @@ tags:
 !!! info inline end "Law Info"
     | Field | Value |
     | :---: | :---: |
+    | ID | HoS#3 |
     | Authors | [Spaceship Earth](https://nationstates.net/nation=spaceship_earth) and [Irenae](https://nationstates.net/nation=irenae) |
     | Date passed | 11th February 2025 |
     | Voting thread | [:lucide-external-link: Link](https://discord.com/channels/1299450621044330616/1338961037919256607) |

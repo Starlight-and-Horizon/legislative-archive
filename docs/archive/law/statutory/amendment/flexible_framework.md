@@ -12,6 +12,7 @@ tags:
 !!! info inline end "Law Info"
     | Field | Value |
     | :---: | :---: |
+    | ID | HoS#27 |
     | Authors | [Idinist](https://nationstates.net/nation=idinist), [Cessarea](https://nationstates.net/nation=cessarea), and [Kaidan](https://nationstates.net/nation=kaidan) |
     | Date passed | 1st Dec 2026 |
     | Voting thread | [:lucide-external-link: Link](https://discord.com/channels/1299450621044330616/1548774177337516073) |

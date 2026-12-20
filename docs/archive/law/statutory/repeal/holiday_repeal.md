@@ -11,6 +11,7 @@ tags:
 !!! info inline end "Repeal Info"
     | Field | Value |
     | :---: | :---: |
+    | ID | HoS#16 |
     | Authors | [Alainian Federation](https://nationstates.net/nation=alainian_federation) and [Imantica](https://nationstates.net/nation=imantica) |
     | Date passed | 6th April 2026 |
     | Voting thread | [:lucide-external-link: Link](https://discord.com/channels/1299450621044330616/1490013470564028447) |

@@ -11,6 +11,7 @@ tags:
 !!! info inline end "Repeal Info"
     | Field | Value |
     | :---: | :---: |
+    | ID | HoS#25 |
     | Authors | [Alainian Federation](https://nationstates.net/nation=alainian_federation) and [Centennium](https://nationstates.net/nation=centennium) |
     | Date passed | 22nd October 2026 |
     | Voting thread | [:lucide-external-link: Link](https://discord.com/channels/1299450621044330616/1560737387154378814) |

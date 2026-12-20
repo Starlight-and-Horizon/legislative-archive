@@ -10,6 +10,7 @@ tags:
 !!! info inline end "Amendment Info"
     | Field | Value |
     | :---: | :---: |
+    | ID | HCA#9 |
     | Authors | [Alainian Federation](https://nationstates.net/nation=alainian_federation) and [Oseao](https://nationstates.net/nation=oseao) |
     | Date passed | 20th August 2026 |
     | Voting thread | [:lucide-external-link: Link](https://discordapp.com/channels/1299450621044330616/1538593611497873498) |

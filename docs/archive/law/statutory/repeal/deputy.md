@@ -13,6 +13,7 @@ tags:
 !!! info inline end "Law Info"
     | Field | Value |
     | :---: | :---: |
+    | ID | HoS#4 |
     | Authors | [Eastern Arba Fir](https://nationstates.net/nation=eastern_arba_fir) and [Missouria](https://nationstates.net/nation=missouria) |
     | Date passed | 12th February 2025 |
     | Voting thread | [:lucide-external-link: Link](https://discord.com/channels/1299450621044330616/1337256761756745825) |

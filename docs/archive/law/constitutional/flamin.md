@@ -10,6 +10,7 @@ tags:
 !!! info inline end "Amendment Info"
     | Field | Value |
     | :---: | :---: |
+    | ID | HCA#5 |
     | Author | [Untecna](https://nationstates.net/nation=untecna) |
     | Date passed | 21th April 2026 |
     | Voting thread | [:lucide-external-link: Link](https://discord.com/channels/1299450621044330616/1488663307605774487) |

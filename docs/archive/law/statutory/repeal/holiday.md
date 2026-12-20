@@ -13,6 +13,7 @@ tags:
 !!! info inline end "Law Info"
     | Field | Value |
     | :---: | :---: |
+    | ID | HoS#2 |
     | Author | [Spaceship Earth](https://nationstates.net/nation=spaceship_earth) |
     | Date passed | 6th January 2025 |
     | Voting thread | [:lucide-external-link: Link](https://discord.com/channels/1299450621044330616/1334264244652212224) |

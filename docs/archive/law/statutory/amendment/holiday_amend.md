@@ -11,6 +11,7 @@ tags:
 !!! info inline end "Amendment Info"
     | Field | Value |
     | :---: | :---: |
+    | ID | HoS#26 |
     | Author | [Untecna](https://nationstates.net/nation=untecna) |
     | Date passed | 7th November 2026 |
     | Voting thread | [:lucide-external-link: Link](https://discord.com/channels/1299450621044330616/1565218386970017863/1567952949265694831) |

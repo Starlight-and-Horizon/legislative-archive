@@ -10,6 +10,7 @@ tags:
 !!! info inline end "Amendment Info"
     | Field | Value |
     | :---: | :---: |
+    | ID | HCA#10 |
     | Authors | [Idinist](https://nationstates.net/nation=idinist), [Cessarea](https://nationstates.net/nation=cessarea), and [Kaidan](https://nationstates.net/nation=kaidan) |
     | Date passed | 1st December 2026 |
     | Voting thread | [:lucide-external-link: Link](https://discord.com/channels/1299450621044330616/1572321533471232191) |

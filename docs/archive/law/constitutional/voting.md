@@ -10,6 +10,7 @@ tags:
 !!! info inline end "Amendment Info"
     | Field | Value |
     | :---: | :---: |
+    | ID | HCA#7 |
     | Author | [Idinist](https://nationstates.net/nation=idinist) |
     | Date passed | 3rd July 2026 |
     | Voting thread | [:lucide-external-link: Link](https://discordapp.com/channels/1299450621044330616/1519721896877359145) |

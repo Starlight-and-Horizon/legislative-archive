@@ -11,6 +11,7 @@ tags:
 !!! info inline end "Amendment Info"
     | Field | Value |
     | :---: | :---: |
+    | ID | HoS#5 |
     | Author | [Cessarea](https://nationstates.net/nation=cessarea) |
     | Date passed | 23rd February 2025 |
     | Voting thread | [:lucide-external-link: Link](https://discord.com/channels/1299450621044330616/1342614242981052486) |

@@ -10,6 +10,7 @@ tags:
 !!! info inline end "Law Info"
     | Field | Value |
     | :---: | :---: |
+    | ID | HoS#9 |
     | Authors | [Cessarea](https://nationstates.net/nation=cessarea) and [Zerph](https://nationstates.net/nation=zerph) |
     | Date passed | 1st July 2025 |
     | Voting thread | [:lucide-external-link: Link](https://discord.com/channels/1299450621044330616/1378536014255100006) |

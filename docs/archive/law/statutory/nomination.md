@@ -10,6 +10,7 @@ tags:
 !!! info inline end "Law Info"
     | Field | Value |
     | :---: | :---: |
+    | ID | HoS#1 |
     | Authors | [Orbital Tonnerre](https://nationstates.net/nation=orbital_tonnerre), [Hjem System](https://nationstates.net/nation=hjem_system), and [Zerph](https://nationstates.net/nation=zerph) |
     | Date passed | 4th December 2024 |
     | Voting thread | [:lucide-external-link: Link](https://discord.com/channels/1299450621044330616/1311391174397001749/1311391174397001749) |

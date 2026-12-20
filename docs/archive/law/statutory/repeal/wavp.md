@@ -13,6 +13,7 @@ tags:
 !!! info inline end "Law Info"
     | Field | Value |
     | :---: | :---: |
+    | ID | HoS#7 |
     | Author | [Cessarea](https://nationstates.net/nation=cessarea) |
     | Date passed | 10th April 2025 |
     | Voting thread | [:lucide-external-link: Link](https://discord.com/channels/1299450621044330616/1356350469311692892) |

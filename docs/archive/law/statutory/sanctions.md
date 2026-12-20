@@ -10,6 +10,7 @@ tags:
 !!! info inline end "Law Info"
     | Field | Value |
     | :---: | :---: |
+    | ID | HoS#10 |
     | Authors | [Alainian Federation](https://nationstates.net/nation=alainian_federation) |
     | Date passed | 15th August 2025 |
     | Voting thread | [:lucide-external-link: Link](https://discord.com/channels/1299450621044330616/1402744043242258592/1404936394643869837) |

@@ -11,6 +11,7 @@ tags:
 !!! info inline end "Repeal Info"
     | Field | Value |
     | :---: | :---: |
+    | ID | HoS#18 |
     | Authors | [Oseao](https://nationstates.net/nation=oseao), [Kadaizee](https://nationstates.net/nation=kadaizee), and [Dogeland](https://nationstates.net/nation=dogeland) |
     | Date passed | 22nd July 2026 |
     | Voting thread | [:lucide-external-link: Link](https://canary.discord.com/channels/1299450621044330616/1526760005146251295) |

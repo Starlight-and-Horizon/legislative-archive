@@ -10,6 +10,7 @@ tags:
 !!! info inline end "Law Info"
     | Field | Value |
     | :---: | :---: |
+    | ID | HoS#21 |
     | Authors | [Stevist Guam](https://nationstates.net/nation=stevist_guam), [RKD](https://nationstates.net/nation=rkd), and [Nova Angleterre](https://nationstates.net/nation=nova_angleterre) |
     | Date passed | 31st August 2026 |
     | Voting thread | [:lucide-external-link: Link](https://discord.com/channels/1299450621044330616/1539659180623790242/1543344448920887336) |

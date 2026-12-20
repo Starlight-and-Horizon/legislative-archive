@@ -10,6 +10,7 @@ tags:
 !!! info inline end "Amendment Info"
     | Field | Value |
     | :---: | :---: |
+    | ID | HCA#4 |
     | Author | [Merethin](https://nationstates.net/nation=merethin) |
     | Date passed | 30th March 2026 |
     | Voting thread | [:lucide-external-link: Link](https://discord.com/channels/1299450621044330616/1485118134666002513) |

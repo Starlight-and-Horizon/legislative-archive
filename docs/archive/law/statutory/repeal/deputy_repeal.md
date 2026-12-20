@@ -11,6 +11,7 @@ tags:
 !!! info inline end "Repeal Info"
     | Field | Value |
     | :---: | :---: |
+    | ID | HoS#14 |
     | Authors | [Alainian Federation](https://nationstates.net/nation=alainian_federation), [Dogeland](https://nationstates.net/nation=dogeland), and [Untecna](https://nationstates.net/nation=untecna) |
     | Date passed | 22nd January 2026 |
     | Voting thread | [:lucide-external-link: Link](https://discord.com/channels/1299450621044330616/1462196349368926383) |

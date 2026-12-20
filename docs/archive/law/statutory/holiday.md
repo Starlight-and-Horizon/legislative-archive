@@ -10,6 +10,7 @@ tags:
 !!! info inline end "Law Info"
     | Field | Value |
     | :---: | :---: |
+    | ID | HoS#20 |
     | Author | [Untecna](https://nationstates.net/nation=untecna) |
     | Date passed | 25th July 2026 |
     | Voting thread | [:lucide-external-link: Link](https://discord.com/channels/1299450621044330616/1525710749647765565) |

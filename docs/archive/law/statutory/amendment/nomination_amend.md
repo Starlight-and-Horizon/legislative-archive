@@ -11,6 +11,7 @@ tags:
 !!! info inline end "Amendment Info"
     | Field | Value |
     | :---: | :---: |
+    | ID | HoS#17 |
     | Author | [Alainian Federation](https://nationstates.net/nation=alainian_federation) |
     | Date passed | 24th May 2026 |
     | Voting thread | [:lucide-external-link: Link](https://discord.com/channels/1299450621044330616/1505741340208795738) |

@@ -14,6 +14,7 @@ tags:
 !!! info inline end "Amendment Info"
     | Field | Value |
     | :---: | :---: |
+    | ID | HoS#23 |
     | Author | [Idinist](https://nationstates.net/nation=idinist) |
     | Date passed | 1st October 2026 |
     | Voting thread | [:lucide-external-link: Link](https://discord.com/channels/1299450621044330616/1554564347303436439) |

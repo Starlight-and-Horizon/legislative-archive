@@ -11,6 +11,7 @@ tags:
 !!! info inline end "Law Info"
     | Field | Value |
     | :---: | :---: |
+    | ID | DEC#2 |
     | Author | Triune Circle |
     | Date passed | 21st June 2025 |
     | Decree proclamation | [:lucide-external-link: Link](https://discord.com/channels/1299450621044330616/1354553702861508722/1386091214008225812) |

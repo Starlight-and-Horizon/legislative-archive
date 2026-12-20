@@ -10,6 +10,7 @@ tags:
 !!! info inline end "Law Info"
     | Field | Value |
     | :---: | :---: |
+    | ID | HoS#22 |
     | Authors | [Oseao](https://nationstates.net/nation=oseao), [Imantica](https://nationstates.net/nation=imantica), [Stevist Guam](https://nationstates.net/nation=stevist_guam), and [Idinist](https://nationstates.net/nation=idinist) |
     | Date passed | 19th September 2026 |
     | Voting thread | [:lucide-external-link: Link](https://discord.com/channels/1299450621044330616/1549202344439316612/1550148973292159007) |

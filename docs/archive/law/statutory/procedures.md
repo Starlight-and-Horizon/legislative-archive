@@ -13,6 +13,7 @@ tags:
     === "Original (PHSA)"
         | Field | Value |
         | :---: | :---: |
+        | ID | HoS#6 |
         | Author | [Kaidan](https://nationstates.net/nation=kaidan) |
         | Date passed | 5th April 2025 |
         | Voting thread | [:lucide-external-link: Link](https://discord.com/channels/1299450621044330616/1355982457463242882/1357009336500486174) |
@@ -20,6 +21,7 @@ tags:
     === "Current (FSFA)"
         | Field | Value |
         | :---: | :---: |
+        | ID | HoS#6 (amended by HoS#27) |
         | Authors | [Idinist](https://nationstates.net/nation=idinist), [Cessarea](https://nationstates.net/nation=cessarea), and [Kaidan](https://nationstates.net/nation=kaidan) |
         | Date passed | 1st Dec 2026 |
         | Voting thread | [:lucide-external-link: Link](https://discord.com/channels/1299450621044330616/1548774177337516073) |
