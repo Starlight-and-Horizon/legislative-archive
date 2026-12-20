@@ -24,6 +24,11 @@ not_in_nav = """
 archive/law/joke/*
 """
 
+exclude_docs = """
+stylesheets/*.md
+scripts/*.md
+"""
+
 nav = [
   { "Home" = "index.md" },
   { "About" = "about.md" },
