@@ -15,7 +15,7 @@ tags:
     | Author | [Untecna](https://nationstates.net/nation=untecna) |
     | Date passed | 7th November 2026 |
     | Voting thread | [:lucide-external-link: Link](https://discord.com/channels/1299450621044330616/1565218386970017863/1567952949265694831) |
-    | Applies to | [:lucide-link: Holiday Creation Act](../holiday.md) |
+    | Applies to | [:lucide-link: Holiday Creation Act (HoS#20)](../holiday.md) |
 
 ## Preamble
 The Holiday Creation Act created a flexible standard by which the community could create holidays for itself. However, the original law was not perfect, and in the interest of making it easier to propose, create, and remove holidays, the following amendments shall be made to that Act:

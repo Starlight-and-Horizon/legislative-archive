@@ -14,7 +14,8 @@ tags:
     | Authors | [Alainian Federation](https://nationstates.net/nation=alainian_federation) and [Oseao](https://nationstates.net/nation=oseao) |
     | Date passed | 20th August 2026 |
     | Voting thread | [:lucide-external-link: Link](https://discordapp.com/channels/1299450621044330616/1538593611497873498) |
-    | Applies to | [:lucide-link: Constitution](./constitution.md) and the Flexible and Standardized Governance Act |
+    | Applies to | [:lucide-link: Constitution](./constitution.md) |
+    | Applies to | [:lucide-link: The Flexible and Standardized Governance Act (HoS#15)](../statutory/governance.md) |
 
 ## Section I - Defining the Skyweaver
 The following shall be inserted as Section 2: The Skyweaver of Article V of the Constitution.

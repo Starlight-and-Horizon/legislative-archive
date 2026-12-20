@@ -14,7 +14,8 @@ tags:
     | Author | [Idinist](https://nationstates.net/nation=idinist) |
     | Date passed | 3rd July 2026 |
     | Voting thread | [:lucide-external-link: Link](https://discordapp.com/channels/1299450621044330616/1519721896877359145) |
-    | Applies to | [:lucide-link: Constitution](./constitution.md) and the Procedures of the Halls of Solaris Act |
+    | Applies to | [:lucide-link: Constitution](./constitution.md) |
+    | Applies to | [:lucide-link: The Procedures of the Halls of Solaris Act (HoS#6)](../statutory/procedures.md) |
 
 ## Preamble
 Noting the changes made under the Flamin’ Hot Amendment to the minimum voting period utilised for laws passing through the Halls of Solaris,

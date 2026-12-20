@@ -5,6 +5,7 @@ tags:
   - statutory
   - decree
   - repealed
+status: repealed
 ---
 # Stars on the Horizon Decree
 !!! abstract

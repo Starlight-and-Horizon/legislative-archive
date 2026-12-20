@@ -15,7 +15,7 @@ tags:
     | Author | [Idinist](https://nationstates.net/nation=idinist) |
     | Date passed | 12th October 2026 |
     | Voting thread | [:lucide-external-link: Link](https://discord.com/channels/1299450621044330616/1554235239016960030) |
-    | Applies to | [:lucide-link: Penal Code](../penal.md) |
+    | Applies to | [:lucide-link: Penal Code (HoS#11)](../penal.md) |
 
 ## Preamble
 Appreciating that plagiarism and the appropriation of another's work falls squarely within the jurisdiction of Starlight & Horizon's OOC moderation team, and as such is outside of the authority of the Halls of Solaris,

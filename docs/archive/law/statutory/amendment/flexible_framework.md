@@ -17,6 +17,7 @@ tags:
     | Date passed | 1st Dec 2026 |
     | Voting thread | [:lucide-external-link: Link](https://discord.com/channels/1299450621044330616/1548774177337516073) |
     | Status | :lucide-badge-check: In Effect |
+    | Applies to | [:lucide-link: The Procedures of the Halls of Solaris Act (HoS#6)](../procedures.md) |
 
 ## Preamble
 The Halls of Solaris have expanded greatly since their conception, with legislation repeatedly granting it more powers and available subtypes of legislation. As these responsibilities grow, it is important that the Halls of Solaris maintain procedures that continually ensure consistency and constitutional compliance.

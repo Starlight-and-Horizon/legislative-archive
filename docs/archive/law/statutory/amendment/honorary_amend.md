@@ -15,7 +15,7 @@ tags:
     | Author | [Lumeris](https://nationstates.net/nation=lumeris) (aka [Oseao](https://nationstates.net/nation=oseao) |
     | Date passed | 19th January 2026 |
     | Voting thread | [:lucide-external-link: Link](https://discord.com/channels/1299450621044330616/1396865109334298665) |
-    | Applies to | [:lucide-link: The Honorary Titles Act](../honorary.md) |
+    | Applies to | [:lucide-link: The Honorary Titles Act (HoS#3)](../honorary.md) |
 
 ## Preamble
 Acknowledging the intent of the original clause in the previously amended Honorary Titles Act as admirable.

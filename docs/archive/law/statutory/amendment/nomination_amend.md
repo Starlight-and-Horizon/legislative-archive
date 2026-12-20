@@ -15,7 +15,7 @@ tags:
     | Author | [Alainian Federation](https://nationstates.net/nation=alainian_federation) |
     | Date passed | 24th May 2026 |
     | Voting thread | [:lucide-external-link: Link](https://discord.com/channels/1299450621044330616/1505741340208795738) |
-    | Applies to | [:lucide-link: Nomination and Election of Officials Act](../nomination.md) |
+    | Applies to | [:lucide-link: Nomination and Election of Officials Act (HoS#1)](../nomination.md) |
 
 ## Preamble
 Noting the current duration of Starlight & Horizon's election periods as almost two weeks, being comprised of 3 days of nominations, 6 days of campaigning, and 3 days of voting,

@@ -18,7 +18,14 @@ tags:
     | Author | [Idinist](https://nationstates.net/nation=idinist) |
     | Date passed | 1st October 2026 |
     | Voting thread | [:lucide-external-link: Link](https://discord.com/channels/1299450621044330616/1554564347303436439) |
-    | Applies to | Multiple bills, as specified |
+    | Applies to | [:lucide-link: Nomination and Election of Officials Act (HoS#1)](../nomination.md) |
+    | Applies to | [:lucide-link: The Honorary Titles Act (HoS#3)](../honorary.md) |
+    | Applies to | [:lucide-link: The Procedures of the Halls of Solaris Act (HoS#6)](../procedures.md) |
+    | Applies to | [:lucide-link: World Assembly Voting Policy Act (HoS#7)](../repeal/wavp.md) |
+    | Applies to | [:lucide-link: Judicial Review Act (HoS#9)](../judicial.md) |
+    | Applies to | [:lucide-link: Starlight Sanctions Standards Act (HoS#10)](../sanctions.md) |
+    | Applies to | [:lucide-link: Penal Code (HoS#11)](../penal.md) |
+    | Applies to | [:lucide-link: The Flexible and Standardized Governance Act (HoS#15)](../governance.md) |
 
 ## Preamble
 Acknowledging that Horizon exists,
