@@ -3,7 +3,7 @@
 
 # generated files
 docs/scripts/custom.min.js
-docs/stylesheets/zensical_tabulator_slate_link.css
+docs/stylesheets/zensical_tabulator_slate_link.min.css
 
 # zensical build dir
 site/
