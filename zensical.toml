@@ -6,8 +6,8 @@ site_author = "Idinist"
 
 copyright = "All guides and site code copyright &copy; Idinist 2026 and licensed under the <a href='https://github.com/idinist/archiver/blob/main/LICENSE.md'>Opinionated Queer License v1.4</a>. Archive material remains the property of the listed authors and the Executive Government of Starlight & Horizon."
 
-repo_url = "https://github.com/idinist/archiver"
-repo_name = "idinist/archiver"
+repo_url = "https://github.com/open-hall/open-hall.github.io"
+repo_name = "open-hall/open-hall.github.io"
 # edit_uri = "edit/main/docs/"
 
 extra_javascript = [
