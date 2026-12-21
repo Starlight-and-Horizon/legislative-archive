@@ -1,5 +1,11 @@
 {% extends "base.html" %}
 
+{% block site_meta %}
+    {{ super() }}
+    <meta property="og:site_name" content="Halls of Solaris Archives">
+    <meta property="og:title" content="{{ page.title }} | {{ config.site_name }}">
+{% endblock %}
+
 {# {% block announce %} #}
 {#  This copy of the Halls of Solaris Archives is not up-to-date and should not be used as a definitive source of regional law! ~}
 {# {% endblock %} #}
