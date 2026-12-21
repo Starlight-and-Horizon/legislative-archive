@@ -1,4 +1,9 @@
+# python virtual environments
 .venv/
+
+# generated files
 docs/scripts/custom.min.js
 docs/stylesheets/zensical_tabulator_slate_link.css
+
+# zensical build dir
 site/

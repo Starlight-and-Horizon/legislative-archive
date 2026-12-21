@@ -17,7 +17,7 @@ extra_javascript = [
 ]
 extra_css = [
     "stylesheets/tabulator_semanticui.min.css",
-    "stylesheets/zensical_tabulator_slate_link.css"
+    "stylesheets/zensical_tabulator_slate_link.min.css"
 ]
 
 not_in_nav = """
