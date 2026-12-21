@@ -6,6 +6,11 @@ on:
     branches:
       - master
       - main
+    paths:
+      - '.github/workflows/**'
+      - 'docs/**'
+      - 'override_src/**'
+      - 'zensical.toml'
 permissions:
   contents: read
   pages: write
