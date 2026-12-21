@@ -9,7 +9,7 @@ The site is hosted with GitHub Pages publicly: view at https://idinist.github.io
 
 ## Use the development build
 Clone the repo:
-```git clone https://github.com/idinist/archiver.git```
+```git clone https://github.com/open-hall/open-hall.github.io.git```
 
 Minify / copy the relevant scripts and stylesheets:
 ```
