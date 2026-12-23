@@ -1,6 +1,6 @@
 # archiver
 [![Pages deployment](https://github.com/starlight-and-horizon/legislative-archive/actions/workflows/docs.yml/badge.svg)](https://github.com/starlight-and-horizon/legislative-archive/actions/workflows/docs.yml)
-[![CodeQL](https://github.com/starlight-and-horizon/legislative-archive/actions/workflows/github-code-scanning/codeql/badge.svg)](https://github.com/starlight-and-horizon/legislative-archive/actions/workflows/github-code-scanning/codeql)
+[![CodeQL Advanced](https://github.com/Starlight-and-Horizon/legislative-archive/actions/workflows/codeql.yml/badge.svg)](https://github.com/starlight-and-horizon/legislative-archive/actions/workflows/codeql.yml)
 
 A site for the Halls of Solaris archives, built with [Zensical](https://github.com/zensical/zensical) and Tabulator.
 
